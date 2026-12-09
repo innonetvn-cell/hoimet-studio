@@ -1,0 +1,120 @@
+[
+  {
+    "concept_id": "C01_dat_set",
+    "title": "Tôi Là Đất Sét",
+    "collection": "Cột Sống Người Trẻ",
+    "copy_formula": "F1: Setup -> Contrast Punchline",
+    "layout_archetype": "typo_punchline_stack",
+    "garment": "ao_thun_ngan_tay",
+    "print_side": "back",
+    "top_handle": "@hoimet.lab",
+    "lines": [
+      {"role": "setup", "text": "ÁP LỰC TẠO NÊN KIM CƯƠNG"},
+      {"role": "punchline", "text": "CÒN TÔI THÀNH ĐẤT SÉT"},
+      {"role": "sub", "text": "mềm nhũn từ sáng thứ Hai."}
+    ],
+    "brand_signoff": "Chill Outside",
+    "ink_colors": ["#18181B", "#18181B"],
+    "shirt_colors": ["Kem", "Trắng", "Vàng", "Hồng"]
+  },
+  {
+    "concept_id": "C02_bung_viec",
+    "title": "Hôm Nay Bùng Việc Đi Ngủ",
+    "collection": "Chuyện Công Sở",
+    "copy_formula": "F2: Big-Small Optical Double-Read",
+    "layout_archetype": "typo_double_read",
+    "garment": "ao_thun_ngan_tay",
+    "print_side": "back",
+    "lines": [
+      {
+        "segments": [
+          {"text": "HÔM NAY", "role": "big"},
+          {"text": "CHỈ MUỐN", "role": "small"},
+          {"text": "BÙNG", "role": "big"}
+        ]
+      },
+      {
+        "segments": [
+          {"text": "NỔ KPI NHƯNG", "role": "small"},
+          {"text": "VIỆC", "role": "big"}
+        ]
+      },
+      {
+        "segments": [
+          {"text": "NHIỀU QUÁ NÊN", "role": "small"},
+          {"text": "ĐI NGỦ", "role": "big"}
+        ]
+      }
+    ],
+    "brand_signoff": "@hoimet.lab",
+    "ink_colors": ["#141416", "#3A3835"],
+    "shirt_colors": ["Trắng", "Kem", "Hồng", "Vàng"]
+  },
+  {
+    "concept_id": "C03_sap_nguon",
+    "title": "Sập Nguồn Rồi",
+    "collection": "Cột Sống Người Trẻ",
+    "copy_formula": "F3: Deadpan Confession",
+    "layout_archetype": "typo_echo_kinetic",
+    "garment": "ao_thun_dai_tay",
+    "print_side": "back",
+    "lines": [
+      {"text": "SẬP NGUỒN RỒI"},
+      {"text": "ĐỪNG HỎI CHẠY DEADLINE NỮA"}
+    ],
+    "brand_signoff": "Chill Outside",
+    "ink_colors": ["#F7F5EE", "#E6D4B8"],
+    "shirt_colors": ["Đen", "Navy"]
+  },
+  {
+    "concept_id": "C04_mat_ngu",
+    "title": "Mất Ngủ Chuyên Nghiệp",
+    "collection": "LUV ISSUES",
+    "copy_formula": "F3: Editorial Identity",
+    "layout_archetype": "typo_editorial_serif",
+    "garment": "ao_thun_dai_tay",
+    "print_side": "back",
+    "lines": [
+      {"text": "mất ngủ"},
+      {"text": "chuyên nghiệp"},
+      {"text": "từ 11 giờ đêm đến 4 giờ sáng"}
+    ],
+    "brand_signoff": "chill club",
+    "ink_colors": ["#F5989D", "#FBE3E5"],
+    "shirt_colors": ["Navy", "Đen"]
+  },
+  {
+    "concept_id": "C05_tra_sua",
+    "title": "Không Phải Mê Trà Sữa",
+    "collection": "Giải Khát",
+    "copy_formula": "F4: Inversion Contrast",
+    "layout_archetype": "typo_two_tone_declaration",
+    "garment": "ao_thun_ngan_tay",
+    "print_side": "back",
+    "lines": [
+      {"text": "EM KHÔNG PHẢI\nNGƯỜI MÊ TRÀ SỮA"},
+      {"text": "EM CHỈ ĐANG\nBÙ ĐƯỜNG CHỐNG SỐC"}
+    ],
+    "brand_signoff": "DAILY SURVIVAL",
+    "ink_colors": ["#1E7D4B", "#1E7D4B"],
+    "shirt_colors": ["Hồng", "Kem", "Trắng", "Vàng"]
+  },
+  {
+    "concept_id": "C06_chay_tui",
+    "title": "Cháy Túi",
+    "collection": "Bắt Hình Bẻ Chữ",
+    "copy_formula": "F5: Visual Pun + Illustration",
+    "layout_archetype": "hybrid_graphic_poster",
+    "garment": "ao_thun_ngan_tay",
+    "print_side": "front",
+    "illustration_path": "pipeline/assets/chay_tui_mascot.jpg",
+    "illustration_ink_mode": "full_color",
+    "lines": [
+      {"text": "CHÁY TÚI"},
+      {"text": "LƯƠNG VỀ HÔM QUA\nHÔM NAY CÒN CÁI NỊT"}
+    ],
+    "brand_signoff": "MÊ TIỀN CLUB",
+    "ink_colors": ["#4A2C1D", "#C84B24"],
+    "shirt_colors": ["Kem", "Trắng", "Vàng", "Hồng"]
+  }
+]

@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Hơi Mệt — Print & Copy Archive (1350 Unique Designs)</title>
+<style>
+  :root { --bg:#f5f3ee; --card:#ffffff; --ink:#171717; --muted:#6b6862; --accent:#c83e2b; --border:#e2ded6; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; background:var(--bg); color:var(--ink); }
+  header { background:#141414; color:#fff; padding:22px 28px; position:sticky; top:0; z-index:20; box-shadow:0 4px 18px rgba(0,0,0,0.12); }
+  .head-top { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; margin-bottom:14px; }
+  h1 { margin:0; font-size:20px; letter-spacing:-0.02em; }
+  .stats-pill { font-size:13px; color:#d4d0c8; }
+  .controls { display:grid; grid-template-columns: 2fr 1fr 1fr 1fr 1fr 1fr; gap:10px; }
+  @media (max-width: 1000px) { .controls { grid-template-columns: 1fr 1fr; } }
+  input, select { padding:9px 12px; border-radius:8px; border:1px solid #3a3a3a; background:#222; color:#fff; font-size:13px; width:100%; }
+  main { padding:22px 28px; max-width:1600px; margin:0 auto; }
+  .toolbar { display:flex; justify-content:space-between; align-items:center; margin-bottom:16px; font-size:14px; color:var(--muted); flex-wrap:wrap; gap:10px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(265px, 1fr)); gap:16px; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:14px; overflow:hidden; display:flex; flex-direction:column; cursor:pointer; transition:transform .12s, box-shadow .12s; }
+  .card:hover { transform:translateY(-2px); box-shadow:0 10px 24px rgba(0,0,0,0.08); }
+  .thumb-wrap { height:260px; display:flex; align-items:center; justify-content:center; padding:12px; position:relative; background:#fff; }
+  .thumb-wrap.dark { background:#121214; }
+  .thumb-wrap img { max-width:100%; max-height:100%; object-fit:contain; }
+  .badge { position:absolute; top:10px; left:10px; font-size:11px; padding:3px 8px; border-radius:99px; background:rgba(20,20,20,0.78); color:#fff; }
+  .side-badge { position:absolute; top:10px; right:10px; font-size:11px; padding:3px 8px; border-radius:99px; background:rgba(200,62,43,0.9); color:#fff; text-transform:uppercase; }
+  .card-body { padding:12px 14px; border-top:1px solid var(--border); flex:1; display:flex; flex-direction:column; gap:6px; }
+  .title { font-weight:700; font-size:14px; line-height:1.3; }
+  .ocr { font-size:12.5px; color:#3d3b37; background:#f8f6f2; padding:6px 8px; border-radius:6px; white-space:pre-line; max-height:76px; overflow:hidden; }
+  .meta { font-size:11.5px; color:var(--muted); display:flex; justify-content:space-between; align-items:center; margin-top:auto; padding-top:4px; }
+  .swatches { display:flex; gap:4px; }
+  .sw { width:12px; height:12px; border-radius:50%; border:1px solid rgba(0,0,0,0.2); }
+  .pager { display:flex; gap:8px; align-items:center; }
+  button { padding:7px 14px; border-radius:8px; border:1px solid var(--border); background:#fff; cursor:pointer; font-weight:600; font-size:13px; }
+  button:disabled { opacity:0.4; cursor:default; }
+  .modal-bg { position:fixed; inset:0; background:rgba(0,0,0,0.68); display:none; align-items:center; justify-content:center; z-index:50; padding:20px; }
+  .modal-bg.open { display:flex; }
+  .modal { background:#fff; border-radius:16px; max-width:980px; width:100%; max-height:92vh; overflow:auto; padding:24px; display:grid; grid-template-columns: 1fr 1fr; gap:20px; }
+  @media (max-width:760px) { .modal { grid-template-columns:1fr; } }
+  .modal-img-box { border:1px solid var(--border); border-radius:12px; padding:14px; min-height:340px; display:flex; align-items:center; justify-content:center; background:#fff; }
+  .modal-img-box.checker { background-image: linear-gradient(45deg,#eee 25%,transparent 25%), linear-gradient(-45deg,#eee 25%,transparent 25%), linear-gradient(45deg,transparent 75%,#eee 75%), linear-gradient(-45deg,transparent 75%,#eee 75%); background-size:20px 20px; background-position:0 0,0 10px,10px -10px,-10px 0; }
+  .modal-img-box.dark { background:#121214; }
+  .modal-img-box img { max-width:100%; max-height:440px; object-fit:contain; }
+</style>
+</head>
+<body>
+<header>
+  <div class="head-top">
+    <h1>HƠI MỆT — Print &amp; Typography Intelligence Archive</h1>
+    <div class="stats-pill">
+      1710 Tee SKUs (1369 Ngắn tay • 341 Dài tay) &nbsp;|&nbsp; 1350 Unique Prints
+    </div>
+  </div>
+  <div class="controls">
+    <input id="q" type="search" placeholder="Tìm chữ in trên áo hoặc tên mẫu (có/không dấu)..." />
+    <select id="col"><option value="">Tất cả Collection</option><option value="Bắt Hình Bẻ Chữ">Bắt Hình Bẻ Chữ</option>
+<option value="Chuyện Công Sở">Chuyện Công Sở</option>
+<option value="Chuyện Thường Nhật">Chuyện Thường Nhật</option>
+<option value="City">City</option>
+<option value="Con Sen">Con Sen</option>
+<option value="Cầu Lông">Cầu Lông</option>
+<option value="Cột Sống Người Trẻ">Cột Sống Người Trẻ</option>
+<option value="Giải Khát">Giải Khát</option>
+<option value="Hôm Nay Hơi Mệt">Hôm Nay Hơi Mệt</option>
+<option value="Hợp Tác Xã">Hợp Tác Xã</option>
+<option value="LUV ISSUES">LUV ISSUES</option>
+<option value="Life Style">Life Style</option>
+<option value="Mom Club">Mom Club</option>
+<option value="Mr. Tired">Mr. Tired</option>
+<option value="Muôn Thú Bất Ổn">Muôn Thú Bất Ổn</option>
+<option value="My Moods">My Moods</option>
+<option value="Mê Tiền">Mê Tiền</option>
+<option value="Nghỉ Mát Đỡ Mệt">Nghỉ Mát Đỡ Mệt</option>
+<option value="Ngưỡng Thất Bại">Ngưỡng Thất Bại</option>
+<option value="No Em Chít Mớt">No Em Chít Mớt</option>
+<option value="Pickleball">Pickleball</option>
+<option value="Pilates">Pilates</option>
+<option value="The Essentials">The Essentials</option>
+<option value="Thơm Mùi Tiền">Thơm Mùi Tiền</option>
+<option value="Yêu Nước">Yêu Nước</option></select>
+    <select id="avail">
+      <option value="">Tất cả Dáng Áo</option>
+      <option value="both">Cả Ngắn &amp; Dài tay</option>
+      <option value="short_only">Chỉ Ngắn tay</option>
+      <option value="long_only">Chỉ Dài tay</option>
+    </select>
+    <select id="side">
+      <option value="">Tất cả Mặt In</option>
+      <option value="back">Mặt Sau (Back)</option>
+      <option value="front">Mặt Trước (Front)</option>
+      <option value="both">Cả 2 Mặt</option>
+    </select>
+    <select id="vis">
+      <option value="">Loại Thiết Kế</option>
+      <option value="pure_typography">Pure Typography</option>
+      <option value="typo_plus_graphic">Typo + Graphic</option>
+      <option value="illustration_dominant">Illustration Dominant</option>
+    </select>
+    <select id="viewMode">
+      <option value="card">Xem: Mẫu in đã tách</option>
+      <option value="raw">Xem: Áo Mockup gốc</option>
+    </select>
+  </div>
+</header>
+<main>
+  <div class="toolbar">
+    <div id="countText">Đang tải...</div>
+    <div class="pager">
+      <button id="prevBtn">← Trước</button>
+      <span id="pageText">1 / 1</span>
+      <button id="nextBtn">Sau →</button>
+    </div>
+  </div>
+  <div id="grid" class="grid"></div>
+</main>
+
+<div id="modalBg" class="modal-bg">
+  <div class="modal" onclick="event.stopPropagation()">
+    <div>
+      <div id="mImgBox" class="modal-img-box"><img id="mImg" src="" /></div>
+      <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap;">
+        <button onclick="setModalView('card')">Readable Card</button>
+        <button onclick="setModalView('rgba')">Transparent PNG</button>
+        <button onclick="setModalView('raw')">Mockup Gốc</button>
+      </div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:10px;">
+      <div style="display:flex;justify-content:space-between;align-items:start;">
+        <h2 id="mTitle" style="margin:0;font-size:20px;"></h2>
+        <button onclick="closeModal()">✕</button>
+      </div>
+      <div id="mMeta" style="font-size:13px;color:#666;"></div>
+      <div style="font-size:12px;font-weight:700;text-transform:uppercase;color:#888;">OCR Text (Đọc từ hình in):</div>
+      <pre id="mOcr" style="background:#f5f3ee;padding:12px;border-radius:10px;white-space:pre-wrap;font-family:inherit;font-size:15px;margin:0;"></pre>
+      <div id="mDetails" style="font-size:13px;line-height:1.6;"></div>
+      <a id="mLink" href="#" target="_blank" style="margin-top:auto;display:inline-block;background:#141414;color:#fff;text-align:center;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600;">Mở trang sản phẩm hoimet.co ↗</a>
+    </div>
+  </div>
+</div>
+
+<script src="../data/unique_designs.js"></script>
+<script>
+const DESIGNS = window.HOIMET_DESIGNS || [];
+const PAGE_SIZE = 60;
+let filtered = DESIGNS;
+let page = 1;
+let currentModalItem = null;
+
+function norm(s) {
+  return (s || "").toLowerCase().replace(/đ/g, "d").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+}
+
+function applyFilters() {
+  const q = norm(document.getElementById("q").value.trim());
+  const col = document.getElementById("col").value;
+  const avail = document.getElementById("avail").value;
+  const side = document.getElementById("side").value;
+  const vis = document.getElementById("vis").value;
+  filtered = DESIGNS.filter(d => {
+    if (col && d.c !== col) return false;
+    if (avail && d.av !== avail) return false;
+    if (side && d.ps !== side) return false;
+    if (vis && d.vc !== vis) return false;
+    if (q) {
+      const hay = norm(d.t + " " + d.ocr + " " + d.c);
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+  page = 1;
+  render();
+}
+
+function render() {
+  const viewMode = document.getElementById("viewMode").value;
+  const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+  page = Math.min(page, totalPages);
+  const slice = filtered.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
+  document.getElementById("countText").textContent = `Hiển thị ${slice.length} / ${filtered.length} mẫu thiết kế`;
+  document.getElementById("pageText").textContent = `Trang ${page} / ${totalPages}`;
+  document.getElementById("prevBtn").disabled = page <= 1;
+  document.getElementById("nextBtn").disabled = page >= totalPages;
+
+  const grid = document.getElementById("grid");
+  grid.innerHTML = "";
+  for (const d of slice) {
+    const el = document.createElement("div");
+    el.className = "card";
+    el.onclick = () => openModal(d);
+    const imgSrc = (viewMode === "raw" ? d.raw : d.card) || d.raw;
+    const isDark = (viewMode === "card" && d.bg === "dark");
+    const swatches = (d.ink || []).map(hx => `<span class="sw" style="background:${hx}" title="${hx}"></span>`).join("");
+    el.innerHTML = `
+      <div class="thumb-wrap ${isDark ? "dark" : ""}">
+        <img loading="lazy" src="${imgSrc}" alt="${d.t}" />
+        <span class="badge">${d.c}</span>
+        <span class="side-badge">${d.ps}</span>
+      </div>
+      <div class="card-body">
+        <div class="title">${d.t}</div>
+        <div class="ocr">${d.ocr || "[" + d.vc + "]"}</div>
+        <div class="meta">
+          <span>${d.av} • ${d.vc}</span>
+          <div class="swatches">${swatches}</div>
+        </div>
+      </div>`;
+    grid.appendChild(el);
+  }
+}
+
+function openModal(d) {
+  currentModalItem = d;
+  document.getElementById("mTitle").textContent = d.t;
+  document.getElementById("mMeta").textContent = `${d.id} • ${d.c} • ${d.av} • Mặt in: ${d.ps}`;
+  document.getElementById("mOcr").textContent = d.ocr || "(Đồ họa thuần / Chữ cách điệu — xem ảnh)";
+  document.getElementById("mDetails").innerHTML = `
+    <div><b>Loại hình ảnh:</b> ${d.vc} (${d.cb})</div>
+    <div><b>Công thức copy:</b> ${d.fm}</div>
+    <div><b>Brand sign-off:</b> ${d.sig || "Không có"}</div>
+    <div><b>Màu mực chính:</b> ${(d.ink || []).join(", ")}</div>
+    <div><b>Màu áo hero:</b> ${d.hc} &nbsp;|&nbsp; <b>Độ tin cậy OCR:</b> ${d.conf}%</div>`;
+  document.getElementById("mLink").href = d.url || "#";
+  setModalView("card");
+  document.getElementById("modalBg").classList.add("open");
+}
+
+function setModalView(mode) {
+  if (!currentModalItem) return;
+  const box = document.getElementById("mImgBox");
+  const img = document.getElementById("mImg");
+  box.className = "modal-img-box";
+  if (mode === "rgba") {
+    box.classList.add("checker");
+    img.src = currentModalItem.rgba || currentModalItem.card;
+  } else if (mode === "raw") {
+    img.src = currentModalItem.raw;
+  } else {
+    if (currentModalItem.bg === "dark") box.classList.add("dark");
+    img.src = currentModalItem.card || currentModalItem.raw;
+  }
+}
+
+function closeModal() { document.getElementById("modalBg").classList.remove("open"); }
+document.getElementById("modalBg").onclick = closeModal;
+["q", "col", "avail", "side", "vis", "viewMode"].forEach(id => {
+  document.getElementById(id).addEventListener("input", applyFilters);
+  document.getElementById(id).addEventListener("change", applyFilters);
+});
+document.getElementById("prevBtn").onclick = () => { if (page > 1) { page--; render(); window.scrollTo(0, 0); } };
+document.getElementById("nextBtn").onclick = () => { page++; render(); window.scrollTo(0, 0); };
+applyFilters();
+</script>
+</body>
+</html>

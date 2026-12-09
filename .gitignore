@@ -1,0 +1,13 @@
+# Uncompressed raw Shopify dump (>100 MB GitHub file limit; compressed .json.gz is tracked)
+data/products_all_raw.json
+data/.ocr_cache.jsonl
+
+# Raw source mockups & intermediate extraction artifacts (reproducible via scripts/01 & 02)
+raw_images/
+extracted/ocr_maps/
+templates/
+
+__pycache__/
+*.pyc
+*.tmp
+.DS_Store

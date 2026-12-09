@@ -1,0 +1,641 @@
+{
+  "primary": [
+    {
+      "cluster_id": 0,
+      "part": "long_front",
+      "count": 47,
+      "template": "primary_long_front_c00_n47.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 1,
+      "part": "long_front",
+      "count": 40,
+      "template": "primary_long_front_c01_n40.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 2,
+      "part": "long_front",
+      "count": 38,
+      "template": "primary_long_front_c02_n38.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 3,
+      "part": "long_front",
+      "count": 13,
+      "template": "primary_long_front_c03_n13.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 4,
+      "part": "long_back",
+      "count": 51,
+      "template": "primary_long_back_c04_n51.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 5,
+      "part": "long_back",
+      "count": 54,
+      "template": "primary_long_back_c05_n54.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 6,
+      "part": "long_back",
+      "count": 77,
+      "template": "primary_long_back_c06_n77.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 7,
+      "part": "long_back",
+      "count": 21,
+      "template": "primary_long_back_c07_n21.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 8,
+      "part": "short_front",
+      "count": 209,
+      "template": "primary_short_front_c08_n209.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 9,
+      "part": "short_front",
+      "count": 46,
+      "template": "primary_short_front_c09_n46.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 10,
+      "part": "short_front",
+      "count": 130,
+      "template": "primary_short_front_c10_n130.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 11,
+      "part": "short_front",
+      "count": 23,
+      "template": "primary_short_front_c11_n23.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 12,
+      "part": "short_front",
+      "count": 104,
+      "template": "primary_short_front_c12_n104.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 13,
+      "part": "short_front",
+      "count": 2,
+      "template": null
+    },
+    {
+      "cluster_id": 14,
+      "part": "short_front",
+      "count": 30,
+      "template": "primary_short_front_c14_n30.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 15,
+      "part": "short_front",
+      "count": 49,
+      "template": "primary_short_front_c15_n49.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 16,
+      "part": "short_front",
+      "count": 30,
+      "template": "primary_short_front_c16_n30.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 17,
+      "part": "short_front",
+      "count": 48,
+      "template": "primary_short_front_c17_n48.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 18,
+      "part": "short_front",
+      "count": 1,
+      "template": null
+    },
+    {
+      "cluster_id": 19,
+      "part": "short_front",
+      "count": 1,
+      "template": null
+    },
+    {
+      "cluster_id": 20,
+      "part": "short_back",
+      "count": 222,
+      "template": "primary_short_back_c20_n222.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 21,
+      "part": "short_back",
+      "count": 39,
+      "template": "primary_short_back_c21_n39.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 22,
+      "part": "short_back",
+      "count": 96,
+      "template": "primary_short_back_c22_n96.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 23,
+      "part": "short_back",
+      "count": 32,
+      "template": "primary_short_back_c23_n32.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 24,
+      "part": "short_back",
+      "count": 183,
+      "template": "primary_short_back_c24_n183.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 25,
+      "part": "short_back",
+      "count": 50,
+      "template": "primary_short_back_c25_n50.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 26,
+      "part": "short_back",
+      "count": 60,
+      "template": "primary_short_back_c26_n60.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 27,
+      "part": "short_back",
+      "count": 13,
+      "template": "primary_short_back_c27_n13.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 28,
+      "part": "short_back",
+      "count": 1,
+      "template": null
+    }
+  ],
+  "closeup": [
+    {
+      "cluster_id": 0,
+      "part": "short_closeup",
+      "count": 204,
+      "template": "closeup_short_closeup_c00_n204.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 1,
+      "part": "short_closeup",
+      "count": 25,
+      "template": "closeup_short_closeup_c01_n25.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 2,
+      "part": "short_closeup",
+      "count": 84,
+      "template": "closeup_short_closeup_c02_n84.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 3,
+      "part": "short_closeup",
+      "count": 26,
+      "template": "closeup_short_closeup_c03_n26.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 4,
+      "part": "short_closeup",
+      "count": 130,
+      "template": "closeup_short_closeup_c04_n130.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 5,
+      "part": "short_closeup",
+      "count": 41,
+      "template": "closeup_short_closeup_c05_n41.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 6,
+      "part": "short_closeup",
+      "count": 11,
+      "template": "closeup_short_closeup_c06_n11.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 7,
+      "part": "short_closeup",
+      "count": 23,
+      "template": "closeup_short_closeup_c07_n23.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 8,
+      "part": "short_closeup",
+      "count": 34,
+      "template": "closeup_short_closeup_c08_n34.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 9,
+      "part": "short_closeup",
+      "count": 12,
+      "template": "closeup_short_closeup_c09_n12.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 10,
+      "part": "short_closeup",
+      "count": 1,
+      "template": null
+    },
+    {
+      "cluster_id": 11,
+      "part": "short_closeup",
+      "count": 1,
+      "template": null
+    },
+    {
+      "cluster_id": 12,
+      "part": "short_closeup",
+      "count": 1,
+      "template": null
+    },
+    {
+      "cluster_id": 13,
+      "part": "short_closeup",
+      "count": 1,
+      "template": null
+    },
+    {
+      "cluster_id": 14,
+      "part": "short_closeup",
+      "count": 1,
+      "template": null
+    },
+    {
+      "cluster_id": 15,
+      "part": "short_closeup",
+      "count": 1,
+      "template": null
+    },
+    {
+      "cluster_id": 16,
+      "part": "short_closeup",
+      "count": 1,
+      "template": null
+    },
+    {
+      "cluster_id": 17,
+      "part": "short_closeup",
+      "count": 1,
+      "template": null
+    },
+    {
+      "cluster_id": 18,
+      "part": "short_closeup",
+      "count": 1,
+      "template": null
+    },
+    {
+      "cluster_id": 19,
+      "part": "short_closeup",
+      "count": 1,
+      "template": null
+    },
+    {
+      "cluster_id": 20,
+      "part": "short_closeup",
+      "count": 1,
+      "template": null
+    },
+    {
+      "cluster_id": 21,
+      "part": "short_closeup",
+      "count": 1,
+      "template": null
+    },
+    {
+      "cluster_id": 22,
+      "part": "short_closeup",
+      "count": 1,
+      "template": null
+    },
+    {
+      "cluster_id": 23,
+      "part": "short_closeup",
+      "count": 1,
+      "template": null
+    },
+    {
+      "cluster_id": 24,
+      "part": "short_closeup",
+      "count": 1,
+      "template": null
+    },
+    {
+      "cluster_id": 25,
+      "part": "short_closeup",
+      "count": 1,
+      "template": null
+    },
+    {
+      "cluster_id": 26,
+      "part": "short_closeup",
+      "count": 1,
+      "template": null
+    },
+    {
+      "cluster_id": 27,
+      "part": "short_closeup",
+      "count": 2,
+      "template": null
+    },
+    {
+      "cluster_id": 28,
+      "part": "short_closeup",
+      "count": 1,
+      "template": null
+    },
+    {
+      "cluster_id": 29,
+      "part": "short_closeup",
+      "count": 1,
+      "template": null
+    },
+    {
+      "cluster_id": 30,
+      "part": "short_closeup",
+      "count": 1,
+      "template": null
+    },
+    {
+      "cluster_id": 31,
+      "part": "short_closeup",
+      "count": 1,
+      "template": null
+    },
+    {
+      "cluster_id": 32,
+      "part": "short_closeup",
+      "count": 1,
+      "template": null
+    },
+    {
+      "cluster_id": 33,
+      "part": "short_closeup",
+      "count": 1,
+      "template": null
+    }
+  ],
+  "sec_probe": [
+    {
+      "cluster_id": 0,
+      "part": "long_back",
+      "count": 47,
+      "template": "secprobe_long_back_c00_n47.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 1,
+      "part": "long_back",
+      "count": 39,
+      "template": "secprobe_long_back_c01_n39.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 2,
+      "part": "long_back",
+      "count": 38,
+      "template": "secprobe_long_back_c02_n38.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 3,
+      "part": "long_back",
+      "count": 13,
+      "template": "secprobe_long_back_c03_n13.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 4,
+      "part": "long_back",
+      "count": 1,
+      "template": null
+    },
+    {
+      "cluster_id": 5,
+      "part": "long_front",
+      "count": 50,
+      "template": "secprobe_long_front_c05_n50.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 6,
+      "part": "long_front",
+      "count": 54,
+      "template": "secprobe_long_front_c06_n54.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 7,
+      "part": "long_front",
+      "count": 77,
+      "template": "secprobe_long_front_c07_n77.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 8,
+      "part": "long_front",
+      "count": 21,
+      "template": "secprobe_long_front_c08_n21.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 9,
+      "part": "short_back",
+      "count": 239,
+      "template": "secprobe_short_back_c09_n239.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 10,
+      "part": "short_back",
+      "count": 35,
+      "template": "secprobe_short_back_c10_n35.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 11,
+      "part": "short_back",
+      "count": 110,
+      "template": "secprobe_short_back_c11_n110.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 12,
+      "part": "short_back",
+      "count": 23,
+      "template": "secprobe_short_back_c12_n23.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 13,
+      "part": "short_back",
+      "count": 11,
+      "template": "secprobe_short_back_c13_n11.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 14,
+      "part": "short_back",
+      "count": 104,
+      "template": "secprobe_short_back_c14_n104.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 15,
+      "part": "short_back",
+      "count": 22,
+      "template": "secprobe_short_back_c15_n22.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 16,
+      "part": "short_back",
+      "count": 29,
+      "template": "secprobe_short_back_c16_n29.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 17,
+      "part": "short_back",
+      "count": 40,
+      "template": "secprobe_short_back_c17_n40.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 18,
+      "part": "short_back",
+      "count": 48,
+      "template": "secprobe_short_back_c18_n48.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 19,
+      "part": "short_back",
+      "count": 10,
+      "template": "secprobe_short_back_c19_n10.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 20,
+      "part": "short_back",
+      "count": 2,
+      "template": null
+    },
+    {
+      "cluster_id": 21,
+      "part": "short_front",
+      "count": 215,
+      "template": "secprobe_short_front_c21_n215.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 22,
+      "part": "short_front",
+      "count": 39,
+      "template": "secprobe_short_front_c22_n39.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 23,
+      "part": "short_front",
+      "count": 96,
+      "template": "secprobe_short_front_c23_n96.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 24,
+      "part": "short_front",
+      "count": 31,
+      "template": "secprobe_short_front_c24_n31.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 25,
+      "part": "short_front",
+      "count": 182,
+      "template": "secprobe_short_front_c25_n182.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 26,
+      "part": "short_front",
+      "count": 50,
+      "template": "secprobe_short_front_c26_n50.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 27,
+      "part": "short_front",
+      "count": 60,
+      "template": "secprobe_short_front_c27_n60.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 28,
+      "part": "short_front",
+      "count": 13,
+      "template": "secprobe_short_front_c28_n13.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 29,
+      "part": "short_front",
+      "count": 7,
+      "template": "secprobe_short_front_c29_n7.png",
+      "hem_mean_l1": 0.2
+    },
+    {
+      "cluster_id": 30,
+      "part": "short_front",
+      "count": 1,
+      "template": null
+    },
+    {
+      "cluster_id": 31,
+      "part": "short_front",
+      "count": 1,
+      "template": null
+    }
+  ]
+}

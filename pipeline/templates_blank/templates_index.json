@@ -1,0 +1,266 @@
+{
+  "ao_thun_dai_tay__back__den": {
+    "garment": "ao_thun_dai_tay",
+    "side": "back",
+    "color": "Đen",
+    "color_slug": "den",
+    "path": "pipeline/templates_blank/ao_thun_dai_tay__back__den.png",
+    "fabric_rgb": [
+      22,
+      22,
+      22
+    ]
+  },
+  "ao_thun_dai_tay__back__navy": {
+    "garment": "ao_thun_dai_tay",
+    "side": "back",
+    "color": "Navy",
+    "color_slug": "navy",
+    "path": "pipeline/templates_blank/ao_thun_dai_tay__back__navy.png",
+    "fabric_rgb": [
+      17,
+      28,
+      48
+    ]
+  },
+  "ao_thun_dai_tay__back__trang": {
+    "garment": "ao_thun_dai_tay",
+    "side": "back",
+    "color": "Trắng",
+    "color_slug": "trang",
+    "path": "pipeline/templates_blank/ao_thun_dai_tay__back__trang.png",
+    "fabric_rgb": [
+      234,
+      234,
+      234
+    ]
+  },
+  "ao_thun_dai_tay__front__den": {
+    "garment": "ao_thun_dai_tay",
+    "side": "front",
+    "color": "Đen",
+    "color_slug": "den",
+    "path": "pipeline/templates_blank/ao_thun_dai_tay__front__den.png",
+    "fabric_rgb": [
+      22,
+      22,
+      22
+    ]
+  },
+  "ao_thun_dai_tay__front__navy": {
+    "garment": "ao_thun_dai_tay",
+    "side": "front",
+    "color": "Navy",
+    "color_slug": "navy",
+    "path": "pipeline/templates_blank/ao_thun_dai_tay__front__navy.png",
+    "fabric_rgb": [
+      17,
+      28,
+      48
+    ]
+  },
+  "ao_thun_dai_tay__front__trang": {
+    "garment": "ao_thun_dai_tay",
+    "side": "front",
+    "color": "Trắng",
+    "color_slug": "trang",
+    "path": "pipeline/templates_blank/ao_thun_dai_tay__front__trang.png",
+    "fabric_rgb": [
+      234,
+      234,
+      234
+    ]
+  },
+  "ao_thun_ngan_tay__back__den": {
+    "garment": "ao_thun_ngan_tay",
+    "side": "back",
+    "color": "Đen",
+    "color_slug": "den",
+    "path": "pipeline/templates_blank/ao_thun_ngan_tay__back__den.png",
+    "fabric_rgb": [
+      18,
+      18,
+      18
+    ]
+  },
+  "ao_thun_ngan_tay__back__do": {
+    "garment": "ao_thun_ngan_tay",
+    "side": "back",
+    "color": "Đỏ",
+    "color_slug": "do",
+    "path": "pipeline/templates_blank/ao_thun_ngan_tay__back__do.png",
+    "fabric_rgb": [
+      113,
+      1,
+      26
+    ]
+  },
+  "ao_thun_ngan_tay__back__ghi": {
+    "garment": "ao_thun_ngan_tay",
+    "side": "back",
+    "color": "Ghi",
+    "color_slug": "ghi",
+    "path": "pipeline/templates_blank/ao_thun_ngan_tay__back__ghi.png",
+    "fabric_rgb": [
+      66,
+      66,
+      66
+    ]
+  },
+  "ao_thun_ngan_tay__back__hong": {
+    "garment": "ao_thun_ngan_tay",
+    "side": "back",
+    "color": "Hồng",
+    "color_slug": "hong",
+    "path": "pipeline/templates_blank/ao_thun_ngan_tay__back__hong.png",
+    "fabric_rgb": [
+      254,
+      208,
+      208
+    ]
+  },
+  "ao_thun_ngan_tay__back__kem": {
+    "garment": "ao_thun_ngan_tay",
+    "side": "back",
+    "color": "Kem",
+    "color_slug": "kem",
+    "path": "pipeline/templates_blank/ao_thun_ngan_tay__back__kem.png",
+    "fabric_rgb": [
+      244,
+      241,
+      234
+    ]
+  },
+  "ao_thun_ngan_tay__back__navy": {
+    "garment": "ao_thun_ngan_tay",
+    "side": "back",
+    "color": "Navy",
+    "color_slug": "navy",
+    "path": "pipeline/templates_blank/ao_thun_ngan_tay__back__navy.png",
+    "fabric_rgb": [
+      0,
+      23,
+      56
+    ]
+  },
+  "ao_thun_ngan_tay__back__trang": {
+    "garment": "ao_thun_ngan_tay",
+    "side": "back",
+    "color": "Trắng",
+    "color_slug": "trang",
+    "path": "pipeline/templates_blank/ao_thun_ngan_tay__back__trang.png",
+    "fabric_rgb": [
+      231,
+      231,
+      231
+    ]
+  },
+  "ao_thun_ngan_tay__back__vang": {
+    "garment": "ao_thun_ngan_tay",
+    "side": "back",
+    "color": "Vàng",
+    "color_slug": "vang",
+    "path": "pipeline/templates_blank/ao_thun_ngan_tay__back__vang.png",
+    "fabric_rgb": [
+      255,
+      238,
+      187
+    ]
+  },
+  "ao_thun_ngan_tay__front__den": {
+    "garment": "ao_thun_ngan_tay",
+    "side": "front",
+    "color": "Đen",
+    "color_slug": "den",
+    "path": "pipeline/templates_blank/ao_thun_ngan_tay__front__den.png",
+    "fabric_rgb": [
+      19,
+      20,
+      20
+    ]
+  },
+  "ao_thun_ngan_tay__front__do": {
+    "garment": "ao_thun_ngan_tay",
+    "side": "front",
+    "color": "Đỏ",
+    "color_slug": "do",
+    "path": "pipeline/templates_blank/ao_thun_ngan_tay__front__do.png",
+    "fabric_rgb": [
+      120,
+      0,
+      27
+    ]
+  },
+  "ao_thun_ngan_tay__front__ghi": {
+    "garment": "ao_thun_ngan_tay",
+    "side": "front",
+    "color": "Ghi",
+    "color_slug": "ghi",
+    "path": "pipeline/templates_blank/ao_thun_ngan_tay__front__ghi.png",
+    "fabric_rgb": [
+      68,
+      68,
+      68
+    ]
+  },
+  "ao_thun_ngan_tay__front__hong": {
+    "garment": "ao_thun_ngan_tay",
+    "side": "front",
+    "color": "Hồng",
+    "color_slug": "hong",
+    "path": "pipeline/templates_blank/ao_thun_ngan_tay__front__hong.png",
+    "fabric_rgb": [
+      254,
+      209,
+      208
+    ]
+  },
+  "ao_thun_ngan_tay__front__kem": {
+    "garment": "ao_thun_ngan_tay",
+    "side": "front",
+    "color": "Kem",
+    "color_slug": "kem",
+    "path": "pipeline/templates_blank/ao_thun_ngan_tay__front__kem.png",
+    "fabric_rgb": [
+      244,
+      240,
+      234
+    ]
+  },
+  "ao_thun_ngan_tay__front__navy": {
+    "garment": "ao_thun_ngan_tay",
+    "side": "front",
+    "color": "Navy",
+    "color_slug": "navy",
+    "path": "pipeline/templates_blank/ao_thun_ngan_tay__front__navy.png",
+    "fabric_rgb": [
+      5,
+      24,
+      56
+    ]
+  },
+  "ao_thun_ngan_tay__front__trang": {
+    "garment": "ao_thun_ngan_tay",
+    "side": "front",
+    "color": "Trắng",
+    "color_slug": "trang",
+    "path": "pipeline/templates_blank/ao_thun_ngan_tay__front__trang.png",
+    "fabric_rgb": [
+      233,
+      233,
+      233
+    ]
+  },
+  "ao_thun_ngan_tay__front__vang": {
+    "garment": "ao_thun_ngan_tay",
+    "side": "front",
+    "color": "Vàng",
+    "color_slug": "vang",
+    "path": "pipeline/templates_blank/ao_thun_ngan_tay__front__vang.png",
+    "fabric_rgb": [
+      255,
+      238,
+      187
+    ]
+  }
+}
