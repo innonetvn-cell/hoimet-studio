@@ -1,0 +1,120 @@
+[
+  {
+    "concept_id": "B01_thoat_vi",
+    "title": "Thoát Vị Đĩa Đệm",
+    "collection": "Chuyện Công Sở",
+    "copy_formula": "F1: Setup -> Contrast Punchline",
+    "layout_archetype": "typo_punchline_stack",
+    "garment": "ao_thun_ngan_tay",
+    "print_side": "back",
+    "top_handle": "@hoimet.lab",
+    "lines": [
+      {"role": "setup", "text": "TƯỞNG ĐI LÀM ĐỂ THOÁT NGHÈO"},
+      {"role": "punchline", "text": "AI NGỜ THOÁT VỊ ĐĨA ĐỆM"},
+      {"role": "sub", "text": "lương chưa thấy tăng, cột sống tăng độ cong."}
+    ],
+    "brand_signoff": "Chill Outside",
+    "ink_colors": ["#18181B", "#B8291E"],
+    "shirt_colors": ["Kem", "Trắng", "Vàng", "Hồng"]
+  },
+  {
+    "concept_id": "B02_tat_may",
+    "title": "Sếp Gọi Tôi Tắt Máy",
+    "collection": "Chuyện Công Sở",
+    "copy_formula": "F2: Big-Small Optical Double-Read",
+    "layout_archetype": "typo_double_read",
+    "garment": "ao_thun_ngan_tay",
+    "print_side": "back",
+    "lines": [
+      {
+        "segments": [
+          {"text": "SẾP", "role": "big"},
+          {"text": "CỨ", "role": "small"},
+          {"text": "GỌI", "role": "big"}
+        ]
+      },
+      {
+        "segments": [
+          {"text": "TĂNG CA LÀ", "role": "small"},
+          {"text": "TÔI", "role": "big"}
+        ]
+      },
+      {
+        "segments": [
+          {"text": "CHỈ MUỐN", "role": "small"},
+          {"text": "TẮT MÁY", "role": "big"}
+        ]
+      }
+    ],
+    "brand_signoff": "(nhưng sợ đói nên vẫn nghe)",
+    "ink_colors": ["#141416", "#3A3835"],
+    "shirt_colors": ["Trắng", "Kem", "Vàng", "Hồng"]
+  },
+  {
+    "concept_id": "B03_chong_mat",
+    "title": "Chóng Mặt Mở Excel",
+    "collection": "Cột Sống Người Trẻ",
+    "copy_formula": "F3: Deadpan Confession",
+    "layout_archetype": "typo_echo_kinetic",
+    "garment": "ao_thun_dai_tay",
+    "print_side": "back",
+    "lines": [
+      {"text": "CHÓNG MẶT QUÁ"},
+      {"text": "TỪ LÚC MỞ FILE EXCEL"}
+    ],
+    "brand_signoff": "Chill Outside",
+    "ink_colors": ["#F7F5EE", "#B7E4C7"],
+    "shirt_colors": ["Đen", "Navy"]
+  },
+  {
+    "concept_id": "B04_huong_noi_parttime",
+    "title": "Hướng Nội Part-Time",
+    "collection": "Chuyện Thường Nhật",
+    "copy_formula": "F3: Editorial Identity",
+    "layout_archetype": "typo_editorial_serif",
+    "garment": "ao_thun_dai_tay",
+    "print_side": "back",
+    "lines": [
+      {"text": "hướng nội"},
+      {"text": "part-time"},
+      {"text": "chỉ hướng ngoại khi có người bao ăn"}
+    ],
+    "brand_signoff": "chill club",
+    "ink_colors": ["#F6D98B", "#FFF2CC"],
+    "shirt_colors": ["Navy", "Đen"]
+  },
+  {
+    "concept_id": "B05_ca_phe",
+    "title": "Không Phải Nghiện Cà Phê",
+    "collection": "Giải Khát",
+    "copy_formula": "F4: Inversion Contrast",
+    "layout_archetype": "typo_two_tone_declaration",
+    "garment": "ao_thun_ngan_tay",
+    "print_side": "back",
+    "lines": [
+      {"text": "TÔI KHÔNG PHẢI\nNGHIỆN CÀ PHÊ"},
+      {"text": "TÔI CHỈ CẦN NÓ\nĐỂ ĐỠ CHỬI ĐỒNG NGHIỆP"}
+    ],
+    "brand_signoff": "CAFFEINE THERAPY",
+    "ink_colors": ["#4A2816", "#4A2816"],
+    "shirt_colors": ["Kem", "Trắng", "Hồng", "Vàng"]
+  },
+  {
+    "concept_id": "B06_cao_om",
+    "title": "Cáo Ốm",
+    "collection": "Bắt Hình Bẻ Chữ",
+    "copy_formula": "F5: Visual Pun + Illustration",
+    "layout_archetype": "hybrid_graphic_poster",
+    "garment": "ao_thun_ngan_tay",
+    "print_side": "front",
+    "illustration_path": "pipeline/assets/cao_om_mascot.jpg",
+    "illustration_ink_mode": "full_color",
+    "lines": [
+      {"text": "CÁO ỐM"},
+      {"text": "SÁNG THỨ HAI LÀ PHÁT SỐT\nTHỨ SÁU TỰ KHỎI"}
+    ],
+    "brand_signoff": "HỢP TÁC XÃ NGHỈ PHÉP",
+    "ink_colors": ["#432418", "#C93B1D"],
+    "shirt_colors": ["Kem", "Trắng", "Vàng", "Hồng"]
+  }
+]
