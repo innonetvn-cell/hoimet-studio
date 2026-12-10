@@ -24,6 +24,14 @@ TPL_SRC = ROOT / "templates"
 TPL_BLANK = ROOT / "pipeline" / "templates_blank"
 FONT_BOLD = ROOT / "pipeline" / "fonts" / "Be_Vietnam_Pro_normal_700.ttf"
 FONT_MED = ROOT / "pipeline" / "fonts" / "Be_Vietnam_Pro_normal_500.ttf"
+BRAND_CONFIG_PATH = ROOT / "pipeline" / "brand_config.json"
+
+
+def load_brand_display() -> str:
+    if BRAND_CONFIG_PATH.exists():
+        cfg = json.loads(BRAND_CONFIG_PATH.read_text(encoding="utf-8"))
+        return cfg.get("display_name", "LIVAY.STUDIO")
+    return "LIVAY.STUDIO"
 
 
 def slug_color(c: str) -> str:
@@ -239,8 +247,9 @@ def render_mockups_for_spec(spec: dict, art_dir: Path, out_dir: Path, index: dic
         f_h2 = ImageFont.truetype(str(FONT_MED), 20)
         f_lbl = ImageFont.truetype(str(FONT_BOLD), 22)
 
+        brand_display = load_brand_display()
         draw.text((margin, 26), f"{spec.get('title', cid)} — {spec.get('collection', '')}", fill=(20, 20, 22), font=f_h1)
-        draw.text((margin, 70), f"Archetype: {spec['layout_archetype']}  •  Formula: {spec['copy_formula']}  •  Side: {side}", fill=(100, 96, 90), font=f_h2)
+        draw.text((margin, 70), f"{brand_display}  •  Archetype: {spec['layout_archetype']}  •  Formula: {spec['copy_formula']}  •  Side: {side}", fill=(100, 96, 90), font=f_h2)
 
         for i, (cname, arr) in enumerate(panels):
             r, c = i // 2, i % 2

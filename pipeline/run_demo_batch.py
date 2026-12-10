@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-Step 5.5: End-to-End Hơi Mệt-Style Creative Print Pipeline Runner
-Runs: 01_ideation_spec.py (originality gate) -> 02_render_print.py (300 DPI RGBA)
+Step 5.5: End-to-End livay.studio Creative Print Pipeline Runner
+Runs: 01_ideation_spec.py (originality & brand guard) -> 02_render_print.py (300 DPI RGBA)
       -> 03_mockup_studio.py (multi-colorway mockups) -> 6-concept showcase sheet.
 """
 
@@ -15,11 +15,22 @@ from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path("/home/antigravity/hoimet_studio")
 PIPELINE = ROOT / "pipeline"
+BRAND_CONFIG_PATH = PIPELINE / "brand_config.json"
 FONT_BOLD = PIPELINE / "fonts" / "Be_Vietnam_Pro_normal_700.ttf"
 FONT_MED = PIPELINE / "fonts" / "Be_Vietnam_Pro_normal_500.ttf"
 
 
-def build_6_concept_showcase(specs: list[dict], out_dir: Path):
+def load_brand_config() -> dict:
+    if BRAND_CONFIG_PATH.exists():
+        return json.loads(BRAND_CONFIG_PATH.read_text(encoding="utf-8"))
+    return {
+        "brand_name": "livay.studio",
+        "display_name": "LIVAY.STUDIO",
+        "showcase_title": "LIVAY.STUDIO — CREATIVE PRINT PIPELINE",
+    }
+
+
+def build_6_concept_showcase(specs: list[dict], out_dir: Path, showcase_name: str, title: str, cfg: dict):
     # 3 columns x 2 rows showing hero shirt mockup + isolated print badge per concept
     cols, rows = 3, 2
     cell_w, cell_h = 680, 960
@@ -34,8 +45,9 @@ def build_6_concept_showcase(specs: list[dict], out_dir: Path):
     f_t = ImageFont.truetype(str(FONT_BOLD), 24)
     f_m = ImageFont.truetype(str(FONT_MED), 17)
 
-    draw.text((margin, margin), "HƠI MỆT-STYLE CREATIVE PIPELINE — 6 ORIGINAL DEMO CONCEPTS", fill=(20, 20, 22), font=f_h1)
-    draw.text((margin, margin + 54), "300 DPI Vietnamese Typography + Clean Sticker Illustration + Multi-Colorway Garment Compositing", fill=(95, 92, 86), font=f_h2)
+    brand_name = cfg.get("brand_name", "livay.studio")
+    draw.text((margin, margin), title, fill=(20, 20, 22), font=f_h1)
+    draw.text((margin, margin + 54), f"{brand_name}  •  300 DPI Vietnamese Typography + Clean Sticker Illustration + Multi-Colorway Garment Compositing", fill=(95, 92, 86), font=f_h2)
 
     for idx, s in enumerate(specs[:6]):
         cid = s["concept_id"]
@@ -72,15 +84,20 @@ def build_6_concept_showcase(specs: list[dict], out_dir: Path):
         draw.text((x0 + 22, ty + 68), f"Formula: {s['copy_formula']}", fill=(110, 106, 98), font=f_m)
         draw.text((x0 + 22, ty + 98), f"Archetype: {s['layout_archetype']} ({s['print_side']})", fill=(180, 62, 42), font=f_m)
 
-    out_path = out_dir / "demo_6_concepts_showcase.png"
+    out_path = out_dir / showcase_name
     board.save(out_path, optimize=True)
     print(f"[DONE] Saved 6-concept showcase -> {out_path}")
 
 
 def main():
-    ap = argparse.ArgumentParser(description="Run full Hơi Mệt creative print pipeline batch.")
+    cfg = load_brand_config()
+    default_title = f"{cfg.get('display_name', 'LIVAY.STUDIO')} — 6 ORIGINAL PRINT CONCEPTS"
+
+    ap = argparse.ArgumentParser(description="Run full livay.studio creative print pipeline batch.")
     ap.add_argument("--spec", default=str(PIPELINE / "demo_concepts.json"))
     ap.add_argument("--out-dir", default=str(PIPELINE / "demo_outputs"))
+    ap.add_argument("--showcase-name", default="demo_6_concepts_showcase.png")
+    ap.add_argument("--title", default=default_title)
     ap.add_argument("--init-templates", action="store_true")
     args = ap.parse_args()
 
@@ -100,7 +117,7 @@ def main():
     subprocess.run(cmd3, check=True)
 
     specs = json.loads(Path(args.spec).read_text(encoding="utf-8"))
-    build_6_concept_showcase(specs, out_dir)
+    build_6_concept_showcase(specs, out_dir, args.showcase_name, args.title, cfg)
 
 
 if __name__ == "__main__":

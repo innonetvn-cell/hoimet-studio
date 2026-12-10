@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Step 5.3: Print-Ready 300 DPI Vietnamese Artwork Renderer (Playwright Chromium + local @font-face)
-Supports all 6 Hơi Mệt layout archetypes and exports:
+Supports all 6 livay.studio layout archetypes (inspired by streetwear typography DNA) and exports:
   - {concept_id}_print_300dpi.png  (3000x3600 transparent RGBA ready for DTG/DTF)
   - {concept_id}_artwork_rgba.png  (tight-cropped transparent RGBA for mockup compositing)
   - {concept_id}_card.png          (high-contrast readable preview card)
@@ -21,6 +21,54 @@ from playwright.sync_api import sync_playwright
 
 ROOT = Path("/home/antigravity/hoimet_studio")
 FONTS_DIR = ROOT / "pipeline" / "fonts"
+BRAND_CONFIG_PATH = ROOT / "pipeline" / "brand_config.json"
+
+DEFAULT_BRAND_CONFIG = {
+    "brand_name": "livay.studio",
+    "display_name": "LIVAY.STUDIO",
+    "handle": "@livay.studio",
+    "cursive_signature": "livay.studio",
+    "default_signoff_by_archetype": {
+        "typo_punchline_stack": "livay.studio",
+        "typo_double_read": "@livay.studio",
+        "typo_echo_kinetic": "livay.studio",
+        "typo_editorial_serif": "livay.studio",
+        "typo_two_tone_declaration": "LIVAY.STUDIO",
+        "hybrid_graphic_poster": "LIVAY.STUDIO",
+    },
+}
+
+
+def load_brand_config() -> dict:
+    if BRAND_CONFIG_PATH.exists():
+        data = json.loads(BRAND_CONFIG_PATH.read_text(encoding="utf-8"))
+        merged = dict(DEFAULT_BRAND_CONFIG)
+        merged.update(data)
+        return merged
+    return dict(DEFAULT_BRAND_CONFIG)
+
+
+def resolve_brand_field(spec: dict, field: str, arch: str, cfg: dict) -> str:
+    defaults = cfg.get("default_signoff_by_archetype", {})
+    if field not in spec or spec[field] is None:
+        if field == "brand_signoff":
+            return defaults.get(arch, cfg.get("brand_name", "livay.studio"))
+        if field == "top_handle":
+            return cfg.get("handle", "@livay.studio") if arch == "typo_punchline_stack" else ""
+        return ""
+    val = spec[field]
+    if val == "":
+        return ""
+    if val == "auto":
+        if field == "top_handle":
+            return cfg.get("handle", "@livay.studio")
+        return defaults.get(arch, cfg.get("brand_name", "livay.studio"))
+    out = str(val)
+    out = out.replace("{{brand_handle}}", cfg.get("handle", "@livay.studio"))
+    out = out.replace("{{brand_name}}", cfg.get("brand_name", "livay.studio"))
+    out = out.replace("{{brand_display}}", cfg.get("display_name", "LIVAY.STUDIO"))
+    out = out.replace("{{brand_cursive}}", cfg.get("cursive_signature", "livay.studio"))
+    return out
 
 
 def strip_white_bg_to_data_uri(img_path: Path, ink_mode: str = "full_color", tint_hex: str = "#161618") -> str:
@@ -80,12 +128,13 @@ def build_fonts_css_inline() -> str:
     return re.sub(r"url\('([^']+\.ttf)'\)", lambda m: f"url('file://{(FONTS_DIR / m.group(1)).resolve()}')", css)
 
 
-def render_archetype_html(spec: dict) -> str:
+def render_archetype_html(spec: dict, brand_cfg: dict | None = None) -> str:
     arch = spec["layout_archetype"]
     ink0 = spec["ink_colors"][0]
     ink1 = spec["ink_colors"][1] if len(spec["ink_colors"]) > 1 else ink0
     lines = spec["lines"]
-    signoff = spec.get("brand_signoff", "")
+    cfg = brand_cfg or load_brand_config()
+    signoff = resolve_brand_field(spec, "brand_signoff", arch, cfg)
     fonts_css = build_fonts_css_inline()
 
     body_html = ""
@@ -93,7 +142,7 @@ def render_archetype_html(spec: dict) -> str:
 
     if arch == "typo_punchline_stack":
         # lines: [{"role": "setup", "text": "..."}, {"role": "punchline", "text": "..."}, {"role": "sub", "text": "..."}]
-        top_handle = html.escape(spec.get("top_handle", ""))
+        top_handle = html.escape(resolve_brand_field(spec, "top_handle", arch, cfg))
         parts = []
         if top_handle:
             parts.append(f'<div class="top-handle">{top_handle}</div>')
@@ -102,7 +151,7 @@ def render_archetype_html(spec: dict) -> str:
             txt = html.escape(ln.get("text", "") if isinstance(ln, dict) else str(ln))
             parts.append(f'<div class="ln {role} fit">{txt}</div>')
         if signoff:
-            parts.append(f'<div class="signoff">{html.escape(signoff)}</div>')
+            parts.append(f'<div class="signoff fit">{html.escape(signoff)}</div>')
         body_html = "\n".join(parts)
         extra_css = f"""
         .stage {{ text-align:center; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:26px; width:2600px; }}
@@ -110,7 +159,7 @@ def render_archetype_html(spec: dict) -> str:
         .ln.setup {{ font-family:'Be Vietnam Pro'; font-weight:500; font-size:82px; line-height:1.18; letter-spacing:0.04em; color:{ink0}; text-transform:uppercase; max-width:2500px; }}
         .ln.punchline {{ font-family:'Archivo Black', 'Be Vietnam Pro'; font-weight:900; font-size:260px; line-height:0.98; letter-spacing:-0.02em; color:{ink1}; text-transform:uppercase; white-space:nowrap; }}
         .ln.sub {{ font-family:'Playfair Display', 'Be Vietnam Pro'; font-weight:700; font-size:74px; line-height:1.25; color:{ink0}; max-width:2300px; margin-top:8px; }}
-        .signoff {{ font-family:'Dancing Script', cursive; font-weight:700; font-size:118px; color:{ink0}; margin-top:16px; }}
+        .signoff {{ font-family:'Dancing Script', cursive; font-weight:700; font-size:118px; color:{ink0}; margin-top:16px; white-space:nowrap; }}
         """
 
     elif arch == "typo_double_read":
@@ -124,7 +173,7 @@ def render_archetype_html(spec: dict) -> str:
             )
             rows_html.append(f'<div class="drow fit">{seg_html}</div>')
         if signoff:
-            rows_html.append(f'<div class="signoff-dr">{html.escape(signoff)}</div>')
+            rows_html.append(f'<div class="signoff-dr fit">{html.escape(signoff)}</div>')
         body_html = '<div class="dr-wrap">' + "\n".join(rows_html) + "</div>"
         extra_css = f"""
         .stage {{ display:flex; flex-direction:column; align-items:center; justify-content:center; width:2650px; }}
@@ -132,7 +181,7 @@ def render_archetype_html(spec: dict) -> str:
         .drow {{ display:flex; flex-wrap:nowrap; align-items:baseline; gap:28px; white-space:nowrap; }}
         .seg.big {{ font-family:'Anton', 'Be Vietnam Pro'; font-weight:900; font-size:245px; line-height:1.06; color:{ink0}; text-transform:uppercase; letter-spacing:0.01em; }}
         .seg.small {{ font-family:'Be Vietnam Pro'; font-weight:500; font-size:70px; line-height:1.05; color:{ink1}; text-transform:uppercase; letter-spacing:0.03em; }}
-        .signoff-dr {{ align-self:flex-end; font-family:'Be Vietnam Pro'; font-weight:700; font-size:44px; letter-spacing:0.08em; color:{ink0}; opacity:0.85; margin-top:16px; }}
+        .signoff-dr {{ align-self:flex-end; font-family:'Be Vietnam Pro'; font-weight:700; font-size:44px; letter-spacing:0.08em; color:{ink0}; opacity:0.85; margin-top:16px; white-space:nowrap; }}
         """
 
     elif arch == "typo_echo_kinetic":
@@ -145,7 +194,7 @@ def render_archetype_html(spec: dict) -> str:
             for dy, op in offsets
         )
         sub_html = f'<div class="echo-sub">{sub_txt}</div>' if sub_txt else ""
-        sig_html = f'<div class="echo-sig">{html.escape(signoff)}</div>' if signoff else ""
+        sig_html = f'<div class="echo-sig fit">{html.escape(signoff)}</div>' if signoff else ""
         body_html = f'<div class="echo-box"><div class="echo-ghost">{main_txt}</div>{layers}</div>{sub_html}{sig_html}'
         extra_css = f"""
         .stage {{ display:flex; flex-direction:column; align-items:center; justify-content:center; width:2600px; }}
@@ -154,7 +203,7 @@ def render_archetype_html(spec: dict) -> str:
         .echo-ghost {{ visibility:hidden; }}
         .echo-layer {{ position:absolute; }}
         .echo-sub {{ font-family:'Be Vietnam Pro'; font-weight:600; font-size:66px; letter-spacing:0.05em; color:{ink1}; margin-top:20px; text-transform:uppercase; }}
-        .echo-sig {{ font-family:'Dancing Script', cursive; font-weight:700; font-size:128px; color:{ink0}; margin-top:24px; }}
+        .echo-sig {{ font-family:'Dancing Script', cursive; font-weight:700; font-size:128px; color:{ink0}; margin-top:24px; white-space:nowrap; }}
         """
 
     elif arch == "typo_editorial_serif":
@@ -164,26 +213,26 @@ def render_archetype_html(spec: dict) -> str:
             cls = "ed-main fit" if idx < 2 else "ed-sub"
             rows.append(f'<div class="{cls}">{txt}</div>')
         if signoff:
-            rows.append(f'<div class="ed-sig">{html.escape(signoff)}</div>')
+            rows.append(f'<div class="ed-sig fit">{html.escape(signoff)}</div>')
         body_html = "\n".join(rows)
         extra_css = f"""
         .stage {{ display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; width:2560px; gap:10px; }}
         .ed-main {{ font-family:'Playfair Display', serif; font-weight:900; font-style:italic; font-size:245px; line-height:0.90; letter-spacing:-0.035em; color:{ink0}; white-space:nowrap; }}
         .ed-sub {{ font-family:'Playfair Display', serif; font-weight:700; font-size:86px; color:{ink1}; margin-top:28px; letter-spacing:0.02em; }}
-        .ed-sig {{ font-family:'Playfair Display', serif; font-weight:700; font-size:66px; color:{ink0}; margin-top:34px; letter-spacing:-0.01em; }}
+        .ed-sig {{ font-family:'Playfair Display', serif; font-weight:700; font-size:66px; color:{ink0}; margin-top:34px; letter-spacing:-0.01em; white-space:nowrap; }}
         """
 
     elif arch == "typo_two_tone_declaration":
         # lines[0]: bold uppercase block (multi-line via \n), lines[1]: tall thin uppercase contrast block
         top_txt = html.escape(lines[0]["text"] if isinstance(lines[0], dict) else str(lines[0])).replace("\n", "<br/>")
         bot_txt = html.escape((lines[1]["text"] if isinstance(lines[1], dict) else str(lines[1])) if len(lines) > 1 else "").replace("\n", "<br/>")
-        sig_html = f'<div class="tt-sig">{html.escape(signoff)}</div>' if signoff else ""
+        sig_html = f'<div class="tt-sig fit">{html.escape(signoff)}</div>' if signoff else ""
         body_html = f'<div class="tt-top fit">{top_txt}</div><div class="tt-bot fit">{bot_txt}</div>{sig_html}'
         extra_css = f"""
         .stage {{ display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; width:2560px; gap:82px; }}
         .tt-top {{ font-family:'Archivo Black', 'Be Vietnam Pro'; font-weight:900; font-size:175px; line-height:1.08; color:{ink0}; text-transform:uppercase; letter-spacing:-0.01em; }}
         .tt-bot {{ font-family:'Be Vietnam Pro'; font-weight:400; font-size:165px; line-height:1.15; color:{ink1}; text-transform:uppercase; letter-spacing:0.05em; }}
-        .tt-sig {{ font-family:'Be Vietnam Pro'; font-weight:700; font-size:48px; letter-spacing:0.14em; color:{ink0}; opacity:0.85; text-transform:uppercase; margin-top:-20px; }}
+        .tt-sig {{ font-family:'Be Vietnam Pro'; font-weight:700; font-size:48px; letter-spacing:0.14em; color:{ink0}; opacity:0.85; text-transform:uppercase; margin-top:-20px; white-space:nowrap; }}
         """
 
     elif arch == "hybrid_graphic_poster":
@@ -194,7 +243,7 @@ def render_archetype_html(spec: dict) -> str:
         data_uri = strip_white_bg_to_data_uri(ill_path, ink_mode=ink_mode, tint_hex=ink0)
         head_txt = html.escape(lines[0]["text"] if isinstance(lines[0], dict) else str(lines[0]))
         sub_txt = html.escape((lines[1]["text"] if isinstance(lines[1], dict) else str(lines[1])) if len(lines) > 1 else "").replace("\n", "<br/>")
-        sig_html = f'<div class="hy-sig">{html.escape(signoff)}</div>' if signoff else ""
+        sig_html = f'<div class="hy-sig fit">{html.escape(signoff)}</div>' if signoff else ""
         body_html = f"""
           <div class="hy-head fit">{head_txt}</div>
           <img class="hy-art" src="{data_uri}" />
@@ -206,7 +255,7 @@ def render_archetype_html(spec: dict) -> str:
         .hy-head {{ font-family:'Bungee', 'Archivo Black', 'Be Vietnam Pro'; font-weight:900; font-size:235px; line-height:1.02; color:{ink0}; text-transform:uppercase; letter-spacing:0.01em; white-space:nowrap; }}
         .hy-art {{ max-width:1750px; max-height:1550px; width:auto; height:auto; object-fit:contain; }}
         .hy-sub {{ font-family:'Be Vietnam Pro'; font-weight:800; font-size:96px; line-height:1.22; color:{ink1}; text-transform:uppercase; letter-spacing:0.02em; max-width:2300px; }}
-        .hy-sig {{ font-family:'Be Vietnam Pro'; font-weight:800; font-size:52px; letter-spacing:0.12em; color:{ink0}; text-transform:uppercase; margin-top:12px; }}
+        .hy-sig {{ font-family:'Be Vietnam Pro'; font-weight:800; font-size:52px; letter-spacing:0.12em; color:{ink0}; text-transform:uppercase; margin-top:12px; white-space:nowrap; }}
         """
 
     return f"""<!doctype html>

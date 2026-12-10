@@ -7,13 +7,13 @@
     "layout_archetype": "typo_punchline_stack",
     "garment": "ao_thun_ngan_tay",
     "print_side": "back",
-    "top_handle": "@hoimet.lab",
+    "top_handle": "{{brand_handle}}",
     "lines": [
       {"role": "setup", "text": "ÁP LỰC TẠO NÊN KIM CƯƠNG"},
       {"role": "punchline", "text": "CÒN TÔI THÀNH ĐẤT SÉT"},
       {"role": "sub", "text": "mềm nhũn từ sáng thứ Hai."}
     ],
-    "brand_signoff": "Chill Outside",
+    "brand_signoff": "{{brand_cursive}}",
     "ink_colors": ["#18181B", "#18181B"],
     "shirt_colors": ["Kem", "Trắng", "Vàng", "Hồng"]
   },
@@ -46,7 +46,7 @@
         ]
       }
     ],
-    "brand_signoff": "@hoimet.lab",
+    "brand_signoff": "{{brand_handle}}",
     "ink_colors": ["#141416", "#3A3835"],
     "shirt_colors": ["Trắng", "Kem", "Hồng", "Vàng"]
   },
@@ -62,7 +62,7 @@
       {"text": "SẬP NGUỒN RỒI"},
       {"text": "ĐỪNG HỎI CHẠY DEADLINE NỮA"}
     ],
-    "brand_signoff": "Chill Outside",
+    "brand_signoff": "{{brand_cursive}}",
     "ink_colors": ["#F7F5EE", "#E6D4B8"],
     "shirt_colors": ["Đen", "Navy"]
   },
@@ -79,7 +79,7 @@
       {"text": "chuyên nghiệp"},
       {"text": "từ 11 giờ đêm đến 4 giờ sáng"}
     ],
-    "brand_signoff": "chill club",
+    "brand_signoff": "{{brand_name}}",
     "ink_colors": ["#F5989D", "#FBE3E5"],
     "shirt_colors": ["Navy", "Đen"]
   },
@@ -95,7 +95,7 @@
       {"text": "EM KHÔNG PHẢI\nNGƯỜI MÊ TRÀ SỮA"},
       {"text": "EM CHỈ ĐANG\nBÙ ĐƯỜNG CHỐNG SỐC"}
     ],
-    "brand_signoff": "DAILY SURVIVAL",
+    "brand_signoff": "DAILY SURVIVAL • {{brand_display}}",
     "ink_colors": ["#1E7D4B", "#1E7D4B"],
     "shirt_colors": ["Hồng", "Kem", "Trắng", "Vàng"]
   },
@@ -113,7 +113,7 @@
       {"text": "CHÁY TÚI"},
       {"text": "LƯƠNG VỀ HÔM QUA\nHÔM NAY CÒN CÁI NỊT"}
     ],
-    "brand_signoff": "MÊ TIỀN CLUB",
+    "brand_signoff": "MÊ TIỀN CLUB • {{brand_display}}",
     "ink_colors": ["#4A2C1D", "#C84B24"],
     "shirt_colors": ["Kem", "Trắng", "Vàng", "Hồng"]
   }

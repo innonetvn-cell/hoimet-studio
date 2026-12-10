@@ -1,0 +1,29 @@
+{
+  "brand_name": "livay.studio",
+  "display_name": "LIVAY.STUDIO",
+  "handle": "@livay.studio",
+  "cursive_signature": "livay.studio",
+  "default_signoff_by_archetype": {
+    "typo_punchline_stack": "livay.studio",
+    "typo_double_read": "@livay.studio",
+    "typo_echo_kinetic": "livay.studio",
+    "typo_editorial_serif": "livay.studio",
+    "typo_two_tone_declaration": "LIVAY.STUDIO",
+    "hybrid_graphic_poster": "LIVAY.STUDIO"
+  },
+  "showcase_title": "LIVAY.STUDIO — CREATIVE PRINT PIPELINE",
+  "forbidden_brand_fields": [
+    "hoimet",
+    "hoi met",
+    "hoimet.co",
+    "hoimet.lab",
+    "chill outside",
+    "chill club"
+  ],
+  "forbidden_copy_tokens": [
+    "hoimet",
+    "hoimet.co",
+    "hoimet.lab",
+    "chill outside"
+  ]
+}

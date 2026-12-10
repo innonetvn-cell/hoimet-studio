@@ -7,13 +7,13 @@
     "layout_archetype": "typo_punchline_stack",
     "garment": "ao_thun_ngan_tay",
     "print_side": "back",
-    "top_handle": "@hoimet.lab",
+    "top_handle": "{{brand_handle}}",
     "lines": [
       {"role": "setup", "text": "TƯỞNG ĐI LÀM ĐỂ THOÁT NGHÈO"},
       {"role": "punchline", "text": "AI NGỜ THOÁT VỊ ĐĨA ĐỆM"},
       {"role": "sub", "text": "lương chưa thấy tăng, cột sống tăng độ cong."}
     ],
-    "brand_signoff": "Chill Outside",
+    "brand_signoff": "{{brand_cursive}}",
     "ink_colors": ["#18181B", "#B8291E"],
     "shirt_colors": ["Kem", "Trắng", "Vàng", "Hồng"]
   },
@@ -46,7 +46,7 @@
         ]
       }
     ],
-    "brand_signoff": "(nhưng sợ đói nên vẫn nghe)",
+    "brand_signoff": "(nhưng sợ đói nên vẫn nghe) • {{brand_handle}}",
     "ink_colors": ["#141416", "#3A3835"],
     "shirt_colors": ["Trắng", "Kem", "Vàng", "Hồng"]
   },
@@ -62,7 +62,7 @@
       {"text": "CHÓNG MẶT QUÁ"},
       {"text": "TỪ LÚC MỞ FILE EXCEL"}
     ],
-    "brand_signoff": "Chill Outside",
+    "brand_signoff": "{{brand_cursive}}",
     "ink_colors": ["#F7F5EE", "#B7E4C7"],
     "shirt_colors": ["Đen", "Navy"]
   },
@@ -79,7 +79,7 @@
       {"text": "part-time"},
       {"text": "chỉ hướng ngoại khi có người bao ăn"}
     ],
-    "brand_signoff": "chill club",
+    "brand_signoff": "{{brand_name}}",
     "ink_colors": ["#F6D98B", "#FFF2CC"],
     "shirt_colors": ["Navy", "Đen"]
   },
@@ -95,7 +95,7 @@
       {"text": "TÔI KHÔNG PHẢI\nNGHIỆN CÀ PHÊ"},
       {"text": "TÔI CHỈ CẦN NÓ\nĐỂ ĐỠ CHỬI ĐỒNG NGHIỆP"}
     ],
-    "brand_signoff": "CAFFEINE THERAPY",
+    "brand_signoff": "CAFFEINE THERAPY • {{brand_display}}",
     "ink_colors": ["#4A2816", "#4A2816"],
     "shirt_colors": ["Kem", "Trắng", "Hồng", "Vàng"]
   },
@@ -113,7 +113,7 @@
       {"text": "CÁO ỐM"},
       {"text": "SÁNG THỨ HAI LÀ PHÁT SỐT\nTHỨ SÁU TỰ KHỎI"}
     ],
-    "brand_signoff": "HỢP TÁC XÃ NGHỈ PHÉP",
+    "brand_signoff": "HỢP TÁC XÃ NGHỈ PHÉP • {{brand_display}}",
     "ink_colors": ["#432418", "#C93B1D"],
     "shirt_colors": ["Kem", "Trắng", "Vàng", "Hồng"]
   }

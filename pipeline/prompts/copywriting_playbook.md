@@ -1,12 +1,15 @@
-# HƠI MỆT Creative Print Copywriting & Art Direction Playbook
+# LIVAY.STUDIO — Creative Print Copywriting & Art Direction Playbook
 
 ## 1. Brand Voice & Anti-Slop Rules
-- **Core Persona:** Chill Outside, Hơi Mệt Inside — tự trào duyên dáng, hơi "cột sống", hơi lười nhưng có gu, cười nhẹ vào áp lực công sở, tình yêu, tiền bạc và đời thường của người trẻ Việt Nam.
+- **Brand Identity & Config:** Toàn bộ chữ ký / handle thương hiệu lấy chuẩn từ `pipeline/brand_config.json` (`{{brand_handle}}` → `@livay.studio`, `{{brand_cursive}}` → `livay.studio`, `{{brand_display}}` → `LIVAY.STUDIO`).
+- **Core Persona (`livay.studio`):** Tự trào duyên dáng, hơi "cột sống", hơi lười nhưng có gu, cười nhẹ vào áp lực công sở, tình yêu, tiền bạc và đời thường của người trẻ Việt Nam.
 - **Golden Word-Count Sweet Spot:** **4–12 từ** (hiếm khi quá 14 từ). Càng ngắn, punchline càng đắt.
 - **Rhythm Rule:** Tách ý theo **nhịp thở thị giác (2–4 dòng)**:
   - Dòng 1: Setup / Bối cảnh bình thản (chữ nhỏ, tracking rộng hoặc sans mỏng).
   - Dòng 2–3: **PUNCHLINE** (display đậm, kích thước áp đảo 3×–5× dòng setup).
-  - Dòng cuối (tùy chọn): Deadpan twist hoặc brand sign-off (`@hoimet`, `Hoimet.co`, `hoimet`).
+  - Dòng cuối (tùy chọn): Deadpan twist hoặc brand sign-off dùng token chuẩn (`{{brand_handle}}` / `{{brand_cursive}}` / `{{brand_display}}` hoặc `"auto"`).
+- **Brand Integrity Guard (Cấm tuyệt đối):**
+  - Không để lọt tên thương hiệu đối thủ hoặc nhãn cũ (`hoimet`, `@hoimet`, `hoimet.lab`, `Chill Outside`, `chill club`) vào `top_handle`, `brand_signoff` hay câu chữ in trên áo (`01_ideation_spec.py` sẽ tự động block).
 - **Anti-AI-Slop Rules (Cấm tuyệt đối):**
   - Cấm câu sáo rỗng motivational kiểu "Hãy cứ mơ đi", "Chinh phục đỉnh cao", "Năng lượng tích cực mỗi ngày".
   - Cấm văn dịch ("Tôi là một người quá lười để làm việc hôm nay" -> phải viết tự nhiên kiểu Việt: "QUÁ LƯỜI ĐỂ ĐI LÀM" hoặc "SÁNG DẬY CHỈ MUỐN XIN NGHỈ").
@@ -15,9 +18,9 @@
 
 ---
 
-## 2. The 7 Proven Hơi Mệt Copywriting Formulas
+## 2. The 7 Proven Copywriting Formulas (Market Benchmark DNA)
 
-| # | Formula Name | Structure | Real Brand Benchmark | Original Prompt Pattern |
+| # | Formula Name | Structure | Market Benchmark (hoimet.co) | Original Prompt Pattern |
 |---|---|---|---|---|
 | **F1** | **Setup → Contrast Punchline** | `[Điều tốt đẹp/thiếu thốn]` + `NHƯNG` + `[SỰ THẬT PHŨ PHÀNG]` | *"THIẾU TẤT CẢ NHƯNG **THỪA CÂN**"* | *"Không có [thứ ai cũng muốn] nhưng dư [khuyết điểm đáng yêu]"* |
 | **F2** | **Big-Small Optical Double-Read** | Chữ TO đọc thành 1 câu ngầu/hổ báo; chữ NHỎ xen kẽ bẻ lái thành câu chịu trận/chiều chuộng | *"TÔI [VẤT] VẢ [ĐỂ] VỢ TÔI [THONG THẢ] CẢ NGÀY"* | 4–6 chữ **IN ĐẬM TO** đứng cạnh 2–4 từ nối *mảnh nhỏ* tạo 2 tầng nghĩa đối lập |
@@ -32,7 +35,7 @@
 ## 3. Master LLM Ideation System Prompt (Copy-Paste Ready)
 
 ```text
-Bạn là Creative Copywriter & Art Director cho local brand streetwear Việt Nam phong cách "Chill Outside, Hơi Mệt Inside".
+Bạn là Creative Copywriter & Art Director cho local brand streetwear Việt Nam **livay.studio** (tinh thần tự trào duyên dáng, hơi "cột sống", thực tế, có gu nhưng không motivational sáo rỗng).
 Hãy đề xuất [N] ý tưởng mẫu in áo thun (ngắn tay & dài tay) thuộc bộ sưu tập "[TÊN COLLECTION — vd: Chuyện Công Sở / Cột Sống Người Trẻ / Con Sen / Giải Khát / Mê Tiền]".
 
 YÊU CẦU BẮT BUỘC:
@@ -46,7 +49,8 @@ YÊU CẦU BẮT BUỘC:
    - `typo_two_tone_declaration`: 2 dòng đối lập — dòng trên in đậm nén, dòng dưới nét mảnh cao.
    - `hybrid_graphic_poster`: Tiêu đề bẻ chữ / confession + minh họa (không có chữ trong ảnh minh họa!).
 4. Nếu chọn `hybrid_graphic_poster`, viết `illustration_prompt` bằng tiếng Anh mô tả nhân vật/vật thể theo style flat vector / bold ink outline / risograph trên nền trắng tinh `#FFFFFF`, **NO TEXT IN IMAGE**.
-5. Xuất JSON chuẩn để đưa thẳng vào `pipeline/01_ideation_spec.py` kiểm tra trùng lặp & render 300 DPI.
+5. Brand sign-off & handle (`top_handle`, `brand_signoff`): dùng token chuẩn của `pipeline/brand_config.json` (`{{brand_handle}}` -> `@livay.studio`, `{{brand_cursive}}` -> `livay.studio`, `{{brand_display}}` -> `LIVAY.STUDIO`). Tuyệt đối không dùng tên brand cũ hay đối thủ (`hoimet`, `hoimet.lab`, `Chill Outside`, `chill club`).
+6. Xuất JSON chuẩn để đưa thẳng vào `pipeline/01_ideation_spec.py` kiểm tra trùng lặp & render 300 DPI.
 ```
 
 ---

@@ -1,6 +1,6 @@
-# Hơi Mệt Studio (`hoimet.co` Archive & 300 DPI Creative Print Pipeline)
+# Hơi Mệt Studio (`hoimet.co` Archive & `livay.studio` 300 DPI Creative Print Pipeline)
 
-Kho dữ liệu đầy đủ sản phẩm áo thun ngắn tay & dài tay được crawl từ [`hoimet.co`](https://hoimet.co/), tách nền mẫu in chính xác từng pixel, đọc chữ OCR tiếng Việt (`vie+eng`), kèm bộ pipeline tự động sáng tạo & xuất file in 300 DPI phong cách Hơi Mệt.
+Kho dữ liệu đầy đủ sản phẩm áo thun ngắn tay & dài tay được crawl từ [`hoimet.co`](https://hoimet.co/), tách nền mẫu in chính xác từng pixel, đọc chữ OCR tiếng Việt (`vie+eng`), kèm bộ pipeline tự động sáng tạo & xuất file in 300 DPI cấu hình thương hiệu **`livay.studio`** (`pipeline/brand_config.json`).
 
 ## Thống kê dữ liệu trong repo
 
@@ -27,14 +27,16 @@ hoimet_studio/
 │   ├── index.html                       # Web explorer offline tìm kiếm có/không dấu
 │   └── contact_sheets/                  # 10 bảng tổng hợp ảnh theo collection
 ├── pipeline/
+│   ├── brand_config.json                # Cấu hình thương hiệu livay.studio & Brand Leak Guard
 │   ├── prompts/copywriting_playbook.md  # 7 công thức copywriting & art-direction
 │   ├── fonts/                           # 25 font Google Fonts Việt hóa cục bộ (.ttf)
 │   ├── templates_blank/                 # 22 phôi áo trống sạch logo (8 màu ngắn tay + dài tay)
-│   ├── 01_ideation_spec.py              # Validator + kiểm tra trùng lặp với 1,350 mẫu gốc
+│   ├── 01_ideation_spec.py              # Validator + Brand Guard + check trùng 1,350 mẫu gốc
 │   ├── 02_render_print.py               # Renderer 300 DPI (3000x3600 RGBA) cho 6 layout archetypes
 │   ├── 03_mockup_studio.py              # Ghép áo tự động đa màu + cận cảnh + lookbook 4 màu
-│   ├── demo_concepts.json               # 6 concept gốc mới chạy thử nghiệm
-│   └── demo_outputs/                    # Artwork 300 DPI + mockup + lookbook 6 mẫu demo
+│   ├── demo_concepts.json               # 6 concept thử nghiệm (livay.studio)
+│   ├── demo_outputs/                    # Artwork 300 DPI + mockup + lookbook 6 mẫu demo
+│   └── batch_01/                        # Batch 01 — 6 mẫu in mới 100% (livay.studio)
 ├── scripts/                             # Bộ script crawl, trừ nền phôi áo, OCR & build gallery
 └── docs/REPORT.md                       # Báo cáo phân tích chi tiết Brand DNA & Pipeline
 ```

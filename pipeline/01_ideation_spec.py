@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-Step 5.2: Concept Spec Validator & Originality / Anti-Duplication Gate
-against the full crawled hoimet.co unique design archive.
+Step 5.2: livay.studio Creative Print Concept Validator, Brand Leak Guard & Originality Gate
+against the crawled hoimet.co unique design archive (reference anti-duplication corpus).
 """
 
 import argparse
@@ -13,6 +13,60 @@ from pathlib import Path
 
 ROOT = Path("/home/antigravity/hoimet_studio")
 DATA_DIR = ROOT / "data"
+BRAND_CONFIG_PATH = ROOT / "pipeline" / "brand_config.json"
+
+DEFAULT_BRAND_CONFIG = {
+    "brand_name": "livay.studio",
+    "display_name": "LIVAY.STUDIO",
+    "handle": "@livay.studio",
+    "cursive_signature": "livay.studio",
+    "default_signoff_by_archetype": {
+        "typo_punchline_stack": "livay.studio",
+        "typo_double_read": "@livay.studio",
+        "typo_echo_kinetic": "livay.studio",
+        "typo_editorial_serif": "livay.studio",
+        "typo_two_tone_declaration": "LIVAY.STUDIO",
+        "hybrid_graphic_poster": "LIVAY.STUDIO",
+    },
+    "forbidden_brand_fields": [
+        "hoimet",
+        "hoi met",
+        "hoimet.co",
+        "hoimet.lab",
+        "chill outside",
+        "chill club",
+    ],
+    "forbidden_copy_tokens": [
+        "hoimet",
+        "hoimet.co",
+        "hoimet.lab",
+        "chill outside",
+    ],
+}
+
+
+def load_brand_config() -> dict:
+    if BRAND_CONFIG_PATH.exists():
+        data = json.loads(BRAND_CONFIG_PATH.read_text(encoding="utf-8"))
+        merged = dict(DEFAULT_BRAND_CONFIG)
+        merged.update(data)
+        return merged
+    return dict(DEFAULT_BRAND_CONFIG)
+
+
+def resolve_brand_tokens(val: str, cfg: dict, arch: str = "", field: str = "brand_signoff") -> str:
+    if not val:
+        return ""
+    if val == "auto":
+        if field == "top_handle":
+            return cfg.get("handle", "@livay.studio")
+        return cfg.get("default_signoff_by_archetype", {}).get(arch, cfg.get("brand_name", "livay.studio"))
+    out = val
+    out = out.replace("{{brand_handle}}", cfg.get("handle", "@livay.studio"))
+    out = out.replace("{{brand_name}}", cfg.get("brand_name", "livay.studio"))
+    out = out.replace("{{brand_display}}", cfg.get("display_name", "LIVAY.STUDIO"))
+    out = out.replace("{{brand_cursive}}", cfg.get("cursive_signature", "livay.studio"))
+    return out
 
 VALID_ARCHETYPES = {
     "typo_punchline_stack",
@@ -91,9 +145,10 @@ def extract_concept_text(spec: dict) -> str:
     return " ".join(p for p in parts if p).strip()
 
 
-def validate_spec(spec: dict, refs: list[dict]) -> dict:
+def validate_spec(spec: dict, refs: list[dict], brand_cfg: dict | None = None) -> dict:
     errors = []
     warnings = []
+    brand_cfg = brand_cfg or load_brand_config()
 
     req = ["concept_id", "collection", "copy_formula", "layout_archetype", "print_side", "lines", "ink_colors", "shirt_colors"]
     for k in req:
@@ -106,6 +161,18 @@ def validate_spec(spec: dict, refs: list[dict]) -> dict:
 
     if arch == "hybrid_graphic_poster" and not spec.get("illustration_path"):
         warnings.append("hybrid_graphic_poster has no illustration_path set yet")
+
+    # Brand Leak Guard on top_handle & brand_signoff
+    resolved_handle = resolve_brand_tokens(str(spec.get("top_handle", "") or ""), brand_cfg, arch, "top_handle")
+    resolved_signoff = resolve_brand_tokens(str(spec.get("brand_signoff", "") or ""), brand_cfg, arch, "brand_signoff")
+    for field_name, val in [("top_handle", resolved_handle), ("brand_signoff", resolved_signoff)]:
+        raw_low = val.lower()
+        norm_val = norm_text(val)
+        for tok in brand_cfg.get("forbidden_brand_fields", []):
+            tok_low = tok.lower()
+            tok_norm = norm_text(tok)
+            if tok_low in raw_low or (tok_norm and tok_norm in norm_val):
+                errors.append(f"Competitor brand leak in {field_name}: '{tok}' (expected {brand_cfg['brand_name']})")
 
     print_parts = []
     for ln in spec.get("lines", []):
@@ -120,6 +187,15 @@ def validate_spec(spec: dict, refs: list[dict]) -> dict:
     full_txt = print_txt or spec.get("title", "")
     n_txt = norm_text(full_txt)
     t_set = norm_tokens(f"{spec.get('title', '')} {full_txt}")
+
+    # Competitor brand token leak check in copy / title
+    combined_copy_raw = f"{spec.get('title', '')} {full_txt}".lower()
+    combined_copy_norm = norm_text(combined_copy_raw)
+    for tok in brand_cfg.get("forbidden_copy_tokens", []):
+        tok_low = tok.lower()
+        tok_norm = norm_text(tok)
+        if tok_low in combined_copy_raw or (tok_norm and tok_norm in combined_copy_norm):
+            errors.append(f"Competitor brand token in copy: '{tok}'")
 
     # Anti-slop phrase check
     for slop in SLOP_PHRASES:
@@ -156,7 +232,7 @@ def validate_spec(spec: dict, refs: list[dict]) -> dict:
 
     is_duplicate = any(m["exact_title_hit"] or m["substring_hit"] or m["jaccard"] >= 0.65 for m in top_matches)
     if is_duplicate:
-        errors.append(f"Too similar to existing Hơi Mệt design: {top_matches[0]}")
+        errors.append(f"Too similar to existing hoimet.co reference design: {top_matches[0]}")
 
     return {
         "concept_id": spec.get("concept_id"),
@@ -171,19 +247,20 @@ def validate_spec(spec: dict, refs: list[dict]) -> dict:
 
 
 def main():
-    ap = argparse.ArgumentParser(description="Validate Hơi Mệt print concept specs & run originality gate.")
+    ap = argparse.ArgumentParser(description="Validate livay.studio print concept specs, brand identity & originality gate.")
     ap.add_argument("spec_json", help="Path to JSON file containing a concept dict or list of concept dicts")
     args = ap.parse_args()
 
     raw = json.loads(Path(args.spec_json).read_text(encoding="utf-8"))
     specs = raw if isinstance(raw, list) else [raw]
     refs = load_reference_corpus()
-    print(f"[gate] Checking {len(specs)} concepts against {len(refs)} crawled Hơi Mệt designs...")
+    brand_cfg = load_brand_config()
+    print(f"[gate] Brand={brand_cfg['brand_name']} | Checking {len(specs)} concepts against {len(refs)} crawled hoimet.co reference designs...")
 
     reports = []
     all_ok = True
     for s in specs:
-        rep = validate_spec(s, refs)
+        rep = validate_spec(s, refs, brand_cfg)
         reports.append(rep)
         status = "PASS" if rep["valid"] else "FAIL"
         print(f"  [{status}] {rep['concept_id']} | '{rep['title']}' | words={rep['word_count']} | max_sim={rep['max_similarity']}")
