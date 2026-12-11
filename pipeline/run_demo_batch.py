@@ -75,7 +75,9 @@ def build_6_concept_showcase(specs: list[dict], out_dir: Path, showcase_name: st
     rows = max(1, -(-len(shown) // cols))
     cell_w, cell_h = 680, 960
     margin, gap, header_h = 44, 28, 120
-    W = margin * 2 + cols * cell_w + (cols - 1) * gap
+    grid_w = cols * cell_w + (cols - 1) * gap
+    W = max(margin * 2 + grid_w, 1560)  # keep room for the title when only 1-2 concepts are shown
+    x_off = (W - margin * 2 - grid_w) // 2
     H = margin + header_h + rows * cell_h + (rows - 1) * gap + margin
 
     board = Image.new("RGB", (W, H), (245, 243, 238))
@@ -92,7 +94,7 @@ def build_6_concept_showcase(specs: list[dict], out_dir: Path, showcase_name: st
     for idx, s in enumerate(shown):
         cid = s["concept_id"]
         r, c = idx // cols, idx % cols
-        x0 = margin + c * (cell_w + gap)
+        x0 = margin + x_off + c * (cell_w + gap)
         y0 = margin + header_h + r * (cell_h + gap)
 
         draw.rounded_rectangle([x0, y0, x0 + cell_w, y0 + cell_h], radius=18, fill=(255, 255, 255), outline=(224, 220, 212), width=2)
