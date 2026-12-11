@@ -12,6 +12,7 @@ import argparse
 import base64
 import html
 import json
+import sys
 from pathlib import Path
 
 import cv2
@@ -21,6 +22,8 @@ from playwright.sync_api import sync_playwright
 
 ROOT = Path("/home/antigravity/hoimet_studio")
 FONTS_DIR = ROOT / "pipeline" / "fonts"
+sys.path.insert(0, str(ROOT / "pipeline"))
+import hand_lettering as HL  # noqa: E402  (hand-drawn Vietnamese lettering archetypes)
 BRAND_CONFIG_PATH = ROOT / "pipeline" / "brand_config.json"
 
 DEFAULT_BRAND_CONFIG = {
@@ -136,9 +139,11 @@ def render_archetype_html(spec: dict, brand_cfg: dict | None = None) -> str:
     cfg = brand_cfg or load_brand_config()
     signoff = resolve_brand_field(spec, "brand_signoff", arch, cfg)
     fonts_css = build_fonts_css_inline()
+    hand_css = HL.hand_fonts_css()
 
     body_html = ""
     extra_css = ""
+    hand_js = ""
 
     if arch == "typo_punchline_stack":
         # lines: [{"role": "setup", "text": "..."}, {"role": "punchline", "text": "..."}, {"role": "sub", "text": "..."}]
@@ -258,12 +263,27 @@ def render_archetype_html(spec: dict, brand_cfg: dict | None = None) -> str:
         .hy-sig {{ font-family:'Be Vietnam Pro'; font-weight:800; font-size:52px; letter-spacing:0.12em; color:{ink0}; text-transform:uppercase; margin-top:12px; white-space:nowrap; }}
         """
 
+    elif arch in HL.HAND_ARCHETYPES:
+        body_html, extra_css, _used = HL.build_hand(spec, ink0, ink1, signoff)
+        hand_js = HL.FIT_JS
+
+    else:
+        raise ValueError(f"Unknown layout_archetype: {arch}")
+
+    # optional hand-inked edge roughness on the classic archetypes too:  "texture": "hand_ink"
+    if arch not in HL.HAND_ARCHETYPES and spec.get("texture") == "hand_ink":
+        import hashlib
+        seed = int(hashlib.sha1(spec["concept_id"].encode()).hexdigest()[:4], 16) % 97
+        body_html = HL.ROUGH_FILTER.format(seed=seed, scale=5) + body_html
+        extra_css += "\n.stage{filter:url(#rough);}\n"
+
     return f"""<!doctype html>
 <html lang="vi">
 <head>
 <meta charset="utf-8" />
 <style>
 {fonts_css}
+{hand_css}
 * {{ box-sizing: border-box; }}
 html, body {{ margin:0; padding:0; width:3000px; height:3600px; background:transparent; display:flex; align-items:center; justify-content:center; overflow:hidden; }}
 {extra_css}
@@ -293,6 +313,7 @@ if (ghost) {{
     document.querySelectorAll('.echo-layer').forEach(l => l.style.fontSize = fs + 'px');
   }}
 }}
+{hand_js}
 </script>
 </body>
 </html>

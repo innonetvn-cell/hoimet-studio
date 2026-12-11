@@ -1,0 +1,55 @@
+@font-face { font-family:'Sedgwick Ave Display'; font-style:normal; font-weight:400; font-display:swap; src:url('Sedgwick_Ave_Display.ttf') format('truetype'); }
+@font-face { font-family:'Protest Revolution'; font-style:normal; font-weight:400; font-display:swap; src:url('Protest_Revolution.ttf') format('truetype'); }
+@font-face { font-family:'Protest Riot'; font-style:normal; font-weight:400; font-display:swap; src:url('Protest_Riot.ttf') format('truetype'); }
+@font-face { font-family:'Protest Strike'; font-style:normal; font-weight:400; font-display:swap; src:url('Protest_Strike.ttf') format('truetype'); }
+@font-face { font-family:'Protest Guerrilla'; font-style:normal; font-weight:400; font-display:swap; src:url('Protest_Guerrilla.ttf') format('truetype'); }
+@font-face { font-family:'Road Rage'; font-style:normal; font-weight:400; font-display:swap; src:url('Road_Rage.ttf') format('truetype'); }
+@font-face { font-family:'Bangers'; font-style:normal; font-weight:400; font-display:swap; src:url('Bangers.ttf') format('truetype'); }
+@font-face { font-family:'Cherry Bomb One'; font-style:normal; font-weight:400; font-display:swap; src:url('Cherry_Bomb_One.ttf') format('truetype'); }
+@font-face { font-family:'Barriecito'; font-style:normal; font-weight:400; font-display:swap; src:url('Barriecito.ttf') format('truetype'); }
+@font-face { font-family:'Phudu'; font-style:normal; font-weight:300 900; font-display:swap; src:url('Phudu.ttf') format('truetype'); }
+@font-face { font-family:'Comforter Brush'; font-style:normal; font-weight:400; font-display:swap; src:url('Comforter_Brush.ttf') format('truetype'); }
+@font-face { font-family:'Mansalva'; font-style:normal; font-weight:400; font-display:swap; src:url('Mansalva.ttf') format('truetype'); }
+@font-face { font-family:'Gluten'; font-style:normal; font-weight:100 900; font-display:swap; src:url('Gluten.ttf') format('truetype'); }
+@font-face { font-family:'Grandstander'; font-style:normal; font-weight:100 900; font-display:swap; src:url('Grandstander.ttf') format('truetype'); }
+@font-face { font-family:'Shantell Sans'; font-style:normal; font-weight:300 800; font-display:swap; src:url('Shantell_Sans.ttf') format('truetype'); }
+@font-face { font-family:'Coiny'; font-style:normal; font-weight:400; font-display:swap; src:url('Coiny.ttf') format('truetype'); }
+@font-face { font-family:'Sigmar One'; font-style:normal; font-weight:400; font-display:swap; src:url('Sigmar_One.ttf') format('truetype'); }
+@font-face { font-family:'Rowdies'; font-style:normal; font-weight:400; font-display:swap; src:url('Rowdies.ttf') format('truetype'); }
+@font-face { font-family:'Baloo 2'; font-style:normal; font-weight:400 800; font-display:swap; src:url('Baloo_2.ttf') format('truetype'); }
+@font-face { font-family:'Agbalumo'; font-style:normal; font-weight:400; font-display:swap; src:url('Agbalumo.ttf') format('truetype'); }
+@font-face { font-family:'Lemonada'; font-style:normal; font-weight:300 700; font-display:swap; src:url('Lemonada.ttf') format('truetype'); }
+@font-face { font-family:'Fuzzy Bubbles'; font-style:normal; font-weight:400; font-display:swap; src:url('Fuzzy_Bubbles.ttf') format('truetype'); }
+@font-face { font-family:'Pacifico'; font-style:normal; font-weight:400; font-display:swap; src:url('Pacifico.ttf') format('truetype'); }
+@font-face { font-family:'Lobster'; font-style:normal; font-weight:400; font-display:swap; src:url('Lobster.ttf') format('truetype'); }
+@font-face { font-family:'Sriracha'; font-style:normal; font-weight:400; font-display:swap; src:url('Sriracha.ttf') format('truetype'); }
+@font-face { font-family:'Charm'; font-style:normal; font-weight:400; font-display:swap; src:url('Charm.ttf') format('truetype'); }
+@font-face { font-family:'Merienda'; font-style:normal; font-weight:300 900; font-display:swap; src:url('Merienda.ttf') format('truetype'); }
+@font-face { font-family:'Playball'; font-style:normal; font-weight:400; font-display:swap; src:url('Playball.ttf') format('truetype'); }
+@font-face { font-family:'Bad Script'; font-style:normal; font-weight:400; font-display:swap; src:url('Bad_Script.ttf') format('truetype'); }
+@font-face { font-family:'Square Peg'; font-style:normal; font-weight:400; font-display:swap; src:url('Square_Peg.ttf') format('truetype'); }
+@font-face { font-family:'Twinkle Star'; font-style:normal; font-weight:400; font-display:swap; src:url('Twinkle_Star.ttf') format('truetype'); }
+@font-face { font-family:'Itim'; font-style:normal; font-weight:400; font-display:swap; src:url('Itim.ttf') format('truetype'); }
+@font-face { font-family:'Mali'; font-style:normal; font-weight:400; font-display:swap; src:url('Mali.ttf') format('truetype'); }
+@font-face { font-family:'Pangolin'; font-style:normal; font-weight:400; font-display:swap; src:url('Pangolin.ttf') format('truetype'); }
+@font-face { font-family:'Playpen Sans'; font-style:normal; font-weight:100 800; font-display:swap; src:url('Playpen_Sans.ttf') format('truetype'); }
+@font-face { font-family:'Amatic SC'; font-style:normal; font-weight:400; font-display:swap; src:url('Amatic_SC.ttf') format('truetype'); }
+@font-face { font-family:'Edu QLD Hand'; font-style:normal; font-weight:400 700; font-display:swap; src:url('Edu_QLD_Hand.ttf') format('truetype'); }
+@font-face { font-family:'Mynerve'; font-style:normal; font-weight:400; font-display:swap; src:url('Mynerve.ttf') format('truetype'); }
+@font-face { font-family:'Yomogi'; font-style:normal; font-weight:400; font-display:swap; src:url('Yomogi.ttf') format('truetype'); }
+@font-face { font-family:'Sedgwick Ave'; font-style:normal; font-weight:400; font-display:swap; src:url('Sedgwick_Ave.ttf') format('truetype'); }
+@font-face { font-family:'Plus Jakarta Sans'; font-style:normal; font-weight:200 800; font-display:swap; src:url('Plus_Jakarta_Sans.ttf') format('truetype'); }
+@font-face { font-family:'Manrope'; font-style:normal; font-weight:200 800; font-display:swap; src:url('Manrope.ttf') format('truetype'); }
+@font-face { font-family:'Lexend'; font-style:normal; font-weight:100 900; font-display:swap; src:url('Lexend.ttf') format('truetype'); }
+@font-face { font-family:'Bricolage Grotesque'; font-style:normal; font-weight:200 800; font-display:swap; src:url('Bricolage_Grotesque.ttf') format('truetype'); }
+@font-face { font-family:'Epilogue'; font-style:normal; font-weight:100 900; font-display:swap; src:url('Epilogue.ttf') format('truetype'); }
+@font-face { font-family:'Archivo'; font-style:normal; font-weight:100 900; font-display:swap; src:url('Archivo.ttf') format('truetype'); }
+@font-face { font-family:'Unbounded'; font-style:normal; font-weight:200 900; font-display:swap; src:url('Unbounded.ttf') format('truetype'); }
+@font-face { font-family:'Readex Pro'; font-style:normal; font-weight:160 700; font-display:swap; src:url('Readex_Pro.ttf') format('truetype'); }
+@font-face { font-family:'Inter'; font-style:normal; font-weight:100 900; font-display:swap; src:url('Inter.ttf') format('truetype'); }
+@font-face { font-family:'Montserrat'; font-style:normal; font-weight:100 900; font-display:swap; src:url('Montserrat.ttf') format('truetype'); }
+@font-face { font-family:'Space Grotesk'; font-style:normal; font-weight:300 700; font-display:swap; src:url('Space_Grotesk.ttf') format('truetype'); }
+@font-face { font-family:'Familjen Grotesk'; font-style:normal; font-weight:400 700; font-display:swap; src:url('Familjen_Grotesk.ttf') format('truetype'); }
+@font-face { font-family:'Onest'; font-style:normal; font-weight:100 900; font-display:swap; src:url('Onest.ttf') format('truetype'); }
+@font-face { font-family:'Hanken Grotesk'; font-style:normal; font-weight:100 900; font-display:swap; src:url('Hanken_Grotesk.ttf') format('truetype'); }
+@font-face { font-family:'Anybody'; font-style:normal; font-weight:100 900; font-display:swap; src:url('Anybody.ttf') format('truetype'); }

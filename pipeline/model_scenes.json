@@ -1,0 +1,624 @@
+{
+ "_doc": "livay.studio model-mockup scene library. Derived from attribute analysis of the real-person photos found in the hoimet.co re-crawl (see data/model_photo_corpus.json): concept-tied settings, back-view hero prints, amateur-flash / film / phone-candid looks, Vietnamese urban locations, Gen-Z casting. Attributes only - no hoimet people, logos or photos are used or referenced. 04_model_mockup.py samples scenes WITHOUT replacement per batch so no two designs share a scene, casting or camera look.",
+ "scenes": [
+  {
+   "id": "stairwell_prone",
+   "view": "back",
+   "themes": [
+    "cot song",
+    "luoi",
+    "ngu",
+    "dau lung",
+    "benh",
+    "thoat vi",
+    "dia dem",
+    "lung",
+    "huong noi",
+    "part time",
+    "ngai"
+   ],
+   "setting": "concrete apartment stairwell in Hanoi, grey cement steps, painted green handrail, harsh daylight from a side window",
+   "pose": "sitting hunched on the cement steps facing away, one hand pressed on the lower back, shirt back straight to the camera",
+   "framing": "straight-on medium shot from behind at the same level, print area unobstructed and centered",
+   "props": "one flip-flop fallen off, phone face-down on step"
+  },
+  {
+   "id": "pilates_studio",
+   "view": "back",
+   "themes": [
+    "cot song",
+    "pilates",
+    "gym",
+    "suc khoe",
+    "dau lung",
+    "thoat vi",
+    "dia dem",
+    "lung"
+   ],
+   "setting": "bright boutique pilates studio, pastel mats, reformer machines blurred behind, white walls with a wood floor",
+   "pose": "seated cross-legged on a mat facing away from the camera, one hand rubbing the lower back, head turned slightly",
+   "framing": "eye-level medium shot from behind, print fills the upper back",
+   "props": "matcha cup on the floor, water bottle"
+  },
+  {
+   "id": "gym_dark",
+   "view": "back",
+   "themes": [
+    "gym",
+    "suc khoe",
+    "cot song",
+    "tap",
+    "thoat vi",
+    "dia dem",
+    "lung"
+   ],
+   "setting": "dim underground gym, rubber floor, dumbbell racks, one overhead tube light, mirror wall at the far end",
+   "pose": "standing with back to the camera, hands on hips, chalk on hands, head slightly down",
+   "framing": "low-angle medium shot from behind, strong flash on the print",
+   "props": "gym bag on bench, towel over the shoulder"
+  },
+  {
+   "id": "elevator_steel",
+   "view": "back",
+   "themes": [
+    "cong so",
+    "tien",
+    "luong",
+    "deadline",
+    "sep",
+    "excel",
+    "tat may",
+    "chong mat",
+    "email",
+    "hop"
+   ],
+   "setting": "brushed-steel office lift lobby, reflective doors, fluorescent light, floor indicator glowing",
+   "pose": "standing facing the lift doors, back to camera, one hand holding a laptop bag strap, other thumb on phone",
+   "framing": "straight-on medium shot from behind, shirt print readable, reflection of the face hidden",
+   "props": "lanyard badge swinging, takeaway coffee cup"
+  },
+  {
+   "id": "carpark_flash",
+   "view": "back",
+   "themes": [
+    "cong so",
+    "tang ca",
+    "deadline",
+    "sep",
+    "mat ngu",
+    "excel",
+    "tat may",
+    "chong mat",
+    "email",
+    "hop"
+   ],
+   "setting": "basement car park, painted concrete pillars, yellow parking numbers, cold fluorescent mood at night",
+   "pose": "walking away from camera with a tote and phone, mid-stride, one shoulder dropped from tiredness",
+   "framing": "full-body from behind, on-camera direct flash, deep shadows, print bright and crisp",
+   "props": "motorbike helmet in hand, office ID card"
+  },
+  {
+   "id": "office_desk_night",
+   "view": "front",
+   "themes": [
+    "cong so",
+    "deadline",
+    "tang ca",
+    "mat ngu",
+    "cafe",
+    "ca phe",
+    "nghien",
+    "excel",
+    "tat may",
+    "chong mat",
+    "email",
+    "hop"
+   ],
+   "setting": "empty open-plan office after hours, rows of monitors, one lit desk, cold monitor glow",
+   "pose": "slumped back in a swivel chair, arms hanging, looking at the ceiling, shirt front fully visible",
+   "framing": "medium shot from slightly above, shirt chest centered",
+   "props": "three empty paper cups, laptop open, instant noodle cup"
+  },
+  {
+   "id": "street_stools",
+   "view": "back",
+   "themes": [
+    "giai khat",
+    "tra sua",
+    "an",
+    "nhau",
+    "cafe",
+    "bun",
+    "pho",
+    "ca phe",
+    "nghien"
+   ],
+   "setting": "Hanoi pavement eatery, low blue plastic stools, steel table, steaming pots, hand-painted menu board, late afternoon",
+   "pose": "seated on a tiny stool with back to the camera, elbows on knees, leaning toward the table",
+   "framing": "eye-level from behind, shallow depth, print clean in the center",
+   "props": "iced tea glass, chopsticks tin, paper napkins"
+  },
+  {
+   "id": "bar_counter",
+   "view": "back",
+   "themes": [
+    "nhau",
+    "giai khat",
+    "ruou",
+    "bia",
+    "cafe",
+    "ca phe",
+    "nghien"
+   ],
+   "setting": "narrow dim bar in Saigon, neon sign glow, bottle shelf, wooden counter with scratches",
+   "pose": "sitting at the counter turned away, one arm propped, small shoulder bag across the body",
+   "framing": "medium shot from behind and slightly left, warm neon rim light on the shoulders",
+   "props": "half-finished drink, lime wedge, phone with cracked screen"
+  },
+  {
+   "id": "cafe_window_sun",
+   "view": "front",
+   "themes": [
+    "cafe",
+    "giai khat",
+    "ca phe",
+    "tra sua",
+    "nghien"
+   ],
+   "setting": "old-quarter Vietnamese cafe with tiled floor, rattan chairs and a yellow wall, afternoon light through shutters in stripes",
+   "pose": "leaning back in a chair with feet on the opposite chair, holding an iced cafe sua da up to the chest, looking off-frame",
+   "framing": "waist-up with a slight dutch angle, shirt chest visible, stripe light across the print",
+   "props": "glass of coffee with condensation, ashtray used as a coin dish"
+  },
+  {
+   "id": "motorbike_alley",
+   "view": "back",
+   "themes": [
+    "cong so",
+    "chay",
+    "tui",
+    "mat ngu",
+    "tien",
+    "excel",
+    "tat may",
+    "chong mat",
+    "email",
+    "hop"
+   ],
+   "setting": "narrow Saigon alley, tangled power lines, parked motorbikes, laundry on balconies, late golden hour",
+   "pose": "sitting sideways on a Honda Cub seat looking back over the shoulder at the camera",
+   "framing": "three-quarter back view, shirt print visible, golden rim light",
+   "props": "helmet on handlebar, plastic bag of fruit"
+  },
+  {
+   "id": "rooftop_crowd",
+   "view": "back",
+   "themes": [
+    "party",
+    "nhau",
+    "giai khat",
+    "tien",
+    "luoi",
+    "huong noi",
+    "part time",
+    "ngai"
+   ],
+   "setting": "rooftop night festival with a crowd, string lights, speaker stacks, haze",
+   "pose": "standing in the crowd with back to camera, one friend leaning on the shoulder whispering, cup in hand",
+   "framing": "medium shot from behind, flash fills the print, crowd blurred with light trails",
+   "props": "plastic cups, glow sticks"
+  },
+  {
+   "id": "balcony_dusk",
+   "view": "back",
+   "themes": [
+    "tinh",
+    "luoi",
+    "cot song",
+    "mat ngu",
+    "cong so",
+    "excel",
+    "tat may",
+    "chong mat",
+    "email",
+    "hop",
+    "thoat vi",
+    "dia dem",
+    "lung",
+    "huong noi",
+    "part time",
+    "ngai"
+   ],
+   "setting": "tropical-modern apartment balcony, potted plants, dusk sky in peach and violet, city skyline",
+   "pose": "leaning on the balcony rail with back to camera, one foot lifted, hair tied up with a claw clip",
+   "framing": "waist-up from behind, soft dusk with a touch of flash, print clear",
+   "props": "a mug of tea and a small bluetooth speaker"
+  },
+  {
+   "id": "sofa_face_down",
+   "view": "back",
+   "themes": [
+    "ngu",
+    "mat ngu",
+    "luoi",
+    "cot song",
+    "cong so",
+    "excel",
+    "tat may",
+    "chong mat",
+    "email",
+    "hop",
+    "thoat vi",
+    "dia dem",
+    "lung",
+    "huong noi",
+    "part time",
+    "ngai"
+   ],
+   "setting": "white fabric sofa in a minimal flat, grey wall, one lamp, cardboard boxes from a recent move",
+   "pose": "lying face-down across the sofa with arms spread, legs hanging off the end",
+   "framing": "top-down from behind, whole shirt back centered, window light from left",
+   "props": "pillow dropped on the floor, remote control, headphones"
+  },
+  {
+   "id": "bed_studio_black",
+   "view": "front",
+   "themes": [
+    "luoi",
+    "ngu",
+    "tinh",
+    "mat ngu",
+    "huong noi",
+    "part time",
+    "ngai"
+   ],
+   "setting": "black cyclorama studio with a plain white bed frame and sheets, single hard strobe",
+   "pose": "sitting cross-legged on the bed, chin on one fist, deadpan stare at the lens",
+   "framing": "full-body frontal, strong contrast, shirt chest centered",
+   "props": "stuffed animal, alarm clock"
+  },
+  {
+   "id": "seamless_grey_duo",
+   "view": "front",
+   "themes": [
+    "bat hinh",
+    "chu",
+    "tinh",
+    "party",
+    "huong noi",
+    "part time"
+   ],
+   "setting": "grey seamless paper studio, editorial lighting, a stool and a chair",
+   "pose": "standing alone, one hand pointing down at his own shirt, comedic deadpan raised eyebrow",
+   "framing": "full-body frontal, shirts fully visible",
+   "props": "none"
+  },
+  {
+   "id": "topdown_floor",
+   "view": "front",
+   "themes": [
+    "bat hinh",
+    "chu",
+    "tien",
+    "luoi",
+    "cong so",
+    "excel",
+    "tat may",
+    "chong mat",
+    "email",
+    "hop",
+    "huong noi",
+    "part time",
+    "ngai"
+   ],
+   "setting": "dusty-blue linoleum floor of a small flat, props scattered around the body",
+   "pose": "lying flat on their back, arms out, shot straight down from above",
+   "framing": "overhead top-down, shirt front centered, props arranged around",
+   "props": "cash notes, house keys, phone, old flip phones, paper cups"
+  },
+  {
+   "id": "pickleball_court",
+   "view": "back",
+   "themes": [
+    "the thao",
+    "suc khoe",
+    "gym",
+    "luoi",
+    "party",
+    "huong noi",
+    "part time",
+    "ngai"
+   ],
+   "setting": "outdoor pickleball court with green surface, chain-link fence, palm trees, hard noon sun",
+   "pose": "holding a paddle behind the head, walking toward the net, back to camera",
+   "framing": "full-body from behind, hard sun shadows, print readable",
+   "props": "paddle, yellow ball, cap"
+  },
+  {
+   "id": "beach_pastry",
+   "view": "front",
+   "themes": [
+    "giai khat",
+    "luoi",
+    "nghi",
+    "an",
+    "tinh",
+    "huong noi",
+    "part time",
+    "ngai"
+   ],
+   "setting": "overcast Da Nang beach, grey sea, a few distant fishing baskets boats",
+   "pose": "standing ankle-deep in the water holding a box of pastries to the chest, squinting",
+   "framing": "medium shot, shirt chest visible above the box, flat daylight",
+   "props": "bakery box, rolled-up cargo trousers"
+  },
+  {
+   "id": "crossing_paper_bag",
+   "view": "front",
+   "themes": [
+    "cong so",
+    "an",
+    "luoi",
+    "bat hinh",
+    "excel",
+    "tat may",
+    "chong mat",
+    "email",
+    "hop",
+    "huong noi",
+    "part time",
+    "ngai"
+   ],
+   "setting": "busy Saigon pedestrian crossing, motorbikes blurred, shopfront signage in Vietnamese, hard daylight",
+   "pose": "caught mid-stride crossing the street holding a paper bag of banh mi, deadpan",
+   "framing": "medium shot, slight low angle, motion blur on traffic",
+   "props": "banh mi bag, iced drink"
+  },
+  {
+   "id": "market_morning",
+   "view": "back",
+   "themes": [
+    "an",
+    "giai khat",
+    "cho",
+    "cong so",
+    "tien",
+    "excel",
+    "tat may",
+    "chong mat",
+    "email",
+    "hop"
+   ],
+   "setting": "wet morning market, tiled stalls, hanging bags, vendors blurred, fresh herbs and fruit crates",
+   "pose": "bending to inspect produce with back to the camera, one hand holding a plastic bag",
+   "framing": "medium shot from behind, soft overcast light, print clear",
+   "props": "red plastic bag, straw hat on a hook"
+  },
+  {
+   "id": "shutter_wall",
+   "view": "back",
+   "themes": [
+    "cong so",
+    "tien",
+    "bat hinh",
+    "party",
+    "excel",
+    "tat may",
+    "chong mat",
+    "email",
+    "hop"
+   ],
+   "setting": "closed roll-up shop shutter covered in stickers and old graffiti, night, a single street lamp",
+   "pose": "standing close to the shutter, back to the camera, hands in pockets, head tilted up",
+   "framing": "tight medium shot from behind, on-camera flash, print hero",
+   "props": "scooter parked at the edge of the frame"
+  },
+  {
+   "id": "mirror_selfie",
+   "view": "front",
+   "themes": [
+    "tinh",
+    "party",
+    "bat hinh",
+    "cong so",
+    "excel",
+    "tat may",
+    "chong mat",
+    "email",
+    "hop",
+    "huong noi",
+    "part time"
+   ],
+   "setting": "lived-in bedroom with a full-length mirror, band posters, clothes on a rail, floor lamp",
+   "pose": "mirror selfie with phone covering the face, one leg crossed, shirt chest showing",
+   "framing": "phone-camera vertical, slight blur, flash hotspot on the mirror",
+   "props": "tote bag hanging on the mirror corner"
+  },
+  {
+   "id": "bookshop_ladder",
+   "view": "back",
+   "themes": [
+    "bat hinh",
+    "chu",
+    "cong so",
+    "tinh",
+    "excel",
+    "tat may",
+    "chong mat",
+    "email",
+    "hop",
+    "huong noi",
+    "part time"
+   ],
+   "setting": "small second-hand bookshop with floor-to-ceiling shelves, rolling ladder, warm tungsten bulbs",
+   "pose": "standing on the ladder reaching to a high shelf, back to the camera",
+   "framing": "medium shot from slightly below, tungsten glow",
+   "props": "stack of old books, reading glasses on a cord"
+  },
+  {
+   "id": "bus_stop_rain",
+   "view": "back",
+   "themes": [
+    "cong so",
+    "mat ngu",
+    "luong",
+    "luoi",
+    "tien",
+    "excel",
+    "tat may",
+    "chong mat",
+    "email",
+    "hop",
+    "huong noi",
+    "part time",
+    "ngai"
+   ],
+   "setting": "bus shelter in light monsoon rain, wet pavement reflecting red tail lights, grey dawn",
+   "pose": "waiting at the stop with back to camera, backpack on one shoulder, looking at the road",
+   "framing": "full-body from behind, rain streaks, print dry under the shelter light",
+   "props": "transparent raincoat folded over the arm, earbuds"
+  },
+  {
+   "id": "skatepark_concrete",
+   "view": "back",
+   "themes": [
+    "party",
+    "tinh",
+    "luoi",
+    "bat hinh",
+    "the thao",
+    "huong noi",
+    "part time",
+    "ngai"
+   ],
+   "setting": "concrete skate bowl at golden hour, graffiti walls, long shadows",
+   "pose": "sitting on the edge of the bowl with the skateboard across the knees, back to camera, looking down into the bowl",
+   "framing": "medium shot from behind and above, golden rim light",
+   "props": "skateboard, sticker-covered water bottle"
+  },
+  {
+   "id": "laundromat_night",
+   "view": "front",
+   "themes": [
+    "luoi",
+    "mat ngu",
+    "cong so",
+    "tinh",
+    "excel",
+    "tat may",
+    "chong mat",
+    "email",
+    "hop",
+    "huong noi",
+    "part time",
+    "ngai"
+   ],
+   "setting": "24h self-service laundromat, rows of round washer windows, green and orange plastic chairs, flickering tube lights",
+   "pose": "sitting on a washing machine with legs swinging, watching the spinning drum, shirt chest toward camera",
+   "framing": "medium full shot, cold fluorescent mix with orange accent, flash off",
+   "props": "laundry basket, vending-machine drink"
+  }
+ ],
+ "casting": [
+  {
+   "id": "c01",
+   "who": "Vietnamese woman, early 20s, short bob with a claw clip, small silver hoops, relaxed shoulders",
+   "style": "white socks and chunky sneakers, wide-leg jeans"
+  },
+  {
+   "id": "c02",
+   "who": "Vietnamese man, mid 20s, buzz-cut, light stubble, thin chain, lean build",
+   "style": "baggy cargo trousers, black cap, canvas sneakers"
+  },
+  {
+   "id": "c03",
+   "who": "Vietnamese woman, around 25, long straight black hair, minimal makeup, forearm tattoo",
+   "style": "pleated mini skirt, platform boots, small crossbody bag"
+  },
+  {
+   "id": "c04",
+   "who": "Vietnamese man, late 20s, curly medium hair, round glasses, calm tired expression",
+   "style": "straight selvedge jeans, leather loafers, tote bag"
+  },
+  {
+   "id": "c05",
+   "who": "Vietnamese woman, early 20s, dyed brown hair with face-framing strands, pearl hair-claw",
+   "style": "low-rise carpenter jeans, white tabi-style flats"
+  },
+  {
+   "id": "c06",
+   "who": "Vietnamese man, early 20s, medium fringe hair, thin gold earring, sunglasses pushed up on head",
+   "style": "wide black shorts, long white socks, trainers"
+  },
+  {
+   "id": "c07",
+   "who": "Vietnamese woman, late 20s, low ponytail, bare face, athletic build",
+   "style": "black biker shorts under the tee, retro running shoes"
+  },
+  {
+   "id": "c08",
+   "who": "Vietnamese man, around 30, short wavy hair, light beard, soft build",
+   "style": "olive work trousers, canvas bag, dad sneakers"
+  },
+  {
+   "id": "c09",
+   "who": "Vietnamese woman, early 20s, wolf cut, bold eyeliner, nose stud",
+   "style": "oversized denim jacket tied at the waist, black leggings"
+  },
+  {
+   "id": "c10",
+   "who": "Vietnamese man, mid 20s, undercut with side part, tanned skin, silver ring stack",
+   "style": "faded denim, bucket hat, chunky watch"
+  },
+  {
+   "id": "c11",
+   "who": "Vietnamese woman, around 24, bangs and long wavy hair, freckles, pink cheeks",
+   "style": "flowy midi skirt, vintage sneakers"
+  },
+  {
+   "id": "c12",
+   "who": "Vietnamese man, early 20s, tall and skinny, messy hair, headphones around the neck",
+   "style": "ripped light jeans, bomber jacket tied around the waist"
+  }
+ ],
+ "camera_looks": [
+  {
+   "id": "flash_street",
+   "look": "35mm point-and-shoot on-camera flash, slightly overexposed highlights, grain, red-eye avoided, candid"
+  },
+  {
+   "id": "phone_candid",
+   "look": "iPhone night-mode snapshot, slightly crooked horizon, imperfect crop, natural noise"
+  },
+  {
+   "id": "film_daylight",
+   "look": "Kodak Portra 400 look, soft halation on highlights, muted greens, warm skin"
+  },
+  {
+   "id": "hard_sun_editorial",
+   "look": "editorial streetwear shoot, hard midday sun, crisp shadows, medium-format sharpness"
+  },
+  {
+   "id": "cine_night",
+   "look": "cinematic night street, tungsten/neon mix, shallow depth, mild bloom"
+  },
+  {
+   "id": "studio_strobe",
+   "look": "single hard strobe studio look, deep contrast, magazine-style, seamless backdrop"
+  },
+  {
+   "id": "disposable_cam",
+   "look": "disposable camera look, vignette, color cast, light leaks at the edge, visible grain"
+  }
+ ],
+ "shirt_color_weights": {
+  "Đen": 5,
+  "Trắng": 5,
+  "Kem": 5,
+  "Navy": 1.5,
+  "Ghi": 1.2,
+  "Đỏ": 0.8,
+  "Hồng": 0.8,
+  "Vàng": 0.8
+ }
+}

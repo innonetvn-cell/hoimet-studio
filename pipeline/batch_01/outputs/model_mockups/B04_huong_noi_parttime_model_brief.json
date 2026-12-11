@@ -1,0 +1,23 @@
+{
+  "concept_id": "B04_huong_noi_parttime",
+  "title": "Hướng Nội Part-Time",
+  "collection": "Chuyện Công Sở",
+  "garment": "ao_thun_dai_tay",
+  "print_side": "back",
+  "shirt_color": "Navy",
+  "shirt_fabric_rgb": [
+    17,
+    28,
+    48
+  ],
+  "scene_id": "bookshop_ladder",
+  "casting_id": "c08",
+  "camera_id": "cine_night",
+  "prompt": "cinematic night street, tungsten/neon mix, shallow depth, mild bloom. A Vietnamese man, around 30, short wavy hair, light beard, soft build, wearing olive work trousers, canvas bag, dad sneakers, wearing a plain blank navy blue long-sleeve t-shirt (no print, no text, no logo, no label text). Setting: small second-hand bookshop with floor-to-ceiling shelves, rolling ladder, warm tungsten bulbs. Pose: standing on the ladder reaching to a high shelf, back to the camera. Framing: medium shot from slightly below, tungsten glow. Props: stack of old books, reading glasses on a cord. The back of the shirt faces the camera and the print zone is clear and unobstructed (no hair, straps, arms or props across it). Mood: carrying the attitude of the joke \"Hướng Nội Part-Time\" (Chuyện Công Sở); deadpan, relatable, a little irreverent. Real street fashion photography, not stock, no retouching, natural skin texture, vertical 4:5. Do not add any text, logos, watermarks or captions.",
+  "template": "pipeline/templates_blank/ao_thun_dai_tay__back__navy.png",
+  "available_colors": [
+    "Đen",
+    "Trắng",
+    "Navy"
+  ]
+}

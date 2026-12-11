@@ -1,0 +1,28 @@
+{
+  "concept_id": "B01_thoat_vi",
+  "title": "Thoát Vị Đĩa Đệm",
+  "collection": "Cột Sống Người Trẻ",
+  "garment": "ao_thun_ngan_tay",
+  "print_side": "back",
+  "shirt_color": "Đen",
+  "shirt_fabric_rgb": [
+    18,
+    18,
+    18
+  ],
+  "scene_id": "stairwell_prone",
+  "casting_id": "c05",
+  "camera_id": "disposable_cam",
+  "prompt": "disposable camera look, vignette, color cast, light leaks at the edge, visible grain. A Vietnamese woman, early 20s, dyed brown hair with face-framing strands, pearl hair-claw, wearing low-rise carpenter jeans, white tabi-style flats, wearing a plain blank black short-sleeve t-shirt (no print, no text, no logo, no label text). Setting: concrete apartment stairwell in Hanoi, grey cement steps, painted green handrail, harsh daylight from a side window. Pose: sitting hunched on the cement steps facing away, one hand pressed on the lower back, shirt back straight to the camera. Framing: straight-on medium shot from behind at the same level, print area unobstructed and centered. Props: one flip-flop fallen off, phone face-down on step. The back of the shirt faces the camera and the print zone is clear and unobstructed (no hair, straps, arms or props across it). Mood: carrying the attitude of the joke \"Thoát Vị Đĩa Đệm\" (Cột Sống Người Trẻ); deadpan, relatable, a little irreverent. Real street fashion photography, not stock, no retouching, natural skin texture, vertical 4:5. Do not add any text, logos, watermarks or captions.",
+  "template": "pipeline/templates_blank/ao_thun_ngan_tay__back__den.png",
+  "available_colors": [
+    "Đen",
+    "Trắng",
+    "Kem",
+    "Navy",
+    "Ghi",
+    "Đỏ",
+    "Hồng",
+    "Vàng"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "concept_id": "B06_cao_om",
+  "title": "Cáo Ốm",
+  "collection": "Bắt Hình Bẻ Chữ",
+  "garment": "ao_thun_ngan_tay",
+  "print_side": "front",
+  "shirt_color": "Trắng",
+  "shirt_fabric_rgb": [
+    233,
+    233,
+    233
+  ],
+  "scene_id": "seamless_grey_duo",
+  "casting_id": "c06",
+  "camera_id": "studio_strobe",
+  "prompt": "single hard strobe studio look, deep contrast, magazine-style, seamless backdrop. A Vietnamese man, early 20s, medium fringe hair, thin gold earring, sunglasses pushed up on head, wearing wide black shorts, long white socks, trainers, wearing a plain blank white short-sleeve t-shirt (no print, no text, no logo, no label text). Setting: grey seamless paper studio, editorial lighting, a stool and a chair. Pose: standing alone, one hand pointing down at his own shirt, comedic deadpan raised eyebrow. Framing: full-body frontal, shirts fully visible. Props: none. The front of the shirt faces the camera and the print zone is clear and unobstructed (no hair, straps, arms or props across it). Mood: carrying the attitude of the joke \"Cáo Ốm\" (Bắt Hình Bẻ Chữ); deadpan, relatable, a little irreverent. Real street fashion photography, not stock, no retouching, natural skin texture, vertical 4:5. Do not add any text, logos, watermarks or captions.",
+  "template": "pipeline/templates_blank/ao_thun_ngan_tay__front__trang.png",
+  "available_colors": [
+    "Đen",
+    "Trắng",
+    "Kem",
+    "Navy",
+    "Ghi",
+    "Đỏ",
+    "Hồng",
+    "Vàng"
+  ]
+}

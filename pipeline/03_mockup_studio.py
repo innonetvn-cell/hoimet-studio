@@ -207,6 +207,111 @@ def pick_template(index: dict, garment: str, side: str, color_name: str) -> dict
     return next(iter(index.values()), None)
 
 
+# ---------------------------------------------------------------------------
+# All-colourway support (every design is shown on every shirt colour we sell)
+# ---------------------------------------------------------------------------
+COLOR_PRIORITY = ["Đen", "Trắng", "Kem", "Navy", "Ghi", "Đỏ", "Hồng", "Vàng"]
+
+
+def colors_for(index: dict, garment: str, side: str) -> list[str]:
+    """All shirt colours that exist as blank templates for this garment+side, priority order."""
+    found = {}
+    for v in index.values():
+        if v["garment"] == garment and v["side"] == side:
+            found[v["color"]] = v
+    names = sorted(found, key=lambda c: (COLOR_PRIORITY.index(c) if c in COLOR_PRIORITY else 99, c))
+    return names
+
+
+def _lin(c: float) -> float:
+    c /= 255.0
+    return c / 12.92 if c <= 0.04045 else ((c + 0.055) / 1.055) ** 2.4
+
+
+def rel_lum(rgb) -> float:
+    r, g, b = rgb
+    return 0.2126 * _lin(r) + 0.7152 * _lin(g) + 0.0722 * _lin(b)
+
+
+def contrast(rgb1, rgb2) -> float:
+    l1, l2 = rel_lum(rgb1), rel_lum(rgb2)
+    hi, lo = max(l1, l2), min(l1, l2)
+    return (hi + 0.05) / (lo + 0.05)
+
+
+def hex_to_rgb(h: str) -> tuple:
+    h = h.lstrip("#")
+    return tuple(int(h[i:i + 2], 16) for i in (0, 2, 4))
+
+
+def rgb_to_hex(rgb) -> str:
+    return "#{:02X}{:02X}{:02X}".format(*[int(round(x)) for x in rgb])
+
+
+def adapt_ink(ink_hex: str, fabric_rgb, min_ratio: float = 3.0, target_ratio: float = 4.5) -> str:
+    """Keep the hue; move lightness away from the fabric until the ink reads (WCAG-style contrast)."""
+    import colorsys
+    rgb = hex_to_rgb(ink_hex)
+    if contrast(rgb, fabric_rgb) >= min_ratio:
+        return ink_hex.upper()
+    h, l, sat = colorsys.rgb_to_hls(*[x / 255 for x in rgb])
+    if colorsys.rgb_to_hsv(*[x / 255 for x in rgb])[1] < 0.16:
+        sat = 0.0  # near-neutral ink (black / cream / white): keep it neutral instead of drifting to olive/brown
+    go_light = rel_lum(fabric_rgb) < 0.30
+    if sat == 0.0:
+        v = 0.93 if go_light else 0.10
+        return rgb_to_hex(tuple(v * 255 for _ in range(3)))
+    best = rgb
+    for step in range(1, 101):
+        nl = l + step * 0.01 if go_light else l - step * 0.01
+        if nl > 0.96 or nl < 0.06:
+            break
+        cand = tuple(x * 255 for x in colorsys.hls_to_rgb(h, nl, sat))
+        best = cand
+        if contrast(cand, fabric_rgb) >= target_ratio:
+            break
+    return rgb_to_hex(best)
+
+
+def ink_tuple_for(spec: dict, cname: str, fabric_rgb) -> tuple:
+    override = (spec.get("ink_variants") or {}).get(cname)
+    if override:
+        return tuple(override)
+    return tuple(adapt_ink(x, fabric_rgb) for x in spec["ink_colors"])
+
+
+def _load_renderer():
+    import importlib.util
+    spec_ = importlib.util.spec_from_file_location("render_print_02", ROOT / "pipeline" / "02_render_print.py")
+    mod = importlib.util.module_from_spec(spec_)
+    spec_.loader.exec_module(mod)
+    return mod
+
+
+def artwork_for_color(spec: dict, cname: str, tinfo: dict, art_dir: Path, cache: dict) -> tuple[Path, bool]:
+    """Return (artwork_rgba_path, adapted?) for this shirt colour, rendering an ink variant if needed."""
+    cid = spec["concept_id"]
+    base = art_dir / f"{cid}_artwork_rgba.png"
+    fabric = tuple(tinfo.get("fabric_rgb") or (128, 128, 128))
+    inks = ink_tuple_for(spec, cname, fabric)
+    orig = tuple(x.upper() for x in spec["ink_colors"])
+    if tuple(x.upper() for x in inks) == orig:
+        return base, False
+    if inks in cache:
+        return cache[inks], True
+    import hashlib
+    vid = f"{cid}__ink{hashlib.sha1('|'.join(inks).encode()).hexdigest()[:6]}"
+    vdir = art_dir / "_ink_variants"
+    vpath = vdir / f"{vid}_artwork_rgba.png"
+    if not vpath.exists():
+        vspec = dict(spec)
+        vspec["concept_id"] = vid
+        vspec["ink_colors"] = list(inks)
+        _load_renderer().render_batch([vspec], vdir)
+    cache[inks] = vpath
+    return vpath, True
+
+
 def render_mockups_for_spec(spec: dict, art_dir: Path, out_dir: Path, index: dict):
     cid = spec["concept_id"]
     art_path = art_dir / f"{cid}_artwork_rgba.png"
@@ -216,53 +321,70 @@ def render_mockups_for_spec(spec: dict, art_dir: Path, out_dir: Path, index: dic
 
     garment = spec.get("garment", "ao_thun_ngan_tay")
     side = spec.get("print_side", "back")
-    colors = spec.get("shirt_colors", ["Kem", "Đen", "Navy", "Hồng"])[:4]
+    colors = colors_for(index, garment, side)
+    if not colors:
+        print(f"[WARN] No templates for {garment}/{side}")
+        return
+    # hero = first of the spec's own colour list that exists, else priority order
+    hero = next((c for c in spec.get("shirt_colors", []) if c in colors), colors[0])
+    colors = [hero] + [c for c in colors if c != hero]
 
-    panels = []
+    cw_dir = out_dir / "colorways"
+    cw_dir.mkdir(parents=True, exist_ok=True)
+    cache: dict = {}
+    panels, adapted_notes = [], []
     for idx, cname in enumerate(colors):
         tinfo = pick_template(index, garment, side, cname)
         if not tinfo:
             continue
         tpl_path = ROOT / tinfo["path"]
-        comp = composite_print_onto_shirt(tpl_path, art_path, side=side, garment=garment)
+        art_c, adapted = artwork_for_color(spec, cname, tinfo, art_dir, cache)
+        if adapted:
+            adapted_notes.append(cname)
+        comp = composite_print_onto_shirt(tpl_path, art_c, side=side, garment=garment)
         cslug = slug_color(cname)
         if idx == 0:
-            hero_out = out_dir / f"{cid}_mockup_{cslug}.png"
-            Image.fromarray(comp).save(hero_out)
+            Image.fromarray(comp).save(out_dir / f"{cid}_mockup_{cslug}.png")
             cu = make_closeup_crop(comp)
             Image.fromarray(cu).save(out_dir / f"{cid}_closeup_{cslug}.png")
+        Image.fromarray(comp).save(cw_dir / f"{cid}_{cslug}.png")
         panels.append((cname, comp))
 
-    # Build 2x2 4-colorway lookbook card
+    # All-colourway lookbook (short sleeve 4x2, long sleeve 3x1)
     if panels:
-        pw, ph = 680, 906
+        n = len(panels)
+        cols = 4 if n > 4 else n
+        rows = (n + cols - 1) // cols
+        pw, ph = 520, 693
         margin, gap = 36, 24
-        cols = 2
-        rows = (len(panels) + 1) // 2
         W = margin * 2 + cols * pw + (cols - 1) * gap
+        W = max(W, 1180)
         H = 120 + rows * ph + (rows - 1) * gap + margin
         board = Image.new("RGB", (W, H), (246, 244, 239))
         draw = ImageDraw.Draw(board)
         f_h1 = ImageFont.truetype(str(FONT_BOLD), 34)
         f_h2 = ImageFont.truetype(str(FONT_MED), 20)
-        f_lbl = ImageFont.truetype(str(FONT_BOLD), 22)
+        f_lbl = ImageFont.truetype(str(FONT_BOLD), 20)
 
         brand_display = load_brand_display()
         draw.text((margin, 26), f"{spec.get('title', cid)} — {spec.get('collection', '')}", fill=(20, 20, 22), font=f_h1)
-        draw.text((margin, 70), f"{brand_display}  •  Archetype: {spec['layout_archetype']}  •  Formula: {spec['copy_formula']}  •  Side: {side}", fill=(100, 96, 90), font=f_h2)
+        draw.text((margin, 70), f"{brand_display}  •  {n} colorways  •  Archetype: {spec['layout_archetype']}  •  Side: {side}", fill=(100, 96, 90), font=f_h2)
 
+        grid_w = cols * pw + (cols - 1) * gap
+        ox = (W - grid_w) // 2
         for i, (cname, arr) in enumerate(panels):
-            r, c = i // 2, i % 2
-            x0 = margin + c * (pw + gap)
+            r, c = i // cols, i % cols
+            x0 = ox + c * (pw + gap)
             y0 = 120 + r * (ph + gap)
             tile = Image.fromarray(arr).resize((pw, ph), Image.Resampling.LANCZOS)
             board.paste(tile, (x0, y0))
-            draw.rounded_rectangle([x0 + 16, y0 + 16, x0 + 150, y0 + 54], radius=18, fill=(24, 24, 26))
-            draw.text((x0 + 30, y0 + 22), cname, fill=(255, 255, 255), font=f_lbl)
+            draw.rounded_rectangle([x0 + 12, y0 + 12, x0 + 118, y0 + 46], radius=16, fill=(24, 24, 26))
+            draw.text((x0 + 24, y0 + 18), cname, fill=(255, 255, 255), font=f_lbl)
 
         lb_out = out_dir / f"{cid}_lookbook.png"
         board.save(lb_out, optimize=True)
-        print(f"[mockup] {cid} -> {lb_out.name} ({len(panels)} colorways)")
+        note = f", ink re-tuned for: {', '.join(adapted_notes)}" if adapted_notes else ""
+        print(f"[mockup] {cid} -> {lb_out.name} ({len(panels)} colorways{note})")
 
 
 def main():

@@ -1,0 +1,283 @@
+[
+  {
+    "concept_id": "H01_thoat_vi_vebay",
+    "title": "Thoát Vị Đĩa Đệm (nét vẽ tay)",
+    "collection": "Cột Sống Người Trẻ",
+    "copy_formula": "F1: Setup -> Contrast Punchline",
+    "layout_archetype": "hand_marker_stack",
+    "lines": [
+      {
+        "role": "setup",
+        "text": "tưởng đi làm để thoát nghèo"
+      },
+      {
+        "role": "punchline",
+        "text": "AI NGỜ THOÁT VỊ ĐĨA ĐỆM"
+      },
+      {
+        "role": "sub",
+        "text": "lương chưa thấy tăng, cột sống tăng độ cong."
+      }
+    ],
+    "ink_colors": [
+      "#18181B",
+      "#B8291E"
+    ],
+    "garment": "ao_thun_ngan_tay",
+    "print_side": "back",
+    "top_handle": "",
+    "brand_signoff": "{{brand_cursive}}",
+    "shirt_colors": [
+      "Kem",
+      "Đen",
+      "Trắng",
+      "Navy"
+    ]
+  },
+  {
+    "concept_id": "H02_tat_may_phongcach",
+    "title": "Sếp Gọi Tôi Tắt Máy (bong bóng)",
+    "collection": "Chuyện Công Sở",
+    "copy_formula": "F2: Double read",
+    "layout_archetype": "hand_bubble_wobble",
+    "lines": [
+      {
+        "role": "setup",
+        "text": "sếp cứ gọi tăng ca là"
+      },
+      {
+        "role": "punchline",
+        "text": "TÔI TẮT MÁY"
+      },
+      {
+        "role": "sub",
+        "text": "(nhưng sợ đói nên vẫn nghe)"
+      }
+    ],
+    "ink_colors": [
+      "#F2C94C",
+      "#1B1B1D"
+    ],
+    "garment": "ao_thun_ngan_tay",
+    "print_side": "back",
+    "top_handle": "",
+    "brand_signoff": "{{brand_cursive}}",
+    "shirt_colors": [
+      "Kem",
+      "Đen",
+      "Trắng",
+      "Navy"
+    ]
+  },
+  {
+    "concept_id": "H03_huong_noi_script",
+    "title": "Hướng Nội Part-Time (script)",
+    "collection": "Chuyện Công Sở",
+    "copy_formula": "F3: Self-roast",
+    "layout_archetype": "hand_script_swash",
+    "lines": [
+      {
+        "role": "setup",
+        "text": "tôi"
+      },
+      {
+        "role": "punchline",
+        "text": "hướng nội part-time"
+      },
+      {
+        "role": "sub",
+        "text": "chỉ hướng ngoại khi có người bao ăn"
+      }
+    ],
+    "ink_colors": [
+      "#2B2B2E",
+      "#C2410C"
+    ],
+    "garment": "ao_thun_ngan_tay",
+    "print_side": "back",
+    "top_handle": "",
+    "brand_signoff": "{{brand_cursive}}",
+    "shirt_colors": [
+      "Kem",
+      "Đen",
+      "Trắng",
+      "Navy"
+    ]
+  },
+  {
+    "concept_id": "H04_ca_phe_sotay",
+    "title": "Không Phải Nghiện Cà Phê (sổ tay)",
+    "collection": "Giải Khát",
+    "copy_formula": "F1: Setup -> Contrast Punchline",
+    "layout_archetype": "hand_notebook_doodle",
+    "lines": [
+      {
+        "role": "setup",
+        "text": "tôi không phải nghiện cà phê"
+      },
+      {
+        "role": "punchline",
+        "text": "TÔI CHỈ CẦN NÓ"
+      },
+      {
+        "role": "sub",
+        "text": "để đỡ chửi đồng nghiệp"
+      }
+    ],
+    "ink_colors": [
+      "#3B2314",
+      "#D1495B"
+    ],
+    "garment": "ao_thun_ngan_tay",
+    "print_side": "back",
+    "top_handle": "",
+    "brand_signoff": "{{brand_cursive}}",
+    "shirt_colors": [
+      "Kem",
+      "Đen",
+      "Trắng",
+      "Navy"
+    ]
+  },
+  {
+    "concept_id": "H05_chong_mat_mix",
+    "title": "Chóng Mặt Mở Excel (phối chữ)",
+    "collection": "Chuyện Công Sở",
+    "copy_formula": "F3: Self-roast",
+    "layout_archetype": "hand_mix_ransom",
+    "lines": [
+      {
+        "role": "setup",
+        "text": "từ lúc mở file excel"
+      },
+      {
+        "role": "punchline",
+        "text": "CHÓNG MẶT QUÁ TRỜI"
+      },
+      {
+        "role": "sub",
+        "text": "ô nào cũng muốn nhảy múa"
+      }
+    ],
+    "ink_colors": [
+      "#16161A",
+      "#2F6F4F"
+    ],
+    "garment": "ao_thun_ngan_tay",
+    "print_side": "back",
+    "top_handle": "",
+    "brand_signoff": "{{brand_cursive}}",
+    "shirt_colors": [
+      "Kem",
+      "Đen",
+      "Trắng",
+      "Navy"
+    ]
+  },
+  {
+    "concept_id": "H06_deadline_overlay",
+    "title": "Deadline (sans x tay)",
+    "collection": "Chuyện Công Sở",
+    "copy_formula": "F1: Setup -> Contrast Punchline",
+    "layout_archetype": "hand_sans_duo",
+    "lines": [
+      {
+        "role": "setup",
+        "text": "hạn chót là ngày mai"
+      },
+      {
+        "role": "punchline",
+        "text": "CHẠY DEADLINE"
+      },
+      {
+        "role": "sub",
+        "text": "tối nay ngủ là chuyện của tương lai."
+      }
+    ],
+    "ink_colors": [
+      "#18181B",
+      "#D6361F"
+    ],
+    "garment": "ao_thun_ngan_tay",
+    "print_side": "back",
+    "top_handle": "",
+    "brand_signoff": "{{brand_cursive}}",
+    "shirt_colors": [
+      "Trắng",
+      "Đen",
+      "Kem"
+    ],
+    "duo_recipe": "overlay"
+  },
+  {
+    "concept_id": "H07_mai_nghi_keyword",
+    "title": "Mai nghỉ (từ khóa tay)",
+    "collection": "Chuyện Công Sở",
+    "copy_formula": "F1: Setup -> Contrast Punchline",
+    "layout_archetype": "hand_sans_duo",
+    "lines": [
+      {
+        "role": "setup",
+        "text": ""
+      },
+      {
+        "role": "punchline",
+        "text": "MAI TÔI NGHỈ VIỆC"
+      },
+      {
+        "role": "sub",
+        "text": "chắc vậy, thứ hai tuần sau mình bàn tiếp."
+      }
+    ],
+    "ink_colors": [
+      "#F2EFE6",
+      "#F2B705"
+    ],
+    "garment": "ao_thun_ngan_tay",
+    "print_side": "back",
+    "top_handle": "",
+    "brand_signoff": "{{brand_cursive}}",
+    "shirt_colors": [
+      "Đen",
+      "Navy",
+      "Kem"
+    ],
+    "duo_recipe": "keyword",
+    "accent_word": "nghỉ"
+  },
+  {
+    "concept_id": "H08_on_khong_frame",
+    "title": "Ổn không (khung)",
+    "collection": "Cột Sống Người Trẻ",
+    "copy_formula": "F1: Setup -> Contrast Punchline",
+    "layout_archetype": "hand_sans_duo",
+    "lines": [
+      {
+        "role": "setup",
+        "text": "hỏi thăm"
+      },
+      {
+        "role": "punchline",
+        "text": "Ổn mà, không sao"
+      },
+      {
+        "role": "sub",
+        "text": "ừ, hôm nay cũng chỉ khóc nhẹ thôi."
+      }
+    ],
+    "ink_colors": [
+      "#18181B",
+      "#2B4FD8"
+    ],
+    "garment": "ao_thun_ngan_tay",
+    "print_side": "back",
+    "top_handle": "",
+    "brand_signoff": "{{brand_cursive}}",
+    "shirt_colors": [
+      "Trắng",
+      "Kem",
+      "Hồng"
+    ],
+    "duo_recipe": "frame"
+  }
+]

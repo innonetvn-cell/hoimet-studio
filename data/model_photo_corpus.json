@@ -1,0 +1,193 @@
+{
+ "note": "Attribute-only corpus of real-person photos found by re-crawl of hoimet shop (YuNet face detection + manual review). Photos themselves are NOT redistributed or used as references.",
+ "detector": "OpenCV YuNet on 51,456 thumbs: 237 with faces; 17 reviewed as real-person photos, rest are illustrated characters on shirts.",
+ "photos": [
+  {
+   "thumb": "314771a508a4ce20.jpg",
+   "view": "front",
+   "framing": "waist-up mirror selfie",
+   "setting": "bathroom/mirror, harsh flash",
+   "pose": "one hand on lip, phone at face",
+   "cast": "young woman, black bob, glasses",
+   "styling": "pink baby tee, stacked bracelets, watch",
+   "camera": "phone flash selfie",
+   "concept_link": "intro/ironic/ 'work in progress'"
+  },
+  {
+   "thumb": "7b1a19e8d6a59797.jpg",
+   "view": "front",
+   "framing": "3/4 body",
+   "setting": "night street, chain-link fence, direct flash",
+   "pose": "hands in leather-jacket pockets, deadpan stare",
+   "cast": "young woman long dark hair, cross necklace",
+   "styling": "white tee under black leather jacket, jeans",
+   "camera": "on-camera flash night",
+   "concept_link": "Gen-Z attitude / tuổi 20"
+  },
+  {
+   "thumb": "44b8ca9ae4dbcc80.jpg",
+   "view": "front",
+   "framing": "waist-up",
+   "setting": "seaside boardwalk, sunny, parasol",
+   "pose": "hands in jeans pockets, tilted head",
+   "cast": "young woman, red cap, tinted glasses",
+   "styling": "red tee, jeans, cap",
+   "camera": "daylight editorial",
+   "concept_link": "Đà Nẵng / travel"
+  },
+  {
+   "thumb": "34046ae6a5b2d039.jpg",
+   "view": "front",
+   "framing": "top-down full body, lying on floor",
+   "setting": "floor flat-lay with maps/phones props, flash",
+   "pose": "lying, bomber jacket open, holding camera",
+   "cast": "young man, curtain hair",
+   "styling": "white tee, bomber, cargo pants",
+   "camera": "overhead flash editorial",
+   "concept_link": "công việc / lạc trôi"
+  },
+  {
+   "thumb": "a677e88238646c81.jpg",
+   "view": "front",
+   "framing": "3/4 body",
+   "setting": "old-quarter street, yellow centre line",
+   "pose": "saluting, holding Vietnamese flag, smiling",
+   "cast": "young woman, long hair",
+   "styling": "black oversized tee, white skirt",
+   "camera": "daylight street",
+   "concept_link": "Độc lập tự do / national pride"
+  },
+  {
+   "thumb": "f45deec34ad9bd41.jpg",
+   "view": "front",
+   "framing": "waist-up",
+   "setting": "sea surf, blue sky, standing in shallow water",
+   "pose": "holding a snack, relaxed stare",
+   "cast": "young man, braids, tattoos",
+   "styling": "white tee",
+   "camera": "daylight beach, wide lens",
+   "concept_link": "nghỉ xả hơi / summer"
+  },
+  {
+   "thumb": "4b5f01c7f3fe6924.jpg",
+   "view": "front",
+   "framing": "seated full body, low angle",
+   "setting": "white corrugated wall, hard sun",
+   "pose": "arms up over head, legs crossed, leaning back",
+   "cast": "young woman, long blonde hair",
+   "styling": "pink tee, boots, shorts",
+   "camera": "fashion editorial",
+   "concept_link": "Hà Nội"
+  },
+  {
+   "thumb": "164a36f1d9ef14da.jpg",
+   "view": "front+back duo",
+   "framing": "full body, two models",
+   "setting": "seamless white studio",
+   "pose": "casual, hands in pockets / back to camera",
+   "cast": "two young men",
+   "styling": "polo and tee, beige shorts",
+   "camera": "clean studio",
+   "concept_link": "sport / team jersey"
+  },
+  {
+   "thumb": "212490051ce02831.jpg",
+   "view": "front",
+   "framing": "lying on bed, high angle",
+   "setting": "white bedsheets, flash",
+   "pose": "lying back, hand on sunglasses",
+   "cast": "young man, curly hair, sunglasses",
+   "styling": "white tee, loose jeans",
+   "camera": "overhead soft flash",
+   "concept_link": "Sài Gòn"
+  },
+  {
+   "thumb": "2bbb3c98f2f192de.jpg",
+   "view": "back",
+   "framing": "medium, crowd around",
+   "setting": "rooftop party / steel pergola, drinks",
+   "pose": "back to camera, friends leaning in kissing cheek",
+   "cast": "young man + group of girls",
+   "styling": "black tee",
+   "camera": "candid flash",
+   "concept_link": "Ngựa non / party"
+  },
+  {
+   "thumb": "841f4fbc757fcd21.jpg",
+   "view": "front",
+   "framing": "full body",
+   "setting": "seafront cafe terrace, sunlit",
+   "pose": "holding drink, one shoulder bare, sunglasses",
+   "cast": "young woman, long dark hair",
+   "styling": "white sweater + skirt set",
+   "camera": "daylight lifestyle",
+   "concept_link": "cafe / chill"
+  },
+  {
+   "thumb": "bd10db493fc41c5b.jpg",
+   "view": "back",
+   "framing": "3/4 body",
+   "setting": "gym with dumbbell rack, dark moody",
+   "pose": "standing, back to camera, hands relaxed",
+   "cast": "young man, black cap, tattoos",
+   "styling": "white oversized tee, black shorts",
+   "camera": "moody indoor",
+   "concept_link": "gym / 'Tôi tập gym để'"
+  },
+  {
+   "thumb": "41d8470207a6ed96.jpg",
+   "view": "back",
+   "framing": "full body, walking away",
+   "setting": "parking lot, cars, concrete",
+   "pose": "walking, looking over shoulder, holding red bag",
+   "cast": "young woman",
+   "styling": "white long sleeve, grey sweatpants",
+   "camera": "daylight street candid",
+   "concept_link": "đi làm / commute"
+  },
+  {
+   "thumb": "c141b56566949741.jpg",
+   "view": "back",
+   "framing": "seated, twist over shoulder",
+   "setting": "black studio backdrop, white bedding, light stand visible",
+   "pose": "sitting on bed, looking back",
+   "cast": "young woman, long dark hair",
+   "styling": "white oversized tee",
+   "camera": "studio-editorial",
+   "concept_link": "Hải Phòng / city tee"
+  },
+  {
+   "thumb": "89cf397f77fc915f.jpg",
+   "view": "front",
+   "framing": "3/4 body",
+   "setting": "city street with yellow barrier, pastel van",
+   "pose": "finger-heart gesture, bag strap",
+   "cast": "young woman, blue cap",
+   "styling": "white tee, camo shorts",
+   "camera": "daylight street",
+   "concept_link": "du lịch/lương thấp"
+  },
+  {
+   "thumb": "27b1375772b65fa0.jpg",
+   "view": "front",
+   "framing": "full body",
+   "setting": "cafe front (Tiệm cà phê), wet street night, flags",
+   "pose": "peace sign, holding cap",
+   "cast": "young woman",
+   "styling": "red tee, white mini skirt",
+   "camera": "evening street flash",
+   "concept_link": "Hà Nội cafe"
+  },
+  {
+   "thumb": "84f7cd73814b2933.jpg",
+   "view": "front",
+   "framing": "3/4 body",
+   "setting": "concert crowd, warm stage lights",
+   "pose": "holding phone high, cap",
+   "cast": "young woman",
+   "styling": "cream long sleeve, black skirt",
+   "camera": "concert candid",
+   "concept_link": "Mắt cận / event"
+  }
+ ]
+}

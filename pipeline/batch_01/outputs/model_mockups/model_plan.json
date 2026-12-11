@@ -1,0 +1,160 @@
+[
+  {
+    "concept_id": "B01_thoat_vi",
+    "title": "Thoát Vị Đĩa Đệm",
+    "collection": "Cột Sống Người Trẻ",
+    "garment": "ao_thun_ngan_tay",
+    "print_side": "back",
+    "shirt_color": "Đen",
+    "shirt_fabric_rgb": [
+      18,
+      18,
+      18
+    ],
+    "scene_id": "stairwell_prone",
+    "casting_id": "c05",
+    "camera_id": "disposable_cam",
+    "prompt": "disposable camera look, vignette, color cast, light leaks at the edge, visible grain. A Vietnamese woman, early 20s, dyed brown hair with face-framing strands, pearl hair-claw, wearing low-rise carpenter jeans, white tabi-style flats, wearing a plain blank black short-sleeve t-shirt (no print, no text, no logo, no label text). Setting: concrete apartment stairwell in Hanoi, grey cement steps, painted green handrail, harsh daylight from a side window. Pose: sitting hunched on the cement steps facing away, one hand pressed on the lower back, shirt back straight to the camera. Framing: straight-on medium shot from behind at the same level, print area unobstructed and centered. Props: one flip-flop fallen off, phone face-down on step. The back of the shirt faces the camera and the print zone is clear and unobstructed (no hair, straps, arms or props across it). Mood: carrying the attitude of the joke \"Thoát Vị Đĩa Đệm\" (Cột Sống Người Trẻ); deadpan, relatable, a little irreverent. Real street fashion photography, not stock, no retouching, natural skin texture, vertical 4:5. Do not add any text, logos, watermarks or captions.",
+    "template": "pipeline/templates_blank/ao_thun_ngan_tay__back__den.png",
+    "available_colors": [
+      "Đen",
+      "Trắng",
+      "Kem",
+      "Navy",
+      "Ghi",
+      "Đỏ",
+      "Hồng",
+      "Vàng"
+    ]
+  },
+  {
+    "concept_id": "B02_tat_may",
+    "title": "Sếp Gọi Tôi Tắt Máy",
+    "collection": "Chuyện Công Sở",
+    "garment": "ao_thun_ngan_tay",
+    "print_side": "back",
+    "shirt_color": "Trắng",
+    "shirt_fabric_rgb": [
+      231,
+      231,
+      231
+    ],
+    "scene_id": "elevator_steel",
+    "casting_id": "c03",
+    "camera_id": "hard_sun_editorial",
+    "prompt": "editorial streetwear shoot, hard midday sun, crisp shadows, medium-format sharpness. A Vietnamese woman, around 25, long straight black hair, minimal makeup, forearm tattoo, wearing pleated mini skirt, platform boots, small crossbody bag, wearing a plain blank white short-sleeve t-shirt (no print, no text, no logo, no label text). Setting: brushed-steel office lift lobby, reflective doors, fluorescent light, floor indicator glowing. Pose: standing facing the lift doors, back to camera, one hand holding a laptop bag strap, other thumb on phone. Framing: straight-on medium shot from behind, shirt print readable, reflection of the face hidden. Props: lanyard badge swinging, takeaway coffee cup. The back of the shirt faces the camera and the print zone is clear and unobstructed (no hair, straps, arms or props across it). Mood: carrying the attitude of the joke \"Sếp Gọi Tôi Tắt Máy\" (Chuyện Công Sở); deadpan, relatable, a little irreverent. Real street fashion photography, not stock, no retouching, natural skin texture, vertical 4:5. Do not add any text, logos, watermarks or captions.",
+    "template": "pipeline/templates_blank/ao_thun_ngan_tay__back__trang.png",
+    "available_colors": [
+      "Đen",
+      "Trắng",
+      "Kem",
+      "Navy",
+      "Ghi",
+      "Đỏ",
+      "Hồng",
+      "Vàng"
+    ]
+  },
+  {
+    "concept_id": "B03_chong_mat",
+    "title": "Chóng Mặt Mở Excel",
+    "collection": "Chuyện Công Sở",
+    "garment": "ao_thun_dai_tay",
+    "print_side": "back",
+    "shirt_color": "Đen",
+    "shirt_fabric_rgb": [
+      22,
+      22,
+      22
+    ],
+    "scene_id": "market_morning",
+    "casting_id": "c11",
+    "camera_id": "film_daylight",
+    "prompt": "Kodak Portra 400 look, soft halation on highlights, muted greens, warm skin. A Vietnamese woman, around 24, bangs and long wavy hair, freckles, pink cheeks, wearing flowy midi skirt, vintage sneakers, wearing a plain blank black long-sleeve t-shirt (no print, no text, no logo, no label text). Setting: wet morning market, tiled stalls, hanging bags, vendors blurred, fresh herbs and fruit crates. Pose: bending to inspect produce with back to the camera, one hand holding a plastic bag. Framing: medium shot from behind, soft overcast light, print clear. Props: red plastic bag, straw hat on a hook. The back of the shirt faces the camera and the print zone is clear and unobstructed (no hair, straps, arms or props across it). Mood: carrying the attitude of the joke \"Chóng Mặt Mở Excel\" (Chuyện Công Sở); deadpan, relatable, a little irreverent. Real street fashion photography, not stock, no retouching, natural skin texture, vertical 4:5. Do not add any text, logos, watermarks or captions.",
+    "template": "pipeline/templates_blank/ao_thun_dai_tay__back__den.png",
+    "available_colors": [
+      "Đen",
+      "Trắng",
+      "Navy"
+    ]
+  },
+  {
+    "concept_id": "B04_huong_noi_parttime",
+    "title": "Hướng Nội Part-Time",
+    "collection": "Chuyện Công Sở",
+    "garment": "ao_thun_dai_tay",
+    "print_side": "back",
+    "shirt_color": "Navy",
+    "shirt_fabric_rgb": [
+      17,
+      28,
+      48
+    ],
+    "scene_id": "bookshop_ladder",
+    "casting_id": "c08",
+    "camera_id": "cine_night",
+    "prompt": "cinematic night street, tungsten/neon mix, shallow depth, mild bloom. A Vietnamese man, around 30, short wavy hair, light beard, soft build, wearing olive work trousers, canvas bag, dad sneakers, wearing a plain blank navy blue long-sleeve t-shirt (no print, no text, no logo, no label text). Setting: small second-hand bookshop with floor-to-ceiling shelves, rolling ladder, warm tungsten bulbs. Pose: standing on the ladder reaching to a high shelf, back to the camera. Framing: medium shot from slightly below, tungsten glow. Props: stack of old books, reading glasses on a cord. The back of the shirt faces the camera and the print zone is clear and unobstructed (no hair, straps, arms or props across it). Mood: carrying the attitude of the joke \"Hướng Nội Part-Time\" (Chuyện Công Sở); deadpan, relatable, a little irreverent. Real street fashion photography, not stock, no retouching, natural skin texture, vertical 4:5. Do not add any text, logos, watermarks or captions.",
+    "template": "pipeline/templates_blank/ao_thun_dai_tay__back__navy.png",
+    "available_colors": [
+      "Đen",
+      "Trắng",
+      "Navy"
+    ]
+  },
+  {
+    "concept_id": "B05_ca_phe",
+    "title": "Không Phải Nghiện Cà Phê",
+    "collection": "Giải Khát",
+    "garment": "ao_thun_ngan_tay",
+    "print_side": "back",
+    "shirt_color": "Ghi",
+    "shirt_fabric_rgb": [
+      66,
+      66,
+      66
+    ],
+    "scene_id": "bar_counter",
+    "casting_id": "c01",
+    "camera_id": "flash_street",
+    "prompt": "35mm point-and-shoot on-camera flash, slightly overexposed highlights, grain, red-eye avoided, candid. A Vietnamese woman, early 20s, short bob with a claw clip, small silver hoops, relaxed shoulders, wearing white socks and chunky sneakers, wide-leg jeans, wearing a plain blank charcoal grey short-sleeve t-shirt (no print, no text, no logo, no label text). Setting: narrow dim bar in Saigon, neon sign glow, bottle shelf, wooden counter with scratches. Pose: sitting at the counter turned away, one arm propped, small shoulder bag across the body. Framing: medium shot from behind and slightly left, warm neon rim light on the shoulders. Props: half-finished drink, lime wedge, phone with cracked screen. The back of the shirt faces the camera and the print zone is clear and unobstructed (no hair, straps, arms or props across it). Mood: carrying the attitude of the joke \"Không Phải Nghiện Cà Phê\" (Giải Khát); deadpan, relatable, a little irreverent. Real street fashion photography, not stock, no retouching, natural skin texture, vertical 4:5. Do not add any text, logos, watermarks or captions.",
+    "template": "pipeline/templates_blank/ao_thun_ngan_tay__back__ghi.png",
+    "available_colors": [
+      "Đen",
+      "Trắng",
+      "Kem",
+      "Navy",
+      "Ghi",
+      "Đỏ",
+      "Hồng",
+      "Vàng"
+    ]
+  },
+  {
+    "concept_id": "B06_cao_om",
+    "title": "Cáo Ốm",
+    "collection": "Bắt Hình Bẻ Chữ",
+    "garment": "ao_thun_ngan_tay",
+    "print_side": "front",
+    "shirt_color": "Trắng",
+    "shirt_fabric_rgb": [
+      233,
+      233,
+      233
+    ],
+    "scene_id": "seamless_grey_duo",
+    "casting_id": "c06",
+    "camera_id": "studio_strobe",
+    "prompt": "single hard strobe studio look, deep contrast, magazine-style, seamless backdrop. A Vietnamese man, early 20s, medium fringe hair, thin gold earring, sunglasses pushed up on head, wearing wide black shorts, long white socks, trainers, wearing a plain blank white short-sleeve t-shirt (no print, no text, no logo, no label text). Setting: grey seamless paper studio, editorial lighting, a stool and a chair. Pose: standing alone, one hand pointing down at his own shirt, comedic deadpan raised eyebrow. Framing: full-body frontal, shirts fully visible. Props: none. The front of the shirt faces the camera and the print zone is clear and unobstructed (no hair, straps, arms or props across it). Mood: carrying the attitude of the joke \"Cáo Ốm\" (Bắt Hình Bẻ Chữ); deadpan, relatable, a little irreverent. Real street fashion photography, not stock, no retouching, natural skin texture, vertical 4:5. Do not add any text, logos, watermarks or captions.",
+    "template": "pipeline/templates_blank/ao_thun_ngan_tay__front__trang.png",
+    "available_colors": [
+      "Đen",
+      "Trắng",
+      "Kem",
+      "Navy",
+      "Ghi",
+      "Đỏ",
+      "Hồng",
+      "Vàng"
+    ]
+  }
+]

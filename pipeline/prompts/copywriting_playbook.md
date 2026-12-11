@@ -41,13 +41,20 @@ Hãy đề xuất [N] ý tưởng mẫu in áo thun (ngắn tay & dài tay) thu�
 YÊU CẦU BẮT BUỘC:
 1. Dùng chính xác 1 trong 7 công thức copy: F1..F7.
 2. Tiếng Việt tự nhiên, sắc gọn, 4–12 từ/mẫu, không văn dịch, không câu motivational sáo rỗng.
-3. Gắn mỗi ý tưởng với 1 trong 6 Layout Archetype:
+3. Gắn mỗi ý tưởng với 1 trong 12 Layout Archetype (6 chữ in + 6 chữ vẽ tay; **ít nhất 1/3 số mẫu dùng nhóm chữ vẽ tay** để tránh rập khuôn, phông cứng):
    - `typo_punchline_stack`: Setup nhỏ -> Punchline khổng lồ -> Subtitle deadpan -> Brand sign-off.
    - `typo_double_read`: Chữ lớn đọc thành câu A, chữ nhỏ xen kẽ đọc thành câu B (bắt buộc chỉ rõ `big` và `small` trên từng dòng).
    - `typo_echo_kinetic`: 1 cụm từ 2–4 tiếng lặp 3–5 lớp opacity dọc tạo hiệu ứng rung/lạnh/choáng.
    - `typo_editorial_serif`: Serif nghiêng đậm, chữ thường (lowercase), tối giản sang chảnh kiểu tạp chí.
    - `typo_two_tone_declaration`: 2 dòng đối lập — dòng trên in đậm nén, dòng dưới nét mảnh cao.
    - `hybrid_graphic_poster`: Tiêu đề bẻ chữ / confession + minh họa (không có chữ trong ảnh minh họa!).
+   - `hand_marker_stack`: setup chữ sans nhỏ + punchline marker vẽ tay lắc từng chữ + gạch lượn.
+   - `hand_script_swash`: punchline chữ viết tay (script) uốn cong, có sao/lấp lánh; hợp câu tự trào nhẹ, lowercase.
+   - `hand_bubble_wobble`: chữ bong bóng dày có viền + bóng đổ, lắc mạnh; hợp câu hài, giọng trẻ.
+   - `hand_notebook_doodle`: chữ như viết sổ tay, khoanh tròn bằng bút + mũi tên + sao; hợp "confession".
+   - `hand_mix_ransom`: mỗi từ một font tay khác nhau (ransom-note), nghịch, rối mắt có chủ đích.
+   - `hand_sans_duo`: sans hiện đại không chân đậm + chữ tay làm điểm nhấn; chọn `duo_recipe` = `overlay` | `keyword` (kèm `accent_word`) | `frame`.
+   Tuỳ chọn cho nhóm hand_*: `hand_fonts {headline, partner, accent, mix[]}`, `wobble` (0–2), `texture` ("hand_ink"), `pairing` ("sans" mặc định | "hand"). Quy tắc phối chữ: `pipeline/prompts/hand_sans_pairing_rules.md`.
 4. Nếu chọn `hybrid_graphic_poster`, viết `illustration_prompt` bằng tiếng Anh mô tả nhân vật/vật thể theo style flat vector / bold ink outline / risograph trên nền trắng tinh `#FFFFFF`, **NO TEXT IN IMAGE**.
 5. Brand sign-off & handle (`top_handle`, `brand_signoff`): dùng token chuẩn của `pipeline/brand_config.json` (`{{brand_handle}}` -> `@livay.studio`, `{{brand_cursive}}` -> `livay.studio`, `{{brand_display}}` -> `LIVAY.STUDIO`). Tuyệt đối không dùng tên brand cũ hay đối thủ (`hoimet`, `hoimet.lab`, `Chill Outside`, `chill club`).
 6. Xuất JSON chuẩn để đưa thẳng vào `pipeline/01_ideation_spec.py` kiểm tra trùng lặp & render 300 DPI.

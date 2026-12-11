@@ -194,6 +194,9 @@ def main():
         cmd3.append("--init-templates")
     subprocess.run(cmd3, check=True)
 
+    print("\n=== STAGE 4: Model-mockup plan (scene / casting / shirt colour / prompts / print reference) ===")
+    subprocess.run([sys.executable, str(PIPELINE / "04_model_mockup.py"), spec_path, "--out-dir", str(out_dir)], check=True)
+
     build_6_concept_showcase(specs, out_dir, showcase_name, title_arg, cfg)
 
 

@@ -69,3 +69,35 @@ hoimet_studio/
    python3 pipeline/collection_prompt.py --collection "Chuyen Cong So" -n 6
    ```
    Cổng `01_ideation_spec.py` so từ vựng/độ dài của concept với DNA collection được gán và **chỉ cảnh báo** (`WARN`, không chặn) khi hợp collection khác rõ hơn. Collection ít mẫu (<10) chỉ có DNA mỏng; DNA không có trường layout archetype vì dữ liệu crawl không có.
+
+## Cập nhật: đủ màu áo · mockup người mẫu · chữ vẽ tay
+
+### 1. Mỗi mẫu in đủ màu áo
+`03_mockup_studio.py` render **mọi màu đang bán**: áo ngắn tay 8 màu (Đen, Đỏ, Ghi, Hồng, Kem, Navy, Trắng, Vàng), áo dài tay 3 màu (Đen, Navy, Trắng).
+- Ảnh đại diện = màu đầu tiên trong `shirt_colors` của spec: `{id}_mockup_<màu>.png`, `{id}_closeup_<màu>.png`.
+- Mọi màu: `colorways/{id}_<màu>.png`; lookbook tất cả màu: `{id}_lookbook.png` (4x2 ngắn tay, 3x1 dài tay).
+- Mực được chỉnh theo từng màu áo (tương phản WCAG; mực trung tính → #EDEDED trên áo tối, #1A1A1A trên áo sáng). Có thể ép bằng `ink_variants: {"Kem": ["#111111", "#B8291E"]}` trong spec.
+- Font/bố cục của một mẫu **giống hệt nhau trên mọi màu** (seed theo `concept_id` gốc, bỏ hậu tố `__ink…`).
+
+### 2. Crawl lại toàn bộ ảnh shop + kho ảnh người mẫu
+```bash
+python3 scripts/06_crawl_all_images.py     # data/image_inventory.json.gz
+```
+51,456 ảnh duy nhất / 2,837 sản phẩm (+ ảnh site). Chạy YuNet trên toàn bộ thumbnail: 237 ảnh có mặt, **17 ảnh người thật** (còn lại là nhân vật minh hoạ in trên áo) → `data/model_photo_corpus.json` (chỉ ghi thuộc tính: góc chụp, bối cảnh, pose, casting, kiểu máy; không dùng lại ảnh/người của hoimet). Ảnh người thật chỉ có ở trang chủ và `/collections/ao-thun`; ảnh sản phẩm là mockup phẳng.
+
+### 3. Mockup người mẫu (`pipeline/04_model_mockup.py`)
+- `pipeline/model_scenes.json`: 26 bối cảnh (phố, thang máy, bãi xe, hẻm, quán nhậu, sân thượng, studio…), 12 casting, 7 kiểu máy, trọng số màu áo (Đen/Trắng/Kem ưu tiên).
+- `pipeline/prompts/model_mockup_system_prompt.md`: system prompt (look bible, yêu cầu cứng, negative prompt).
+- Mỗi mẫu trong batch **khác** bối cảnh/casting/kiểu máy; ánh sáng máy không mâu thuẫn bối cảnh; màu áo không lặp quá nhiều trong batch.
+- Quy trình 2 lượt với model ảnh: (1) người mẫu mặc áo trơn đúng màu → (2) "in" bản thiết kế thật lên áo bằng model (`{id}_print_ref.png` + `{id}_print_prompt.txt`) để có nếp vải, mực in, ánh sáng thật. Bản dập bằng code (`--photo CID=ảnh_áo_trơn`, tách áo bằng u2net_cloth_seg) giữ làm bản **đúng chữ 100%** để đối chiếu (`*_model_code_*.png`).
+- Giới hạn đã kiểm: dòng chữ to được in đúng; dòng nhỏ (sub, chữ ký `livay.studio`) đôi khi sai chữ → phải soát bằng mắt.
+
+### 4. Chữ vẽ tay tiếng Việt + phối với sans hiện đại
+```bash
+python3 scripts/07_fetch_hand_fonts.py     # tải & kiểm dấu tiếng Việt, -> pipeline/fonts/hand/
+python3 scripts/08_font_specimen.py        # bảng mẫu chữ
+```
+- 55 font (12 marker, 10 bubble, 9 script, 9 casual, 15 sans) trong `pipeline/fonts/hand/hand_fonts.json`, đều đã kiểm đủ dấu tiếng Việt.
+- 6 archetype mới trong `pipeline/hand_lettering.py`: `hand_marker_stack`, `hand_script_swash`, `hand_bubble_wobble`, `hand_notebook_doodle`, `hand_mix_ransom`, `hand_sans_duo` (3 công thức `overlay` / `keyword` / `frame`). Nét lắc từng chữ, vòng/mũi tên/sao vẽ tay, viền mực lem.
+- Quy tắc phối chữ: `pipeline/prompts/hand_sans_pairing_rules.md`, rút từ skill `typeface-pairing` + `web-typography` (`pipeline/prompts/typography_skills/`, giấy phép MIT, nguồn trong README ở đó).
+- Mẫu thử: `pipeline/hand_demo_concepts.json` → `pipeline/hand_demo_outputs/`.

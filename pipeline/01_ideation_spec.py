@@ -77,6 +77,12 @@ VALID_ARCHETYPES = {
     "typo_editorial_serif",
     "typo_two_tone_declaration",
     "hybrid_graphic_poster",
+    # hand-drawn Vietnamese lettering family (pipeline/hand_lettering.py)
+    "hand_marker_stack",
+    "hand_script_swash",
+    "hand_bubble_wobble",
+    "hand_notebook_doodle",
+    "hand_mix_ransom", "hand_sans_duo",
 }
 
 SLOP_PHRASES = [
