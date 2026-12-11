@@ -5,6 +5,7 @@ against the crawled hoimet.co unique design archive (reference anti-duplication 
 """
 
 import argparse
+import difflib
 import json
 import re
 import sys
@@ -14,6 +15,7 @@ from pathlib import Path
 ROOT = Path("/home/antigravity/hoimet_studio")
 DATA_DIR = ROOT / "data"
 BRAND_CONFIG_PATH = ROOT / "pipeline" / "brand_config.json"
+COLLECTION_DNA_PATH = DATA_DIR / "collection_dna.json"
 
 DEFAULT_BRAND_CONFIG = {
     "brand_name": "livay.studio",
@@ -102,6 +104,99 @@ def norm_text(s: str) -> str:
     return " ".join(re.findall(r"[a-z0-9]+", ns))
 
 
+# ---------------------------------------------------------------------------
+# Per-collection DNA (built by scripts/05_build_collection_dna.py)
+# ---------------------------------------------------------------------------
+MIN_FIT_TO_WARN = 0.08   # another collection must reach at least this keyword-fit...
+FIT_RATIO_TO_WARN = 2.0  # ...and be at least this many times better than the assigned one
+
+
+def load_collection_dna() -> dict:
+    if COLLECTION_DNA_PATH.exists():
+        return json.loads(COLLECTION_DNA_PATH.read_text(encoding="utf-8")).get("collections", {})
+    return {}
+
+
+def find_collection(name: str, dna: dict) -> str | None:
+    """Accent- and case-insensitive collection lookup; returns canonical DNA key."""
+    key = norm_text(name)
+    for col in dna:
+        if norm_text(col) == key:
+            return col
+    return None
+
+
+def concept_terms(text: str) -> set[str]:
+    """Same term extraction as the DNA builder (unigrams + bigrams, no 1-2 letter junk)."""
+    toks = re.findall(r"[a-z0-9]+", strip_accents(text.lower()))
+    ok = lambda x: len(x) > 2 and not x.isdigit() and not re.fullmatch(r"(.)\1+", x)
+    terms = {x for x in toks if ok(x)}
+    for a, b in zip(toks, toks[1:]):
+        if ok(a) and ok(b):
+            terms.add(f"{a} {b}")
+    return terms
+
+
+MIN_HITS_TO_WARN = 2     # ...with at least this many distinct keyword hits
+MIN_COLLECTION_SIZE_FOR_COMPARE = 20  # tiny collections are never suggested as a better fit
+
+
+def keyword_fit(terms: set[str], col_dna: dict) -> tuple[float, list[str]]:
+    """Share of a collection's keyword weight that the concept hits (0..1)."""
+    kws = col_dna.get("keywords", [])
+    total = sum(k["weight"] for k in kws)
+    if not total:
+        return 0.0, []
+    hit = [k for k in kws if k["term"] in terms]
+    return sum(k["weight"] for k in hit) / total, [k["display"] for k in hit]
+
+
+def check_collection_fit(spec: dict, print_txt: str, wc: int, dna: dict) -> dict:
+    """Soft checks (warnings only) of a concept against the DNA of its assigned collection."""
+    out = {"warnings": [], "info": {}}
+    if not dna:
+        return out
+    col_name = str(spec.get("collection", "") or "")
+    col = find_collection(col_name, dna)
+    if not col:
+        close = difflib.get_close_matches(col_name, list(dna), n=2, cutoff=0.5)
+        hint = f" Did you mean: {', '.join(close)}?" if close else ""
+        out["warnings"].append(f"Collection '{col_name}' is not in collection_dna.json (no DNA to check against).{hint}")
+        return out
+
+    cdna = dna[col]
+    terms = concept_terms(f"{spec.get('title', '')} {print_txt}")
+    own, own_hits = keyword_fit(terms, cdna)
+    ranked = sorted(
+        ((*keyword_fit(terms, v), name) for name, v in dna.items()
+         if name != col and v.get("design_count", 0) >= MIN_COLLECTION_SIZE_FOR_COMPARE),
+        key=lambda r: r[0], reverse=True,
+    )
+    best_other, best_hits, best_name = ranked[0] if ranked else (0.0, [], "")
+    out["info"] = {"collection": col, "fit": round(own, 3), "hits": own_hits,
+                   "best_other": best_name, "best_other_fit": round(best_other, 3),
+                   "best_other_hits": best_hits}
+
+    if cdna.get("low_sample"):
+        out["warnings"].append(f"Collection '{col}' has only {cdna['design_count']} reference designs: DNA is thin, fit check is indicative only")
+    elif (best_other >= MIN_FIT_TO_WARN and len(best_hits) >= MIN_HITS_TO_WARN
+          and best_other >= FIT_RATIO_TO_WARN * max(own, 1e-9)):
+        out["warnings"].append(
+            f"Collection fit: concept matches '{best_name}' vocabulary better "
+            f"(fit {best_other:.2f}, hits {best_hits}) than assigned '{col}' (fit {own:.2f}). Consider moving it."
+        )
+
+    wcs = cdna.get("word_count", {})
+    if wcs.get("sample", 0) >= 10 and wc:
+        lo, hi = wcs["p25"] - 2, wcs["p75"] + 4
+        if not (lo <= wc <= hi):
+            out["warnings"].append(
+                f"Length {wc} words is outside '{col}' typical range ({wcs['p25']}-{wcs['p75']} words, median {wcs['median']})"
+            )
+    return out
+
+
+
 def load_reference_corpus() -> list[dict]:
     uniq = DATA_DIR / "unique_designs.json"
     if uniq.exists():
@@ -145,10 +240,11 @@ def extract_concept_text(spec: dict) -> str:
     return " ".join(p for p in parts if p).strip()
 
 
-def validate_spec(spec: dict, refs: list[dict], brand_cfg: dict | None = None) -> dict:
+def validate_spec(spec: dict, refs: list[dict], brand_cfg: dict | None = None, dna: dict | None = None) -> dict:
     errors = []
     warnings = []
     brand_cfg = brand_cfg or load_brand_config()
+    dna = load_collection_dna() if dna is None else dna
 
     req = ["concept_id", "collection", "copy_formula", "layout_archetype", "print_side", "lines", "ink_colors", "shirt_colors"]
     for k in req:
@@ -207,6 +303,10 @@ def validate_spec(spec: dict, refs: list[dict], brand_cfg: dict | None = None) -
     if wc > 18:
         warnings.append(f"Copy length is {wc} words (benchmark sweet spot is 4-14 words)")
 
+    # Collection DNA fit (soft: warnings only, never blocks the gate)
+    fit = check_collection_fit(spec, print_txt, wc, dna)
+    warnings.extend(fit["warnings"])
+
     # Originality check against crawled hoimet.co corpus
     matches = []
     title_norm = norm_text(spec.get("title", ""))
@@ -243,6 +343,7 @@ def validate_spec(spec: dict, refs: list[dict], brand_cfg: dict | None = None) -
         "word_count": wc,
         "max_similarity": top_matches[0]["jaccard"] if top_matches else 0.0,
         "closest_existing": top_matches,
+        "collection_fit": fit["info"],
     }
 
 
@@ -255,15 +356,19 @@ def main():
     specs = raw if isinstance(raw, list) else [raw]
     refs = load_reference_corpus()
     brand_cfg = load_brand_config()
-    print(f"[gate] Brand={brand_cfg['brand_name']} | Checking {len(specs)} concepts against {len(refs)} crawled hoimet.co reference designs...")
+    dna = load_collection_dna()
+    print(f"[gate] Brand={brand_cfg['brand_name']} | DNA collections={len(dna)} | Checking {len(specs)} concepts against {len(refs)} crawled hoimet.co reference designs...")
 
     reports = []
     all_ok = True
     for s in specs:
-        rep = validate_spec(s, refs, brand_cfg)
+        rep = validate_spec(s, refs, brand_cfg, dna)
         reports.append(rep)
         status = "PASS" if rep["valid"] else "FAIL"
         print(f"  [{status}] {rep['concept_id']} | '{rep['title']}' | words={rep['word_count']} | max_sim={rep['max_similarity']}")
+        cf = rep.get("collection_fit") or {}
+        if cf:
+            print(f"     fit[{cf['collection']}]={cf['fit']} hits={cf['hits']} | best other: {cf['best_other']}={cf['best_other_fit']}")
         for w in rep["warnings"]:
             print(f"     WARN: {w}")
         for e in rep["errors"]:

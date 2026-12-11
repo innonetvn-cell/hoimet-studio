@@ -11,3 +11,6 @@ __pycache__/
 *.pyc
 *.tmp
 .DS_Store
+
+# Per-collection test renders (reproducible via run_demo_batch.py --collection)
+pipeline/collection_outputs/

@@ -1,0 +1,4203 @@
+{
+  "_meta": {
+    "source": "data/unique_designs.json",
+    "total_unique_designs": 1350,
+    "low_sample_threshold": 10,
+    "stopword_df_ratio": 0.025,
+    "stopwords": [
+      "anh",
+      "ban",
+      "can",
+      "chi",
+      "cho",
+      "con",
+      "cong",
+      "cua",
+      "cung",
+      "dang",
+      "dau",
+      "day",
+      "doi",
+      "dung",
+      "duoc",
+      "hoi",
+      "khong",
+      "lam",
+      "long",
+      "met",
+      "minh",
+      "moi",
+      "mot",
+      "nam",
+      "ngay",
+      "nguoi",
+      "nhung",
+      "noi",
+      "phai",
+      "roi",
+      "song",
+      "the",
+      "thi",
+      "tien",
+      "tinh",
+      "toi",
+      "yeu"
+    ],
+    "note": "Derived statistics only. keyword.weight = in-collection document frequency x log(global lift). Layout archetype is NOT in the crawled data; visual_category and print_side are the nearest data-backed signals."
+  },
+  "collections": {
+    "LUV ISSUES": {
+      "design_count": 239,
+      "low_sample": false,
+      "readable_sample": 235,
+      "copy_formula_share": {
+        "setup_punchline_stack": 0.598,
+        "persona_pov_confession": 0.188,
+        "witty_observation": 0.167,
+        "inversion_contrast": 0.021,
+        "punchy_short_tag": 0.017,
+        "city_or_heritage": 0.008
+      },
+      "visual_category_share": {
+        "pure_typography": 0.812,
+        "typo_plus_graphic": 0.121,
+        "illustration_dominant": 0.067
+      },
+      "print_side_share": {
+        "back": 0.841,
+        "front": 0.146,
+        "both": 0.013
+      },
+      "color_bucket_share": {
+        "1_color": 0.657,
+        "2_3_colors": 0.28,
+        "multicolor": 0.063
+      },
+      "top_ink_hex": [
+        "#080808",
+        "#f8f8f8",
+        "#e8e8e8",
+        "#181818",
+        "#282828"
+      ],
+      "hero_colors": [
+        "Kem",
+        "Đen",
+        "Trắng",
+        "Hồng",
+        "Ghi"
+      ],
+      "word_count": {
+        "sample": 235,
+        "min": 2,
+        "p25": 6,
+        "median": 8,
+        "p75": 11,
+        "max": 40,
+        "mean": 8.7
+      },
+      "keywords": [
+        {
+          "term": "tan",
+          "display": "tan",
+          "df": 7,
+          "lift": 4.94,
+          "weight": 11.185
+        },
+        {
+          "term": "neu",
+          "display": "nếu",
+          "df": 7,
+          "lift": 4.94,
+          "weight": 11.185
+        },
+        {
+          "term": "khac",
+          "display": "khác",
+          "df": 6,
+          "lift": 4.84,
+          "weight": 9.463
+        },
+        {
+          "term": "anh muon",
+          "display": "anh muon",
+          "df": 5,
+          "lift": 5.65,
+          "weight": 8.657
+        },
+        {
+          "term": "nguoi khac",
+          "display": "người khác",
+          "df": 4,
+          "lift": 5.65,
+          "weight": 6.926
+        },
+        {
+          "term": "issues",
+          "display": "issues",
+          "df": 4,
+          "lift": 5.65,
+          "weight": 6.926
+        },
+        {
+          "term": "flirt",
+          "display": "flirt",
+          "df": 4,
+          "lift": 5.65,
+          "weight": 6.926
+        },
+        {
+          "term": "lop",
+          "display": "lốp",
+          "df": 5,
+          "lift": 3.53,
+          "weight": 6.307
+        },
+        {
+          "term": "nghien",
+          "display": "nghiện",
+          "df": 4,
+          "lift": 4.52,
+          "weight": 6.033
+        },
+        {
+          "term": "dan ong",
+          "display": "đàn ông",
+          "df": 4,
+          "lift": 4.52,
+          "weight": 6.033
+        },
+        {
+          "term": "tuy",
+          "display": "tuy",
+          "df": 4,
+          "lift": 3.77,
+          "weight": 5.304
+        },
+        {
+          "term": "mua dong",
+          "display": "mùa đông",
+          "df": 4,
+          "lift": 3.77,
+          "weight": 5.304
+        }
+      ],
+      "top_phrases": [
+        "anh muon",
+        "người khác",
+        "đàn ông",
+        "mùa đông"
+      ],
+      "exemplars": [
+        {
+          "design_id": "D0871",
+          "title": "You Gonna Stare",
+          "text": "YOU GONNA / STARE / OR COME / TALK TO ME?",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D0732",
+          "title": "Em Mà Kén Ăn",
+          "text": "EM MA KEN AN / LA ANH CAN EM",
+          "copy_formula": "persona_pov_confession",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D0768",
+          "title": "Im Afraid Of Women",
+          "text": "IF YOU TRYNA FLIRT, AM / AFRAID OF / WOMEN",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D0804",
+          "title": "Mượn Bờ Vai",
+          "text": "NGƯỜI LẠ ƠI / CHO TÔI / MUON BO VAI",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D0666",
+          "title": "Ai Đó",
+          "text": "I PHONE THI CÓ / I ĐÓ THI KHONG",
+          "copy_formula": "witty_observation",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D0745",
+          "title": "Gu Bà La Sát",
+          "text": "GU BÀ LA SÁT / CÀNG QUÁT CÀNG YÊU",
+          "copy_formula": "witty_observation",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D0832",
+          "title": "Silent Treatment",
+          "text": "Silent Treatment / LÀ MỘT SAI LẦM CHÍT MÌNH",
+          "copy_formula": "witty_observation",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D0684",
+          "title": "Anh Đừng Hỗn",
+          "text": "Anh Đừng Có Hon / Toi Hon Anh Day",
+          "copy_formula": "persona_pov_confession",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        }
+      ],
+      "avoid": [
+        "Do not reuse any exemplar text or its signature phrases (originality gate requires max_sim = 0.0).",
+        "No generic motivational slop (hay cu mo di, chinh phuc dinh cao, nang luong tich cuc...).",
+        "Phrases already saturated in this collection (do not imitate): anh muon; người khác; đàn ông; mùa đông",
+        "Formulas rare here (<5%), only use deliberately: city_or_heritage, inversion_contrast, punchy_short_tag"
+      ]
+    },
+    "Chuyện Thường Nhật": {
+      "design_count": 221,
+      "low_sample": false,
+      "readable_sample": 210,
+      "copy_formula_share": {
+        "setup_punchline_stack": 0.457,
+        "witty_observation": 0.312,
+        "persona_pov_confession": 0.113,
+        "punchy_short_tag": 0.1,
+        "inversion_contrast": 0.018
+      },
+      "visual_category_share": {
+        "pure_typography": 0.674,
+        "illustration_dominant": 0.231,
+        "typo_plus_graphic": 0.095
+      },
+      "print_side_share": {
+        "back": 0.538,
+        "front": 0.344,
+        "both": 0.118
+      },
+      "color_bucket_share": {
+        "1_color": 0.602,
+        "2_3_colors": 0.267,
+        "multicolor": 0.131
+      },
+      "top_ink_hex": [
+        "#080808",
+        "#f8f8f8",
+        "#181818",
+        "#e8e8e8",
+        "#d8d8d8"
+      ],
+      "hero_colors": [
+        "Kem",
+        "Đen",
+        "Trắng",
+        "Ghi",
+        "Hồng"
+      ],
+      "word_count": {
+        "sample": 210,
+        "min": 1,
+        "p25": 4,
+        "median": 7.0,
+        "p75": 10,
+        "max": 50,
+        "mean": 8.2
+      },
+      "keywords": [
+        {
+          "term": "vui",
+          "display": "vui",
+          "df": 8,
+          "lift": 4.07,
+          "weight": 11.234
+        },
+        {
+          "term": "gai",
+          "display": "gái",
+          "df": 8,
+          "lift": 3.26,
+          "weight": 9.449
+        },
+        {
+          "term": "bong",
+          "display": "bóng",
+          "df": 5,
+          "lift": 5.09,
+          "weight": 8.137
+        },
+        {
+          "term": "nga",
+          "display": "ngã",
+          "df": 4,
+          "lift": 4.07,
+          "weight": 5.617
+        },
+        {
+          "term": "vay",
+          "display": "vay",
+          "df": 5,
+          "lift": 3.05,
+          "weight": 5.583
+        },
+        {
+          "term": "nghiep",
+          "display": "nghiệp",
+          "df": 4,
+          "lift": 3.49,
+          "weight": 5.0
+        },
+        {
+          "term": "mong",
+          "display": "mong",
+          "df": 4,
+          "lift": 3.05,
+          "weight": 4.466
+        }
+      ],
+      "top_phrases": [],
+      "exemplars": [
+        {
+          "design_id": "D0216",
+          "title": "Không Sao Đâu",
+          "text": "QUEN CHAN NA / không sao đâu ma",
+          "copy_formula": "witty_observation",
+          "print_side": "front",
+          "visual_category": "typo_plus_graphic"
+        },
+        {
+          "design_id": "D0267",
+          "title": "Nói Không",
+          "text": "HÃY TẬP CACH NOI A / DESIGN BY",
+          "copy_formula": "witty_observation",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D0215",
+          "title": "Không Quan Tâm",
+          "text": "KHONG QUAN TÂM / CHO ĐỜI AN TÂM",
+          "copy_formula": "persona_pov_confession",
+          "print_side": "front",
+          "visual_category": "illustration_dominant"
+        },
+        {
+          "design_id": "D0279",
+          "title": "Stress Mang Theo",
+          "text": "SONG ĐỂ BUNG x / STRESS MANG THEO",
+          "copy_formula": "witty_observation",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D0322",
+          "title": "Xinh Gái Đừng Buồn",
+          "text": "XINH GÁI / Làm ơn / Dung co / BUON",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "both",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D0222",
+          "title": "Không Ổn Lắm",
+          "text": "KHONG ON LAN / NHUNG / VAN CON SONG",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "both",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D0133",
+          "title": "1 Điều Nhịn",
+          "text": "43 DIEU NHIN / 9 NGƯỜI / NGOI LEN",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "back",
+          "visual_category": "typo_plus_graphic"
+        },
+        {
+          "design_id": "D0277",
+          "title": "Sao Cũng Được",
+          "text": "SAO CŨNG ĐƯỢC / có iển 1a được",
+          "copy_formula": "persona_pov_confession",
+          "print_side": "front",
+          "visual_category": "pure_typography"
+        }
+      ],
+      "avoid": [
+        "Do not reuse any exemplar text or its signature phrases (originality gate requires max_sim = 0.0).",
+        "No generic motivational slop (hay cu mo di, chinh phuc dinh cao, nang luong tich cuc...).",
+        "Formulas rare here (<5%), only use deliberately: inversion_contrast"
+      ]
+    },
+    "Muôn Thú Bất Ổn": {
+      "design_count": 132,
+      "low_sample": false,
+      "readable_sample": 109,
+      "copy_formula_share": {
+        "setup_punchline_stack": 0.356,
+        "witty_observation": 0.28,
+        "punchy_short_tag": 0.25,
+        "persona_pov_confession": 0.114
+      },
+      "visual_category_share": {
+        "illustration_dominant": 0.871,
+        "typo_plus_graphic": 0.083,
+        "pure_typography": 0.045
+      },
+      "print_side_share": {
+        "front": 0.78,
+        "both": 0.174,
+        "back": 0.045
+      },
+      "color_bucket_share": {
+        "2_3_colors": 0.621,
+        "multicolor": 0.273,
+        "1_color": 0.106
+      },
+      "top_ink_hex": [
+        "#080808",
+        "#f8f8f8",
+        "#181818",
+        "#f8f8e8",
+        "#f8f8d8"
+      ],
+      "hero_colors": [
+        "Kem",
+        "Đen",
+        "Trắng",
+        "Đỏ",
+        "Hồng"
+      ],
+      "word_count": {
+        "sample": 109,
+        "min": 1,
+        "p25": 2,
+        "median": 4,
+        "p75": 8,
+        "max": 48,
+        "mean": 6.1
+      },
+      "keywords": [
+        {
+          "term": "vit",
+          "display": "vịt",
+          "df": 5,
+          "lift": 8.52,
+          "weight": 10.714
+        },
+        {
+          "term": "cat",
+          "display": "cat",
+          "df": 5,
+          "lift": 4.65,
+          "weight": 7.683
+        },
+        {
+          "term": "meow",
+          "display": "meow",
+          "df": 4,
+          "lift": 5.84,
+          "weight": 7.062
+        }
+      ],
+      "top_phrases": [],
+      "exemplars": [
+        {
+          "design_id": "D0940",
+          "title": "Capycapy",
+          "text": "Be Weird / Have Fun",
+          "copy_formula": "witty_observation",
+          "print_side": "front",
+          "visual_category": "illustration_dominant"
+        },
+        {
+          "design_id": "D1010",
+          "title": "Ngon Quá À",
+          "text": "Ngon Quá Ò",
+          "copy_formula": "witty_observation",
+          "print_side": "front",
+          "visual_category": "illustration_dominant"
+        },
+        {
+          "design_id": "D0989",
+          "title": "Khum Cảm Xúc",
+          "text": "KHUM CAM XÚC",
+          "copy_formula": "witty_observation",
+          "print_side": "front",
+          "visual_category": "illustration_dominant"
+        },
+        {
+          "design_id": "D0947",
+          "title": "Chó Là Bạn",
+          "text": "Ché La bạn",
+          "copy_formula": "persona_pov_confession",
+          "print_side": "both",
+          "visual_category": "illustration_dominant"
+        },
+        {
+          "design_id": "D0990",
+          "title": "Khó Chịu Vô Cùng",
+          "text": "cHivu / CUNG / yo",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "front",
+          "visual_category": "illustration_dominant"
+        },
+        {
+          "design_id": "D1042",
+          "title": "Waiting",
+          "text": "FOR NOTHING",
+          "copy_formula": "punchy_short_tag",
+          "print_side": "front",
+          "visual_category": "illustration_dominant"
+        },
+        {
+          "design_id": "D1049",
+          "title": "Yay",
+          "text": "STACK ROLL",
+          "copy_formula": "punchy_short_tag",
+          "print_side": "both",
+          "visual_category": "illustration_dominant"
+        },
+        {
+          "design_id": "D0937",
+          "title": "Bạn Giỏi Vải",
+          "text": "we / Hôm nay / ban / giỗi / Val",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "front",
+          "visual_category": "illustration_dominant"
+        }
+      ],
+      "avoid": [
+        "Do not reuse any exemplar text or its signature phrases (originality gate requires max_sim = 0.0).",
+        "No generic motivational slop (hay cu mo di, chinh phuc dinh cao, nang luong tich cuc...)."
+      ]
+    },
+    "Chuyện Công Sở": {
+      "design_count": 126,
+      "low_sample": false,
+      "readable_sample": 122,
+      "copy_formula_share": {
+        "setup_punchline_stack": 0.579,
+        "witty_observation": 0.278,
+        "persona_pov_confession": 0.071,
+        "punchy_short_tag": 0.04,
+        "inversion_contrast": 0.032
+      },
+      "visual_category_share": {
+        "pure_typography": 0.579,
+        "illustration_dominant": 0.238,
+        "typo_plus_graphic": 0.183
+      },
+      "print_side_share": {
+        "back": 0.54,
+        "front": 0.365,
+        "both": 0.095
+      },
+      "color_bucket_share": {
+        "2_3_colors": 0.476,
+        "1_color": 0.389,
+        "multicolor": 0.135
+      },
+      "top_ink_hex": [
+        "#f8f8f8",
+        "#080808",
+        "#e8e8e8",
+        "#181818",
+        "#084848"
+      ],
+      "hero_colors": [
+        "Kem",
+        "Đen",
+        "Trắng",
+        "Navy",
+        "Đỏ"
+      ],
+      "word_count": {
+        "sample": 122,
+        "min": 1,
+        "p25": 5,
+        "median": 7.0,
+        "p75": 11,
+        "max": 78,
+        "mean": 9.5
+      },
+      "keywords": [
+        {
+          "term": "viec",
+          "display": "việc",
+          "df": 15,
+          "lift": 5.36,
+          "weight": 25.176
+        },
+        {
+          "term": "cong viec",
+          "display": "công việc",
+          "df": 7,
+          "lift": 8.33,
+          "weight": 14.842
+        },
+        {
+          "term": "luong",
+          "display": "lương",
+          "df": 10,
+          "lift": 3.97,
+          "weight": 13.783
+        },
+        {
+          "term": "nghi",
+          "display": "nghỉ",
+          "df": 9,
+          "lift": 4.02,
+          "weight": 12.517
+        },
+        {
+          "term": "relaxed",
+          "display": "relaxed",
+          "df": 5,
+          "lift": 10.71,
+          "weight": 11.858
+        },
+        {
+          "term": "deadline",
+          "display": "deadline",
+          "df": 6,
+          "lift": 7.14,
+          "weight": 11.797
+        },
+        {
+          "term": "lam chu",
+          "display": "làm chủ",
+          "df": 4,
+          "lift": 10.71,
+          "weight": 9.486
+        },
+        {
+          "term": "journey",
+          "display": "journey",
+          "df": 4,
+          "lift": 10.71,
+          "weight": 9.486
+        },
+        {
+          "term": "nua",
+          "display": "nữa",
+          "df": 6,
+          "lift": 4.29,
+          "weight": 8.732
+        },
+        {
+          "term": "khach",
+          "display": "khách",
+          "df": 5,
+          "lift": 5.36,
+          "weight": 8.392
+        },
+        {
+          "term": "kiem",
+          "display": "kiem",
+          "df": 4,
+          "lift": 7.14,
+          "weight": 7.864
+        },
+        {
+          "term": "chu",
+          "display": "chủ",
+          "df": 7,
+          "lift": 3.0,
+          "weight": 7.69
+        },
+        {
+          "term": "sep",
+          "display": "sếp",
+          "df": 4,
+          "lift": 6.12,
+          "weight": 7.248
+        },
+        {
+          "term": "troi",
+          "display": "trời",
+          "df": 4,
+          "lift": 4.76,
+          "weight": 6.243
+        },
+        {
+          "term": "mai",
+          "display": "mai",
+          "df": 5,
+          "lift": 3.35,
+          "weight": 6.042
+        },
+        {
+          "term": "chay",
+          "display": "chạy",
+          "df": 4,
+          "lift": 4.29,
+          "weight": 5.821
+        },
+        {
+          "term": "that",
+          "display": "that",
+          "df": 5,
+          "lift": 3.15,
+          "weight": 5.739
+        }
+      ],
+      "top_phrases": [
+        "công việc",
+        "làm chủ"
+      ],
+      "exemplars": [
+        {
+          "design_id": "D0088",
+          "title": "Relaxed Success Is A Journey",
+          "text": "Success 18 a fourney / Not a Destination",
+          "copy_formula": "witty_observation",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D0066",
+          "title": "Làm Vài Lon Bia",
+          "text": "THÍCH ĐI LÀM / lam vài lon bia",
+          "copy_formula": "witty_observation",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D0081",
+          "title": "Nhiều DeadLine",
+          "text": "DEADLINE / Ở ĐẦU MÀ / NHIỀU VẬY TRỜI",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D0012",
+          "title": "Chê Nữa Thì Vào Mà Làm",
+          "text": "A / CHE NUA / THI VAO MA LAM",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D0052",
+          "title": "Kiếm Được 16 Tuổi",
+          "text": "TÔI KIEM DUOC / VAO NAM 30 TY",
+          "copy_formula": "persona_pov_confession",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D0092",
+          "title": "Sao Bằng Đau Lưng",
+          "text": "DAU LONG / LAM SAO / BANG / DAU LUNG",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D0061",
+          "title": "Làm Một Giấc",
+          "text": "THÍCH ĐI LÀM / lam một giốc: Ÿ",
+          "copy_formula": "witty_observation",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D0033",
+          "title": "Hẹn Hò Deadline",
+          "text": "Đang hen hò với Deadline / nay",
+          "copy_formula": "persona_pov_confession",
+          "print_side": "front",
+          "visual_category": "typo_plus_graphic"
+        }
+      ],
+      "avoid": [
+        "Do not reuse any exemplar text or its signature phrases (originality gate requires max_sim = 0.0).",
+        "No generic motivational slop (hay cu mo di, chinh phuc dinh cao, nang luong tich cuc...).",
+        "Phrases already saturated in this collection (do not imitate): công việc; làm chủ",
+        "Formulas rare here (<5%), only use deliberately: inversion_contrast, punchy_short_tag"
+      ]
+    },
+    "Cột Sống Người Trẻ": {
+      "design_count": 78,
+      "low_sample": false,
+      "readable_sample": 76,
+      "copy_formula_share": {
+        "setup_punchline_stack": 0.436,
+        "witty_observation": 0.385,
+        "persona_pov_confession": 0.128,
+        "punchy_short_tag": 0.026,
+        "inversion_contrast": 0.026
+      },
+      "visual_category_share": {
+        "pure_typography": 0.731,
+        "illustration_dominant": 0.192,
+        "typo_plus_graphic": 0.077
+      },
+      "print_side_share": {
+        "back": 0.603,
+        "front": 0.359,
+        "both": 0.038
+      },
+      "color_bucket_share": {
+        "1_color": 0.5,
+        "2_3_colors": 0.423,
+        "multicolor": 0.077
+      },
+      "top_ink_hex": [
+        "#f8f8f8",
+        "#080808",
+        "#181818",
+        "#c8c8c8",
+        "#e8e8e8"
+      ],
+      "hero_colors": [
+        "Kem",
+        "Đen",
+        "Trắng",
+        "Hồng",
+        "Ghi"
+      ],
+      "word_count": {
+        "sample": 76,
+        "min": 1,
+        "p25": 4,
+        "median": 7.0,
+        "p75": 11,
+        "max": 70,
+        "mean": 12.1
+      },
+      "keywords": [
+        {
+          "term": "tuoi",
+          "display": "tuổi",
+          "df": 7,
+          "lift": 13.46,
+          "weight": 18.199
+        },
+        {
+          "term": "tre",
+          "display": "trẻ",
+          "df": 6,
+          "lift": 10.38,
+          "weight": 14.042
+        },
+        {
+          "term": "gia",
+          "display": "gia",
+          "df": 7,
+          "lift": 6.73,
+          "weight": 13.347
+        },
+        {
+          "term": "nang",
+          "display": "nang",
+          "df": 8,
+          "lift": 4.95,
+          "weight": 12.787
+        },
+        {
+          "term": "cot song",
+          "display": "cột sống",
+          "df": 5,
+          "lift": 12.36,
+          "weight": 12.573
+        },
+        {
+          "term": "cot",
+          "display": "cột",
+          "df": 5,
+          "lift": 10.82,
+          "weight": 11.906
+        },
+        {
+          "term": "nang luong",
+          "display": "nang lượng",
+          "df": 4,
+          "lift": 13.85,
+          "weight": 10.512
+        },
+        {
+          "term": "luong",
+          "display": "lương",
+          "df": 7,
+          "lift": 4.49,
+          "weight": 10.509
+        },
+        {
+          "term": "thieu",
+          "display": "thiếu",
+          "df": 6,
+          "lift": 5.19,
+          "weight": 9.883
+        },
+        {
+          "term": "sinh",
+          "display": "sinh",
+          "df": 4,
+          "lift": 6.92,
+          "weight": 7.739
+        },
+        {
+          "term": "est",
+          "display": "est",
+          "df": 4,
+          "lift": 5.77,
+          "weight": 7.01
+        },
+        {
+          "term": "hon",
+          "display": "hon",
+          "df": 5,
+          "lift": 3.93,
+          "weight": 6.848
+        },
+        {
+          "term": "tam",
+          "display": "tâm",
+          "df": 4,
+          "lift": 5.33,
+          "weight": 6.69
+        },
+        {
+          "term": "chua",
+          "display": "chưa",
+          "df": 5,
+          "lift": 3.33,
+          "weight": 6.012
+        },
+        {
+          "term": "sang",
+          "display": "sang",
+          "df": 4,
+          "lift": 3.64,
+          "weight": 5.172
+        },
+        {
+          "term": "bao",
+          "display": "bao",
+          "df": 4,
+          "lift": 3.64,
+          "weight": 5.172
+        }
+      ],
+      "top_phrases": [
+        "cột sống",
+        "nang lượng"
+      ],
+      "exemplars": [
+        {
+          "design_id": "D0584",
+          "title": "Đừng Lên Cân Nữa",
+          "text": "ĐỪNG LÊN CÂN NỮA / MẬP LẮM RỒI",
+          "copy_formula": "witty_observation",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D0558",
+          "title": "Sáng Nắng Chiều Mưa",
+          "text": "SÁNG NẴNG / CHIỀU MƯA / TRUA ẤM 6",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D0523",
+          "title": "Girl Hài Hước",
+          "text": "GIRL HAI HUGC / TIM DAY VET XUGC",
+          "copy_formula": "witty_observation",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D0515",
+          "title": "Có Lớn",
+          "text": "tú Lon / mà không có mưnrùòi iu",
+          "copy_formula": "witty_observation",
+          "print_side": "front",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D0573",
+          "title": "Ví Tiền Hướng Nội",
+          "text": "Tâm hồn / hướng ngoại, / ví tiền hướng nội",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D0542",
+          "title": "Muốn Uống Trà Sữa",
+          "text": "RƯỢU MỜI KHÔNG UỐNG / MUON UỐNG / TRA SUA",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D0541",
+          "title": "Muốn Thành Công",
+          "text": "MUỐN THÀNH CÔNG / DUNG THAT BAI",
+          "copy_formula": "persona_pov_confession",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D0553",
+          "title": "Năng Lượng Đôi Mươi",
+          "text": "NANG LƯỢNG ĐÔI MUO! / SỨC BEN",
+          "copy_formula": "persona_pov_confession",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        }
+      ],
+      "avoid": [
+        "Do not reuse any exemplar text or its signature phrases (originality gate requires max_sim = 0.0).",
+        "No generic motivational slop (hay cu mo di, chinh phuc dinh cao, nang luong tich cuc...).",
+        "Phrases already saturated in this collection (do not imitate): cột sống; nang lượng",
+        "Formulas rare here (<5%), only use deliberately: inversion_contrast, punchy_short_tag"
+      ]
+    },
+    "Ngưỡng Thất Bại": {
+      "design_count": 63,
+      "low_sample": false,
+      "readable_sample": 62,
+      "copy_formula_share": {
+        "setup_punchline_stack": 0.413,
+        "witty_observation": 0.317,
+        "persona_pov_confession": 0.19,
+        "punchy_short_tag": 0.063,
+        "inversion_contrast": 0.016
+      },
+      "visual_category_share": {
+        "pure_typography": 0.714,
+        "typo_plus_graphic": 0.19,
+        "illustration_dominant": 0.095
+      },
+      "print_side_share": {
+        "back": 0.698,
+        "front": 0.222,
+        "both": 0.079
+      },
+      "color_bucket_share": {
+        "1_color": 0.54,
+        "2_3_colors": 0.397,
+        "multicolor": 0.063
+      },
+      "top_ink_hex": [
+        "#f8f8f8",
+        "#080808",
+        "#e8e8e8",
+        "#181818",
+        "#282828"
+      ],
+      "hero_colors": [
+        "Đen",
+        "Kem",
+        "Hồng",
+        "Đỏ",
+        "Trắng"
+      ],
+      "word_count": {
+        "sample": 62,
+        "min": 1,
+        "p25": 3,
+        "median": 6.0,
+        "p75": 9,
+        "max": 121,
+        "mean": 11.3
+      },
+      "keywords": [
+        {
+          "term": "tap",
+          "display": "tập",
+          "df": 19,
+          "lift": 13.13,
+          "weight": 48.928
+        },
+        {
+          "term": "gym",
+          "display": "gym",
+          "df": 13,
+          "lift": 19.9,
+          "weight": 38.878
+        },
+        {
+          "term": "tap gym",
+          "display": "tap gym",
+          "df": 6,
+          "lift": 18.37,
+          "weight": 17.463
+        },
+        {
+          "term": "quai vat",
+          "display": "quái vật",
+          "df": 4,
+          "lift": 21.43,
+          "weight": 12.259
+        },
+        {
+          "term": "quai",
+          "display": "quái",
+          "df": 4,
+          "lift": 21.43,
+          "weight": 12.259
+        },
+        {
+          "term": "hoi ben",
+          "display": "hội bên",
+          "df": 4,
+          "lift": 21.43,
+          "weight": 12.259
+        },
+        {
+          "term": "hinh",
+          "display": "hình",
+          "df": 4,
+          "lift": 17.14,
+          "weight": 11.366
+        },
+        {
+          "term": "est",
+          "display": "est",
+          "df": 5,
+          "lift": 8.93,
+          "weight": 10.946
+        },
+        {
+          "term": "vat",
+          "display": "vat",
+          "df": 4,
+          "lift": 10.71,
+          "weight": 9.486
+        },
+        {
+          "term": "ben",
+          "display": "bên",
+          "df": 4,
+          "lift": 6.59,
+          "weight": 7.544
+        },
+        {
+          "term": "thich",
+          "display": "thích",
+          "df": 5,
+          "lift": 3.97,
+          "weight": 6.892
+        },
+        {
+          "term": "mat",
+          "display": "mat",
+          "df": 5,
+          "lift": 3.97,
+          "weight": 6.892
+        }
+      ],
+      "top_phrases": [
+        "tap gym",
+        "quái vật",
+        "hội bên"
+      ],
+      "exemplars": [
+        {
+          "design_id": "D1188",
+          "title": "Training Club",
+          "text": "TRAINING CLUB / NOBODY CARES ABOUT / EXCUSES",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D1189",
+          "title": "Tôi Không Béo",
+          "text": "TÔI KHÔNG BÉO / TOI ĐANG BULKING",
+          "copy_formula": "persona_pov_confession",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D1197",
+          "title": "Xà Vào Lòng Em",
+          "text": "THICH KEO XA / VAO LONG EM",
+          "copy_formula": "persona_pov_confession",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D1196",
+          "title": "Xà Vào Lòng Anh",
+          "text": "THICH KEO XA / VAO LONG ANH",
+          "copy_formula": "persona_pov_confession",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D1145",
+          "title": "Chỉ Lo Tập",
+          "text": "CHỈ LO Tập / KHÔNG LO VE",
+          "copy_formula": "witty_observation",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D1195",
+          "title": "Xà Rơi",
+          "text": "TAP GYM THÌ / SO XA ROI",
+          "copy_formula": "witty_observation",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D1158",
+          "title": "Gym Is My Green Flag",
+          "text": "GYM IS MY GREEN FLAG",
+          "copy_formula": "witty_observation",
+          "print_side": "back",
+          "visual_category": "typo_plus_graphic"
+        },
+        {
+          "design_id": "D1194",
+          "title": "Workout Kissing",
+          "text": "KISSING / BURNS 6.9 / CALORIES / A MINUTE.",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        }
+      ],
+      "avoid": [
+        "Do not reuse any exemplar text or its signature phrases (originality gate requires max_sim = 0.0).",
+        "No generic motivational slop (hay cu mo di, chinh phuc dinh cao, nang luong tich cuc...).",
+        "Phrases already saturated in this collection (do not imitate): tap gym; quái vật; hội bên",
+        "Formulas rare here (<5%), only use deliberately: inversion_contrast"
+      ]
+    },
+    "City": {
+      "design_count": 63,
+      "low_sample": false,
+      "readable_sample": 48,
+      "copy_formula_share": {
+        "city_or_heritage": 0.81,
+        "punchy_short_tag": 0.095,
+        "witty_observation": 0.048,
+        "setup_punchline_stack": 0.032,
+        "persona_pov_confession": 0.016
+      },
+      "visual_category_share": {
+        "illustration_dominant": 0.46,
+        "typo_plus_graphic": 0.27,
+        "pure_typography": 0.27
+      },
+      "print_side_share": {
+        "front": 0.683,
+        "both": 0.206,
+        "back": 0.111
+      },
+      "color_bucket_share": {
+        "1_color": 0.476,
+        "2_3_colors": 0.381,
+        "multicolor": 0.143
+      },
+      "top_ink_hex": [
+        "#080808",
+        "#f8f8f8",
+        "#181818",
+        "#e82828",
+        "#f8e8e8"
+      ],
+      "hero_colors": [
+        "Kem",
+        "Đỏ",
+        "Trắng",
+        "Hồng",
+        "Navy"
+      ],
+      "word_count": {
+        "sample": 48,
+        "min": 1,
+        "p25": 3,
+        "median": 5.0,
+        "p75": 11,
+        "max": 101,
+        "mean": 13.0
+      },
+      "keywords": [
+        {
+          "term": "hai phong",
+          "display": "hải phòng",
+          "df": 9,
+          "lift": 19.29,
+          "weight": 26.634
+        },
+        {
+          "term": "viet nam",
+          "display": "việt nam",
+          "df": 11,
+          "lift": 9.82,
+          "weight": 25.13
+        },
+        {
+          "term": "hello from",
+          "display": "hello from",
+          "df": 8,
+          "lift": 21.43,
+          "weight": 24.518
+        },
+        {
+          "term": "from",
+          "display": "from",
+          "df": 8,
+          "lift": 21.43,
+          "weight": 24.518
+        },
+        {
+          "term": "viet",
+          "display": "việt",
+          "df": 11,
+          "lift": 8.73,
+          "weight": 23.835
+        },
+        {
+          "term": "hello",
+          "display": "hello",
+          "df": 8,
+          "lift": 19.05,
+          "weight": 23.576
+        },
+        {
+          "term": "phong",
+          "display": "phòng",
+          "df": 9,
+          "lift": 12.05,
+          "weight": 22.404
+        },
+        {
+          "term": "sai gon",
+          "display": "sài gòn",
+          "df": 7,
+          "lift": 21.43,
+          "weight": 21.453
+        },
+        {
+          "term": "gon",
+          "display": "gòn",
+          "df": 7,
+          "lift": 18.75,
+          "weight": 20.518
+        },
+        {
+          "term": "lich",
+          "display": "lịch",
+          "df": 7,
+          "lift": 15.0,
+          "weight": 18.956
+        },
+        {
+          "term": "hai",
+          "display": "hai",
+          "df": 9,
+          "lift": 8.04,
+          "weight": 18.755
+        },
+        {
+          "term": "met city",
+          "display": "met city",
+          "df": 6,
+          "lift": 21.43,
+          "weight": 18.388
+        },
+        {
+          "term": "city",
+          "display": "city",
+          "df": 6,
+          "lift": 21.43,
+          "weight": 18.388
+        },
+        {
+          "term": "can tho",
+          "display": "cần thơ",
+          "df": 6,
+          "lift": 21.43,
+          "weight": 18.388
+        },
+        {
+          "term": "sai",
+          "display": "sai",
+          "df": 7,
+          "lift": 10.71,
+          "weight": 16.601
+        },
+        {
+          "term": "hue",
+          "display": "huế",
+          "df": 5,
+          "lift": 21.43,
+          "weight": 15.324
+        },
+        {
+          "term": "tho",
+          "display": "thơ",
+          "df": 6,
+          "lift": 8.04,
+          "weight": 12.503
+        },
+        {
+          "term": "nang",
+          "display": "nang",
+          "df": 7,
+          "lift": 5.36,
+          "weight": 11.749
+        }
+      ],
+      "top_phrases": [
+        "hải phòng",
+        "việt nam",
+        "hello from",
+        "sài gòn",
+        "met city",
+        "cần thơ"
+      ],
+      "exemplars": [
+        {
+          "design_id": "D0404",
+          "title": "Thanh Hóa Việt Nam",
+          "text": "HO! MET CITY / THANH HOA",
+          "copy_formula": "city_or_heritage",
+          "print_side": "front",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D0358",
+          "title": "Cần Thơ Hơi Mệt",
+          "text": "HƠI ET / CAN THO",
+          "copy_formula": "witty_observation",
+          "print_side": "both",
+          "visual_category": "illustration_dominant"
+        },
+        {
+          "design_id": "D0399",
+          "title": "Nha Trang Việt Nam",
+          "text": "NHA TRANG / VIỆT NAM",
+          "copy_formula": "city_or_heritage",
+          "print_side": "front",
+          "visual_category": "typo_plus_graphic"
+        },
+        {
+          "design_id": "D0355",
+          "title": "Cao Bằng Hơi Mệt",
+          "text": "1 MET / CAO BANG",
+          "copy_formula": "city_or_heritage",
+          "print_side": "front",
+          "visual_category": "illustration_dominant"
+        },
+        {
+          "design_id": "D0350",
+          "title": "36 Thanh Hóa",
+          "text": "THANH Húa",
+          "copy_formula": "persona_pov_confession",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        }
+      ],
+      "avoid": [
+        "Do not reuse any exemplar text or its signature phrases (originality gate requires max_sim = 0.0).",
+        "No generic motivational slop (hay cu mo di, chinh phuc dinh cao, nang luong tich cuc...).",
+        "Phrases already saturated in this collection (do not imitate): hải phòng; việt nam; hello from; sài gòn; met city; cần thơ",
+        "Formulas rare here (<5%), only use deliberately: persona_pov_confession, setup_punchline_stack, witty_observation"
+      ]
+    },
+    "Cầu Lông": {
+      "design_count": 56,
+      "low_sample": false,
+      "readable_sample": 55,
+      "copy_formula_share": {
+        "setup_punchline_stack": 0.5,
+        "witty_observation": 0.25,
+        "persona_pov_confession": 0.143,
+        "punchy_short_tag": 0.071,
+        "inversion_contrast": 0.036
+      },
+      "visual_category_share": {
+        "illustration_dominant": 0.482,
+        "pure_typography": 0.357,
+        "typo_plus_graphic": 0.161
+      },
+      "print_side_share": {
+        "front": 0.571,
+        "back": 0.286,
+        "both": 0.143
+      },
+      "color_bucket_share": {
+        "2_3_colors": 0.411,
+        "1_color": 0.321,
+        "multicolor": 0.268
+      },
+      "top_ink_hex": [
+        "#f8f8f8",
+        "#080808",
+        "#181818",
+        "#e8e8e8",
+        "#d8d8d8"
+      ],
+      "hero_colors": [
+        "Đen",
+        "Trắng",
+        "Kem",
+        "Hồng",
+        "Vàng"
+      ],
+      "word_count": {
+        "sample": 55,
+        "min": 1,
+        "p25": 4,
+        "median": 7,
+        "p75": 10,
+        "max": 33,
+        "mean": 8.0
+      },
+      "keywords": [
+        {
+          "term": "cau",
+          "display": "cầu",
+          "df": 22,
+          "lift": 16.07,
+          "weight": 61.095
+        },
+        {
+          "term": "cau long",
+          "display": "cầu lông",
+          "df": 11,
+          "lift": 24.11,
+          "weight": 35.008
+        },
+        {
+          "term": "badminton",
+          "display": "badminton",
+          "df": 4,
+          "lift": 24.11,
+          "weight": 12.73
+        },
+        {
+          "term": "dap",
+          "display": "đập",
+          "df": 4,
+          "lift": 19.29,
+          "weight": 11.837
+        },
+        {
+          "term": "vot",
+          "display": "vợt",
+          "df": 4,
+          "lift": 13.78,
+          "weight": 10.492
+        },
+        {
+          "term": "bad",
+          "display": "bad",
+          "df": 4,
+          "lift": 10.71,
+          "weight": 9.486
+        },
+        {
+          "term": "choi",
+          "display": "chơi",
+          "df": 4,
+          "lift": 6.89,
+          "weight": 7.719
+        },
+        {
+          "term": "danh",
+          "display": "danh",
+          "df": 4,
+          "lift": 3.71,
+          "weight": 5.243
+        },
+        {
+          "term": "qua",
+          "display": "qua",
+          "df": 4,
+          "lift": 3.33,
+          "weight": 4.806
+        }
+      ],
+      "top_phrases": [
+        "cầu lông"
+      ],
+      "exemplars": [
+        {
+          "design_id": "D0484",
+          "title": "Tao Tưởng Mày Đỡ Quả Đấy",
+          "text": "TAO TƯỞNG MAY ĐÔ QUA DAY",
+          "copy_formula": "witty_observation",
+          "print_side": "front",
+          "visual_category": "illustration_dominant"
+        },
+        {
+          "design_id": "D0489",
+          "title": "Thua Đổ Tại Vợt",
+          "text": "THẮNG LÀM / THUA ĐỒ TẠI / VOT...",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D0468",
+          "title": "Không Phải Bad Girl",
+          "text": "EM KHÔNG PHAI / BADGIRL / EM LÀ / BADMINTON PLAYER",
+          "copy_formula": "inversion_contrast",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D0467",
+          "title": "Không Phải Bad Boy",
+          "text": "ANH KHÔNG PHÁI / BADBOY / ANH LÀ / BADMINTON PLAYER",
+          "copy_formula": "inversion_contrast",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D0454",
+          "title": "Chấp Nằm Đánh",
+          "text": "GIẤP NĂM ĐÁ / ANh / THANG / á",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "front",
+          "visual_category": "illustration_dominant"
+        },
+        {
+          "design_id": "D0504",
+          "title": "Ơ Mấy Điểm Rồi Ý Nhở",
+          "text": "O may điểm rồi ú nhỏ",
+          "copy_formula": "persona_pov_confession",
+          "print_side": "front",
+          "visual_category": "typo_plus_graphic"
+        },
+        {
+          "design_id": "D0465",
+          "title": "Không Bỏ Lỡ Anh",
+          "text": "EM COTHE BO / NHUNG KHONG NO / BO LG ANH",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D0495",
+          "title": "Tôi Đã Quay Trở Lại",
+          "text": "Tôi DA QUAY TRG LAI",
+          "copy_formula": "persona_pov_confession",
+          "print_side": "both",
+          "visual_category": "illustration_dominant"
+        }
+      ],
+      "avoid": [
+        "Do not reuse any exemplar text or its signature phrases (originality gate requires max_sim = 0.0).",
+        "No generic motivational slop (hay cu mo di, chinh phuc dinh cao, nang luong tich cuc...).",
+        "Phrases already saturated in this collection (do not imitate): cầu lông",
+        "Formulas rare here (<5%), only use deliberately: inversion_contrast"
+      ]
+    },
+    "Giải Khát": {
+      "design_count": 50,
+      "low_sample": false,
+      "readable_sample": 49,
+      "copy_formula_share": {
+        "setup_punchline_stack": 0.72,
+        "witty_observation": 0.12,
+        "persona_pov_confession": 0.12,
+        "inversion_contrast": 0.02,
+        "punchy_short_tag": 0.02
+      },
+      "visual_category_share": {
+        "pure_typography": 0.62,
+        "illustration_dominant": 0.2,
+        "typo_plus_graphic": 0.18
+      },
+      "print_side_share": {
+        "back": 0.64,
+        "front": 0.24,
+        "both": 0.12
+      },
+      "color_bucket_share": {
+        "2_3_colors": 0.48,
+        "1_color": 0.34,
+        "multicolor": 0.18
+      },
+      "top_ink_hex": [
+        "#080808",
+        "#f8f8f8",
+        "#181818",
+        "#e8e8e8",
+        "#282828"
+      ],
+      "hero_colors": [
+        "Kem",
+        "Đen",
+        "Trắng",
+        "Ghi",
+        "Hồng"
+      ],
+      "word_count": {
+        "sample": 49,
+        "min": 1,
+        "p25": 6,
+        "median": 9,
+        "p75": 14,
+        "max": 79,
+        "mean": 13.1
+      },
+      "keywords": [
+        {
+          "term": "nhau",
+          "display": "nhậu",
+          "df": 14,
+          "lift": 15.75,
+          "weight": 38.596
+        },
+        {
+          "term": "bia",
+          "display": "bia",
+          "df": 11,
+          "lift": 22.85,
+          "weight": 34.417
+        },
+        {
+          "term": "ruou",
+          "display": "rượu",
+          "df": 7,
+          "lift": 23.63,
+          "weight": 22.136
+        },
+        {
+          "term": "say",
+          "display": "say",
+          "df": 6,
+          "lift": 14.73,
+          "weight": 16.138
+        },
+        {
+          "term": "type",
+          "display": "type",
+          "df": 4,
+          "lift": 27.0,
+          "weight": 13.183
+        },
+        {
+          "term": "blood type",
+          "display": "blood type",
+          "df": 4,
+          "lift": 27.0,
+          "weight": 13.183
+        },
+        {
+          "term": "blood",
+          "display": "blood",
+          "df": 4,
+          "lift": 27.0,
+          "weight": 13.183
+        },
+        {
+          "term": "accident",
+          "display": "accident",
+          "df": 4,
+          "lift": 27.0,
+          "weight": 13.183
+        },
+        {
+          "term": "uong",
+          "display": "uống",
+          "df": 4,
+          "lift": 21.6,
+          "weight": 12.291
+        },
+        {
+          "term": "nao",
+          "display": "nao",
+          "df": 5,
+          "lift": 5.62,
+          "weight": 8.636
+        },
+        {
+          "term": "voi",
+          "display": "với",
+          "df": 5,
+          "lift": 4.5,
+          "weight": 7.52
+        }
+      ],
+      "top_phrases": [
+        "blood type"
+      ],
+      "exemplars": [
+        {
+          "design_id": "D0598",
+          "title": "Cafe Đắng",
+          "text": "A / LÀM SAO BẰNG ĐẮNG CAY CUỘC ĐỜI ĐƯỢC",
+          "copy_formula": "witty_observation",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D0626",
+          "title": "Sống Hướng Nội",
+          "text": "SONG HƯỚNG NỘI / HỘI NÀO CŨNG THẤY EM",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D0158",
+          "title": "Chỉ Say Rượu",
+          "text": "9 / CHI SAY RƯỢU / KHONG SAY TINH",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D0624",
+          "title": "Rượu Vào Lời Ra",
+          "text": "RUGU VAO LOI RA / TINH RA KHONG NHỚ GÌ",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D0601",
+          "title": "Chỉ Gánh Mồi",
+          "text": "CHI GANH MOI / KHONG GANH BILL",
+          "copy_formula": "persona_pov_confession",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D0628",
+          "title": "Thương Anh Mấy Núi Cũng Trèo",
+          "text": "may núi cing treo, may 54",
+          "copy_formula": "persona_pov_confession",
+          "print_side": "front",
+          "visual_category": "illustration_dominant"
+        },
+        {
+          "design_id": "D0622",
+          "title": "Nói Không Với Rượu Bia",
+          "text": "NÓI KHÔNG VỚI / RƯỢU BIA",
+          "copy_formula": "witty_observation",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D0605",
+          "title": "Có Say Cũng Không Về",
+          "text": "CÓ SAY CUNG / KHONG VE",
+          "copy_formula": "persona_pov_confession",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        }
+      ],
+      "avoid": [
+        "Do not reuse any exemplar text or its signature phrases (originality gate requires max_sim = 0.0).",
+        "No generic motivational slop (hay cu mo di, chinh phuc dinh cao, nang luong tich cuc...).",
+        "Phrases already saturated in this collection (do not imitate): blood type",
+        "Formulas rare here (<5%), only use deliberately: inversion_contrast, punchy_short_tag"
+      ]
+    },
+    "Mê Tiền": {
+      "design_count": 47,
+      "low_sample": false,
+      "readable_sample": 47,
+      "copy_formula_share": {
+        "setup_punchline_stack": 0.426,
+        "witty_observation": 0.277,
+        "persona_pov_confession": 0.234,
+        "inversion_contrast": 0.064
+      },
+      "visual_category_share": {
+        "pure_typography": 0.766,
+        "typo_plus_graphic": 0.128,
+        "illustration_dominant": 0.106
+      },
+      "print_side_share": {
+        "back": 0.702,
+        "front": 0.255,
+        "both": 0.043
+      },
+      "color_bucket_share": {
+        "2_3_colors": 0.574,
+        "1_color": 0.383,
+        "multicolor": 0.043
+      },
+      "top_ink_hex": [
+        "#f8f8f8",
+        "#e8e8e8",
+        "#080808",
+        "#181818",
+        "#383838"
+      ],
+      "hero_colors": [
+        "Đen",
+        "Kem",
+        "Ghi",
+        "Trắng",
+        "Navy"
+      ],
+      "word_count": {
+        "sample": 47,
+        "min": 2,
+        "p25": 4,
+        "median": 7,
+        "p75": 9,
+        "max": 29,
+        "mean": 8.3
+      },
+      "keywords": [
+        {
+          "term": "money",
+          "display": "money",
+          "df": 10,
+          "lift": 22.09,
+          "weight": 30.953
+        },
+        {
+          "term": "money not",
+          "display": "money not",
+          "df": 3,
+          "lift": 28.72,
+          "weight": 10.073
+        },
+        {
+          "term": "thieu tien",
+          "display": "thiếu tiền",
+          "df": 3,
+          "lift": 14.36,
+          "weight": 7.994
+        },
+        {
+          "term": "nhieu",
+          "display": "nhiều",
+          "df": 4,
+          "lift": 5.22,
+          "weight": 6.612
+        },
+        {
+          "term": "love",
+          "display": "love",
+          "df": 4,
+          "lift": 5.0,
+          "weight": 6.434
+        },
+        {
+          "term": "luong",
+          "display": "lương",
+          "df": 4,
+          "lift": 4.26,
+          "weight": 5.793
+        },
+        {
+          "term": "not",
+          "display": "not",
+          "df": 3,
+          "lift": 4.79,
+          "weight": 4.698
+        },
+        {
+          "term": "thieu",
+          "display": "thiếu",
+          "df": 3,
+          "lift": 4.31,
+          "weight": 4.382
+        },
+        {
+          "term": "den",
+          "display": "đến",
+          "df": 3,
+          "lift": 3.75,
+          "weight": 3.962
+        }
+      ],
+      "top_phrases": [
+        "money not",
+        "thiếu tiền"
+      ],
+      "exemplars": [
+        {
+          "design_id": "D0250",
+          "title": "Người Cứ Mệt Mệt Kiểu Thiếu Tiền",
+          "text": "NGƯỠI CŨ MỆT MỆT / KIEU THIÊU TIỀN",
+          "copy_formula": "witty_observation",
+          "print_side": "front",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D1113",
+          "title": "Đẹp Nhưng Không Giàu",
+          "text": "THÔI. BÁNG CHÚT / ĐẸP CHO CHUA COGIAU",
+          "copy_formula": "persona_pov_confession",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D1111",
+          "title": "Tôi Yêu Tiền",
+          "text": "TÔI YÊU TIEN / TIỀN HÃY ĐẾN VỚI TÔI",
+          "copy_formula": "persona_pov_confession",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D1075",
+          "title": "Em Thiếu Tiền",
+          "text": "EM KHÔNG PHAI THIEU NU / EM THIEU TIEN",
+          "copy_formula": "inversion_contrast",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D1080",
+          "title": "Lương 5 Trịu",
+          "text": "LƯƠNG NAM TRỊU / SAI LÀM GÌ CŨNG CHỊU",
+          "copy_formula": "persona_pov_confession",
+          "print_side": "front",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D1069",
+          "title": "Bank Account",
+          "text": "ineeda / Bank Account / Full of Money",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D1103",
+          "title": "Thiếu Tiền",
+          "text": "THIẾU NHL / THIẾU NIÊN / THIEU TIEN",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "back",
+          "visual_category": "typo_plus_graphic"
+        },
+        {
+          "design_id": "D1112",
+          "title": "Ôm Tiền",
+          "text": "AM IEN / TH OM / OM LIEN / THI AM",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        }
+      ],
+      "avoid": [
+        "Do not reuse any exemplar text or its signature phrases (originality gate requires max_sim = 0.0).",
+        "No generic motivational slop (hay cu mo di, chinh phuc dinh cao, nang luong tich cuc...).",
+        "Phrases already saturated in this collection (do not imitate): money not; thiếu tiền"
+      ]
+    },
+    "Pickleball": {
+      "design_count": 42,
+      "low_sample": false,
+      "readable_sample": 39,
+      "copy_formula_share": {
+        "setup_punchline_stack": 0.429,
+        "witty_observation": 0.286,
+        "punchy_short_tag": 0.119,
+        "inversion_contrast": 0.095,
+        "persona_pov_confession": 0.071
+      },
+      "visual_category_share": {
+        "pure_typography": 0.5,
+        "illustration_dominant": 0.357,
+        "typo_plus_graphic": 0.143
+      },
+      "print_side_share": {
+        "back": 0.476,
+        "front": 0.286,
+        "both": 0.238
+      },
+      "color_bucket_share": {
+        "1_color": 0.452,
+        "2_3_colors": 0.429,
+        "multicolor": 0.119
+      },
+      "top_ink_hex": [
+        "#f8f8f8",
+        "#080808",
+        "#181818",
+        "#f8c8a8",
+        "#385898"
+      ],
+      "hero_colors": [
+        "Kem",
+        "Trắng",
+        "Đen",
+        "Đỏ",
+        "Hồng"
+      ],
+      "word_count": {
+        "sample": 39,
+        "min": 1,
+        "p25": 4,
+        "median": 5,
+        "p75": 9,
+        "max": 54,
+        "mean": 7.6
+      },
+      "keywords": [
+        {
+          "term": "pickleball",
+          "display": "pickleball",
+          "df": 11,
+          "lift": 32.14,
+          "weight": 38.172
+        },
+        {
+          "term": "pick",
+          "display": "pick",
+          "df": 5,
+          "lift": 32.14,
+          "weight": 17.351
+        },
+        {
+          "term": "dink",
+          "display": "dink",
+          "df": 5,
+          "lift": 32.14,
+          "weight": 17.351
+        },
+        {
+          "term": "manh",
+          "display": "mạnh",
+          "df": 5,
+          "lift": 20.09,
+          "weight": 15.001
+        },
+        {
+          "term": "thu manh",
+          "display": "thu manh",
+          "df": 3,
+          "lift": 32.14,
+          "weight": 10.411
+        },
+        {
+          "term": "partner",
+          "display": "partner",
+          "df": 3,
+          "lift": 32.14,
+          "weight": 10.411
+        },
+        {
+          "term": "manh chi",
+          "display": "manh chỉ",
+          "df": 3,
+          "lift": 32.14,
+          "weight": 10.411
+        },
+        {
+          "term": "doi thu",
+          "display": "đối thủ",
+          "df": 3,
+          "lift": 24.11,
+          "weight": 9.548
+        },
+        {
+          "term": "thu",
+          "display": "thứ",
+          "df": 3,
+          "lift": 4.02,
+          "weight": 4.172
+        }
+      ],
+      "top_phrases": [
+        "thu manh",
+        "manh chỉ",
+        "đối thủ"
+      ],
+      "exemplars": [
+        {
+          "design_id": "D1264",
+          "title": "Đẹp Trai Và Biết Slice",
+          "text": "ĐẸP TRAI VA / BIET SLICE",
+          "copy_formula": "witty_observation",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D1226",
+          "title": "Chuẩn Bị Cho Pickleball",
+          "text": "Chuẩn bị / cho một buổi",
+          "copy_formula": "persona_pov_confession",
+          "print_side": "front",
+          "visual_category": "typo_plus_graphic"
+        },
+        {
+          "design_id": "D1262",
+          "title": "Đôi Bạn Chậm Tiến",
+          "text": "ĐÔI BẠN / CHÂM / TIẾN / ier",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "front",
+          "visual_category": "illustration_dominant"
+        },
+        {
+          "design_id": "D1244",
+          "title": "Nóng Đầu",
+          "text": "Thôi 2: / DUNG. / NONG DAU",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D1238",
+          "title": "Không Được Dink Hỏng",
+          "text": "KHONG DUOC / DINK HONG",
+          "copy_formula": "witty_observation",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D1243",
+          "title": "Newbie",
+          "text": "TRINH NEWBIE, / THÍCH ĐI XE VE.",
+          "copy_formula": "witty_observation",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D1263",
+          "title": "Đẹp Trai Không Drive",
+          "text": "DEP TRAI / KHONG DRIVE / RA NGOAI",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D1227",
+          "title": "Dink Thôi Em",
+          "text": "DINK THÔI EMI / CÔNG MẠNH QUA HO SO.",
+          "copy_formula": "persona_pov_confession",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        }
+      ],
+      "avoid": [
+        "Do not reuse any exemplar text or its signature phrases (originality gate requires max_sim = 0.0).",
+        "No generic motivational slop (hay cu mo di, chinh phuc dinh cao, nang luong tich cuc...).",
+        "Phrases already saturated in this collection (do not imitate): thu manh; manh chỉ; đối thủ"
+      ]
+    },
+    "Con Sen": {
+      "design_count": 33,
+      "low_sample": false,
+      "readable_sample": 32,
+      "copy_formula_share": {
+        "setup_punchline_stack": 0.485,
+        "witty_observation": 0.273,
+        "persona_pov_confession": 0.212,
+        "punchy_short_tag": 0.03
+      },
+      "visual_category_share": {
+        "illustration_dominant": 0.515,
+        "pure_typography": 0.394,
+        "typo_plus_graphic": 0.091
+      },
+      "print_side_share": {
+        "back": 0.455,
+        "front": 0.394,
+        "both": 0.152
+      },
+      "color_bucket_share": {
+        "2_3_colors": 0.455,
+        "1_color": 0.333,
+        "multicolor": 0.212
+      },
+      "top_ink_hex": [
+        "#080808",
+        "#f8f8f8",
+        "#f8e8c8",
+        "#f8d808",
+        "#c80808"
+      ],
+      "hero_colors": [
+        "Kem",
+        "Trắng",
+        "Đen",
+        "Ghi",
+        "Hồng"
+      ],
+      "word_count": {
+        "sample": 32,
+        "min": 2,
+        "p25": 5,
+        "median": 6.0,
+        "p75": 8,
+        "max": 40,
+        "mean": 8.2
+      },
+      "keywords": [
+        {
+          "term": "meo",
+          "display": "mèo",
+          "df": 10,
+          "lift": 13.64,
+          "weight": 26.127
+        },
+        {
+          "term": "dog",
+          "display": "dog",
+          "df": 5,
+          "lift": 34.09,
+          "weight": 17.645
+        },
+        {
+          "term": "life",
+          "display": "life",
+          "df": 5,
+          "lift": 22.73,
+          "weight": 15.618
+        },
+        {
+          "term": "meo toi",
+          "display": "mèo tôi",
+          "df": 4,
+          "lift": 40.91,
+          "weight": 14.845
+        },
+        {
+          "term": "better with",
+          "display": "better with",
+          "df": 4,
+          "lift": 18.18,
+          "weight": 11.602
+        },
+        {
+          "term": "better",
+          "display": "better",
+          "df": 4,
+          "lift": 16.36,
+          "weight": 11.18
+        },
+        {
+          "term": "con sen",
+          "display": "con sen",
+          "df": 3,
+          "lift": 40.91,
+          "weight": 11.134
+        },
+        {
+          "term": "sen",
+          "display": "sen",
+          "df": 3,
+          "lift": 30.68,
+          "weight": 10.271
+        },
+        {
+          "term": "cun",
+          "display": "cún",
+          "df": 3,
+          "lift": 30.68,
+          "weight": 10.271
+        },
+        {
+          "term": "hon toi",
+          "display": "hơn tôi",
+          "df": 3,
+          "lift": 24.55,
+          "weight": 9.602
+        },
+        {
+          "term": "with",
+          "display": "with",
+          "df": 4,
+          "lift": 9.63,
+          "weight": 9.058
+        },
+        {
+          "term": "lam viec",
+          "display": "làm việc",
+          "df": 3,
+          "lift": 13.64,
+          "weight": 7.838
+        },
+        {
+          "term": "cat",
+          "display": "cat",
+          "df": 3,
+          "lift": 11.16,
+          "weight": 7.236
+        },
+        {
+          "term": "voi",
+          "display": "với",
+          "df": 4,
+          "lift": 5.45,
+          "weight": 6.786
+        },
+        {
+          "term": "viec",
+          "display": "việc",
+          "df": 4,
+          "lift": 5.45,
+          "weight": 6.786
+        },
+        {
+          "term": "hon",
+          "display": "hon",
+          "df": 3,
+          "lift": 5.58,
+          "weight": 5.157
+        },
+        {
+          "term": "love",
+          "display": "love",
+          "df": 3,
+          "lift": 5.34,
+          "weight": 5.023
+        }
+      ],
+      "top_phrases": [
+        "mèo tôi",
+        "better with",
+        "con sen",
+        "hơn tôi",
+        "làm việc"
+      ],
+      "exemplars": [
+        {
+          "design_id": "D0430",
+          "title": "Life Is Better With A Cat",
+          "text": "LIFE IS BETTER / WITH A CAT",
+          "copy_formula": "witty_observation",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D0431",
+          "title": "Life Is Better With A Dog",
+          "text": "LIFE IS BETTER / WITH A 006",
+          "copy_formula": "witty_observation",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D0416",
+          "title": "Con Sen Ngoan Đạo Chó",
+          "text": "CON SEN / a / Gz / NGOAN DAO",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "front",
+          "visual_category": "typo_plus_graphic"
+        },
+        {
+          "design_id": "D0425",
+          "title": "I Love Cat",
+          "text": "love cat / more than / people.",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D0414",
+          "title": "Chó Ăn Sang Hơn Tôi",
+          "text": "ăn sang hon ca tôi",
+          "copy_formula": "persona_pov_confession",
+          "print_side": "front",
+          "visual_category": "illustration_dominant"
+        },
+        {
+          "design_id": "D0426",
+          "title": "I Love Dog",
+          "text": "love dog / more than / people.",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D0437",
+          "title": "No Dog No Life",
+          "text": "NO DOG, / NO LIFE!",
+          "copy_formula": "witty_observation",
+          "print_side": "both",
+          "visual_category": "illustration_dominant"
+        },
+        {
+          "design_id": "D0442",
+          "title": "Tôi Tăng Ca",
+          "text": "TÔI TANG CA DE / MÈO TÔI TĂNG CÁ",
+          "copy_formula": "persona_pov_confession",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        }
+      ],
+      "avoid": [
+        "Do not reuse any exemplar text or its signature phrases (originality gate requires max_sim = 0.0).",
+        "No generic motivational slop (hay cu mo di, chinh phuc dinh cao, nang luong tich cuc...).",
+        "Phrases already saturated in this collection (do not imitate): mèo tôi; better with; con sen; hơn tôi; làm việc",
+        "Formulas rare here (<5%), only use deliberately: punchy_short_tag"
+      ]
+    },
+    "Pilates": {
+      "design_count": 33,
+      "low_sample": false,
+      "readable_sample": 32,
+      "copy_formula_share": {
+        "setup_punchline_stack": 0.545,
+        "witty_observation": 0.333,
+        "punchy_short_tag": 0.091,
+        "persona_pov_confession": 0.03
+      },
+      "visual_category_share": {
+        "pure_typography": 0.606,
+        "illustration_dominant": 0.273,
+        "typo_plus_graphic": 0.121
+      },
+      "print_side_share": {
+        "back": 0.424,
+        "front": 0.394,
+        "both": 0.182
+      },
+      "color_bucket_share": {
+        "2_3_colors": 0.576,
+        "1_color": 0.364,
+        "multicolor": 0.061
+      },
+      "top_ink_hex": [
+        "#f8f8f8",
+        "#080808",
+        "#181818",
+        "#d878a8",
+        "#f8d8e8"
+      ],
+      "hero_colors": [
+        "Kem",
+        "Đen",
+        "Hồng",
+        "Đỏ",
+        "Trắng"
+      ],
+      "word_count": {
+        "sample": 32,
+        "min": 1,
+        "p25": 4,
+        "median": 6.0,
+        "p75": 9,
+        "max": 122,
+        "mean": 12.2
+      },
+      "keywords": [
+        {
+          "term": "pilates",
+          "display": "pilates",
+          "df": 31,
+          "lift": 40.91,
+          "weight": 115.052
+        },
+        {
+          "term": "tap pilates",
+          "display": "tập pilates",
+          "df": 4,
+          "lift": 40.91,
+          "weight": 14.845
+        },
+        {
+          "term": "tap",
+          "display": "tập",
+          "df": 6,
+          "lift": 7.92,
+          "weight": 12.415
+        },
+        {
+          "term": "pilates pilates",
+          "display": "pilates pilates",
+          "df": 3,
+          "lift": 40.91,
+          "weight": 11.134
+        },
+        {
+          "term": "matcha",
+          "display": "matcha",
+          "df": 3,
+          "lift": 30.68,
+          "weight": 10.271
+        },
+        {
+          "term": "life",
+          "display": "life",
+          "df": 3,
+          "lift": 13.64,
+          "weight": 7.838
+        },
+        {
+          "term": "with",
+          "display": "with",
+          "df": 3,
+          "lift": 7.22,
+          "weight": 5.93
+        }
+      ],
+      "top_phrases": [
+        "tập pilates",
+        "pilates pilates"
+      ],
+      "exemplars": [
+        {
+          "design_id": "D1278",
+          "title": "Pilates And Matcha",
+          "text": "PILATES“MATCHA / it’s a lifestyle",
+          "copy_formula": "witty_observation",
+          "print_side": "both",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D1297",
+          "title": "Tập Chill Đau Real",
+          "text": "TẬP THÌ CHILL, / ĐAU THI REAL",
+          "copy_formula": "witty_observation",
+          "print_side": "front",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D1291",
+          "title": "Sau Buổi Tập Pilates",
+          "text": "NG, / TÔI SAU BUỔI TẬP PILATES",
+          "copy_formula": "persona_pov_confession",
+          "print_side": "back",
+          "visual_category": "illustration_dominant"
+        },
+        {
+          "design_id": "D1298",
+          "title": "Will You Pilates With Me",
+          "text": "Will you / gO to Pilates with me",
+          "copy_formula": "witty_observation",
+          "print_side": "front",
+          "visual_category": "illustration_dominant"
+        },
+        {
+          "design_id": "D1274",
+          "title": "Nhẹ Phần Tập",
+          "text": "pilates / NHE PHAN TẬP / THAM PHAN DAU",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D1276",
+          "title": "Pilates & Coffee",
+          "text": "Coffee / Pilates, / cặp đôi hoàn / hảo W",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "back",
+          "visual_category": "typo_plus_graphic"
+        },
+        {
+          "design_id": "D1272",
+          "title": "Monday Pilates & Matcha",
+          "text": "Monday / Pilates / Matcha / Club",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "both",
+          "visual_category": "pure_typography"
+        }
+      ],
+      "avoid": [
+        "Do not reuse any exemplar text or its signature phrases (originality gate requires max_sim = 0.0).",
+        "No generic motivational slop (hay cu mo di, chinh phuc dinh cao, nang luong tich cuc...).",
+        "Phrases already saturated in this collection (do not imitate): tập pilates; pilates pilates",
+        "Formulas rare here (<5%), only use deliberately: persona_pov_confession"
+      ]
+    },
+    "Yêu Nước": {
+      "design_count": 33,
+      "low_sample": false,
+      "readable_sample": 28,
+      "copy_formula_share": {
+        "city_or_heritage": 0.515,
+        "witty_observation": 0.364,
+        "setup_punchline_stack": 0.061,
+        "persona_pov_confession": 0.03,
+        "inversion_contrast": 0.03
+      },
+      "visual_category_share": {
+        "pure_typography": 0.515,
+        "illustration_dominant": 0.273,
+        "typo_plus_graphic": 0.212
+      },
+      "print_side_share": {
+        "front": 0.697,
+        "back": 0.273,
+        "both": 0.03
+      },
+      "color_bucket_share": {
+        "2_3_colors": 0.788,
+        "1_color": 0.212
+      },
+      "top_ink_hex": [
+        "#f8f8f8",
+        "#981818",
+        "#d82818",
+        "#080808",
+        "#f8b818"
+      ],
+      "hero_colors": [
+        "Kem",
+        "Đỏ",
+        "Đen",
+        "Trắng",
+        "Ghi"
+      ],
+      "word_count": {
+        "sample": 28,
+        "min": 1,
+        "p25": 2,
+        "median": 4.0,
+        "p75": 5,
+        "max": 144,
+        "mean": 10.5
+      },
+      "keywords": [
+        {
+          "term": "viet",
+          "display": "việt",
+          "df": 13,
+          "lift": 19.7,
+          "weight": 38.746
+        },
+        {
+          "term": "nuoc",
+          "display": "nước",
+          "df": 10,
+          "lift": 25.57,
+          "weight": 32.413
+        },
+        {
+          "term": "doc lap",
+          "display": "độc lập",
+          "df": 8,
+          "lift": 40.91,
+          "weight": 29.691
+        },
+        {
+          "term": "viet nam",
+          "display": "việt nam",
+          "df": 10,
+          "lift": 17.05,
+          "weight": 28.359
+        },
+        {
+          "term": "lap",
+          "display": "lập",
+          "df": 8,
+          "lift": 32.73,
+          "weight": 27.906
+        },
+        {
+          "term": "doc",
+          "display": "độc",
+          "df": 8,
+          "lift": 25.17,
+          "weight": 25.807
+        },
+        {
+          "term": "yeu nuoc",
+          "display": "yêu nước",
+          "df": 6,
+          "lift": 40.91,
+          "weight": 22.268
+        },
+        {
+          "term": "hanh",
+          "display": "hạnh",
+          "df": 5,
+          "lift": 15.73,
+          "weight": 13.779
+        },
+        {
+          "term": "hanh phuc",
+          "display": "hạnh phúc",
+          "df": 4,
+          "lift": 27.27,
+          "weight": 13.224
+        },
+        {
+          "term": "phuc",
+          "display": "phúc",
+          "df": 4,
+          "lift": 23.38,
+          "weight": 12.607
+        },
+        {
+          "term": "nguoi viet",
+          "display": "người việt",
+          "df": 3,
+          "lift": 40.91,
+          "weight": 11.134
+        },
+        {
+          "term": "binh",
+          "display": "bình",
+          "df": 3,
+          "lift": 15.34,
+          "weight": 8.192
+        },
+        {
+          "term": "trong",
+          "display": "trong",
+          "df": 4,
+          "lift": 5.45,
+          "weight": 6.786
+        }
+      ],
+      "top_phrases": [
+        "độc lập",
+        "việt nam",
+        "yêu nước",
+        "hạnh phúc",
+        "người việt"
+      ],
+      "exemplars": [
+        {
+          "design_id": "D1322",
+          "title": "Hòa Bình Rực Rỡ",
+          "text": "HOA BÌNH / RUC RO",
+          "copy_formula": "witty_observation",
+          "print_side": "front",
+          "visual_category": "typo_plus_graphic"
+        },
+        {
+          "design_id": "D1320",
+          "title": "Con Rồng Cháu Tiên",
+          "text": "Con Rồng / Chúu Tiên",
+          "copy_formula": "witty_observation",
+          "print_side": "both",
+          "visual_category": "typo_plus_graphic"
+        },
+        {
+          "design_id": "D1323",
+          "title": "Hòa Bình Đẹp Lắm",
+          "text": "HOA BINH / DEP LAM",
+          "copy_formula": "witty_observation",
+          "print_side": "front",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D1335",
+          "title": "Tôi Là Người Việt Nam",
+          "text": "TÔI LÄ NGƯỜI / VIET NAM",
+          "copy_formula": "city_or_heritage",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D1343",
+          "title": "Việt Nam Trong Tim",
+          "text": "ET! / viỆT NẠM",
+          "copy_formula": "city_or_heritage",
+          "print_side": "front",
+          "visual_category": "illustration_dominant"
+        },
+        {
+          "design_id": "D1329",
+          "title": "Mùng 2 Tháng 9",
+          "text": "Độc Lập Tự Do Hạnh Phũc",
+          "copy_formula": "city_or_heritage",
+          "print_side": "front",
+          "visual_category": "typo_plus_graphic"
+        },
+        {
+          "design_id": "D1324",
+          "title": "Hạnh Phúc",
+          "text": "HANH-PHÚC",
+          "copy_formula": "persona_pov_confession",
+          "print_side": "front",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D1346",
+          "title": "Yêu Nước Không Phải Là Trend",
+          "text": "YÊU Nước / KHÔNG PHAI LA TREND / YÊU NUCC / NĂM O / TRONG GEN CHUNG MINH",
+          "copy_formula": "inversion_contrast",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        }
+      ],
+      "avoid": [
+        "Do not reuse any exemplar text or its signature phrases (originality gate requires max_sim = 0.0).",
+        "No generic motivational slop (hay cu mo di, chinh phuc dinh cao, nang luong tich cuc...).",
+        "Phrases already saturated in this collection (do not imitate): độc lập; việt nam; yêu nước; hạnh phúc; người việt",
+        "Formulas rare here (<5%), only use deliberately: inversion_contrast, persona_pov_confession"
+      ]
+    },
+    "Nghỉ Mát Đỡ Mệt": {
+      "design_count": 24,
+      "low_sample": false,
+      "readable_sample": 24,
+      "copy_formula_share": {
+        "setup_punchline_stack": 0.458,
+        "witty_observation": 0.417,
+        "persona_pov_confession": 0.125
+      },
+      "visual_category_share": {
+        "illustration_dominant": 0.583,
+        "pure_typography": 0.25,
+        "typo_plus_graphic": 0.167
+      },
+      "print_side_share": {
+        "front": 0.625,
+        "both": 0.25,
+        "back": 0.125
+      },
+      "color_bucket_share": {
+        "2_3_colors": 0.542,
+        "multicolor": 0.375,
+        "1_color": 0.083
+      },
+      "top_ink_hex": [
+        "#080808",
+        "#f8f8f8",
+        "#181818",
+        "#0848b8",
+        "#184898"
+      ],
+      "hero_colors": [
+        "Kem",
+        "Trắng",
+        "Vàng",
+        "Hồng",
+        "Đen"
+      ],
+      "word_count": {
+        "sample": 24,
+        "min": 1,
+        "p25": 3,
+        "median": 5.5,
+        "p75": 10,
+        "max": 67,
+        "mean": 12.7
+      },
+      "keywords": [
+        {
+          "term": "bien",
+          "display": "biển",
+          "df": 5,
+          "lift": 28.12,
+          "weight": 16.683
+        },
+        {
+          "term": "nghi",
+          "display": "nghỉ",
+          "df": 4,
+          "lift": 9.38,
+          "weight": 8.952
+        }
+      ],
+      "top_phrases": [],
+      "exemplars": [
+        {
+          "design_id": "D1136",
+          "title": "Đi Nghỉ Mát Với Anh Iu",
+          "text": "đi nghỉ mat / với anh 1u",
+          "copy_formula": "persona_pov_confession",
+          "print_side": "both",
+          "visual_category": "typo_plus_graphic"
+        },
+        {
+          "design_id": "D1137",
+          "title": "Đi Nghỉ Mát Với Em Iu",
+          "text": "đi nghỉ mắt / VỚI em 1u",
+          "copy_formula": "persona_pov_confession",
+          "print_side": "front",
+          "visual_category": "typo_plus_graphic"
+        },
+        {
+          "design_id": "D1138",
+          "title": "Đi Thèm Đi Chơi",
+          "text": "THEW OF / cHo!l / RỒI",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "front",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D1134",
+          "title": "Đi Cắm Trại",
+          "text": "ĐI CẢM TRẠI / t",
+          "copy_formula": "witty_observation",
+          "print_side": "front",
+          "visual_category": "typo_plus_graphic"
+        },
+        {
+          "design_id": "D1135",
+          "title": "Đi Nghỉ Max",
+          "text": "đi nghỉ max",
+          "copy_formula": "witty_observation",
+          "print_side": "front",
+          "visual_category": "illustration_dominant"
+        },
+        {
+          "design_id": "D1139",
+          "title": "Được Rồi Đi Thôi",
+          "text": "không di bây giờ thì còn bao giờ",
+          "copy_formula": "witty_observation",
+          "print_side": "front",
+          "visual_category": "illustration_dominant"
+        },
+        {
+          "design_id": "D1125",
+          "title": "Lương Thấp Hay Đi Du Lịch",
+          "text": "SÔNG SÂU TĨNH LẶNG / LƯƠNG THẤP / HAY ĐI DU LICH",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "front",
+          "visual_category": "illustration_dominant"
+        },
+        {
+          "design_id": "D1129",
+          "title": "Nơi Có Sóng",
+          "text": "CHỜ EM NHÉ / ĐỢI E / Cam / EM DANG RA NƠI CÓ SONG",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "both",
+          "visual_category": "illustration_dominant"
+        }
+      ],
+      "avoid": [
+        "Do not reuse any exemplar text or its signature phrases (originality gate requires max_sim = 0.0).",
+        "No generic motivational slop (hay cu mo di, chinh phuc dinh cao, nang luong tich cuc...)."
+      ]
+    },
+    "No Em Chít Mớt": {
+      "design_count": 22,
+      "low_sample": false,
+      "readable_sample": 20,
+      "copy_formula_share": {
+        "setup_punchline_stack": 0.682,
+        "persona_pov_confession": 0.227,
+        "witty_observation": 0.045,
+        "punchy_short_tag": 0.045
+      },
+      "visual_category_share": {
+        "illustration_dominant": 0.955,
+        "typo_plus_graphic": 0.045
+      },
+      "print_side_share": {
+        "front": 0.545,
+        "both": 0.455
+      },
+      "color_bucket_share": {
+        "multicolor": 0.409,
+        "2_3_colors": 0.318,
+        "1_color": 0.273
+      },
+      "top_ink_hex": [
+        "#381808",
+        "#e83818",
+        "#f8f8e8",
+        "#181808",
+        "#f8e8e8"
+      ],
+      "hero_colors": [
+        "Đen",
+        "Kem",
+        "Hồng",
+        "Trắng"
+      ],
+      "word_count": {
+        "sample": 20,
+        "min": 3,
+        "p25": 6,
+        "median": 11.5,
+        "p75": 40,
+        "max": 80,
+        "mean": 23.2
+      },
+      "keywords": [
+        {
+          "term": "meo",
+          "display": "mèo",
+          "df": 8,
+          "lift": 16.36,
+          "weight": 22.36
+        },
+        {
+          "term": "better with",
+          "display": "better with",
+          "df": 4,
+          "lift": 27.27,
+          "weight": 13.224
+        },
+        {
+          "term": "better",
+          "display": "better",
+          "df": 4,
+          "lift": 24.55,
+          "weight": 12.802
+        },
+        {
+          "term": "giang sinh",
+          "display": "giáng sinh",
+          "df": 3,
+          "lift": 61.36,
+          "weight": 12.35
+        },
+        {
+          "term": "giang",
+          "display": "giáng",
+          "df": 3,
+          "lift": 46.02,
+          "weight": 11.487
+        },
+        {
+          "term": "with",
+          "display": "with",
+          "df": 4,
+          "lift": 14.44,
+          "weight": 10.68
+        },
+        {
+          "term": "sinh",
+          "display": "sinh",
+          "df": 3,
+          "lift": 18.41,
+          "weight": 8.739
+        }
+      ],
+      "top_phrases": [
+        "better with",
+        "giáng sinh"
+      ],
+      "exemplars": [
+        {
+          "design_id": "D1211",
+          "title": "Giáng Sinh Rộn Ràng",
+          "text": "GIÁNG SINH RON / a. Mw / DEADL / ngập tran / am / 18 Whe",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "both",
+          "visual_category": "illustration_dominant"
+        },
+        {
+          "design_id": "D1203",
+          "title": "Better With A Cat",
+          "text": "hay tg Better / WihaCt / bso / 2 / a a oan / pny / ae ee",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "both",
+          "visual_category": "illustration_dominant"
+        },
+        {
+          "design_id": "D1213",
+          "title": "It's Cold Outside",
+          "text": "galoy, its cold outs / Qo on / a ầs a Oe / neal 2 / ces",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "both",
+          "visual_category": "illustration_dominant"
+        },
+        {
+          "design_id": "D1206",
+          "title": "Cây Thông Meow Meow",
+          "text": "ad WN / Đáng Xinh Ngon Lành",
+          "copy_formula": "persona_pov_confession",
+          "print_side": "both",
+          "visual_category": "illustration_dominant"
+        },
+        {
+          "design_id": "D1205",
+          "title": "Better With A Penguin",
+          "text": "Chriduias ý Better / With Pedguid",
+          "copy_formula": "witty_observation",
+          "print_side": "both",
+          "visual_category": "illustration_dominant"
+        },
+        {
+          "design_id": "D1214",
+          "title": "Meowy Christmas",
+          "text": "lM CHRISTMAS / v",
+          "copy_formula": "persona_pov_confession",
+          "print_side": "both",
+          "visual_category": "illustration_dominant"
+        },
+        {
+          "design_id": "D1215",
+          "title": "Mèo Báo Noel",
+          "text": "Se",
+          "copy_formula": "persona_pov_confession",
+          "print_side": "front",
+          "visual_category": "illustration_dominant"
+        }
+      ],
+      "avoid": [
+        "Do not reuse any exemplar text or its signature phrases (originality gate requires max_sim = 0.0).",
+        "No generic motivational slop (hay cu mo di, chinh phuc dinh cao, nang luong tich cuc...).",
+        "Phrases already saturated in this collection (do not imitate): better with; giáng sinh",
+        "Formulas rare here (<5%), only use deliberately: punchy_short_tag, witty_observation"
+      ]
+    },
+    "Mom Club": {
+      "design_count": 19,
+      "low_sample": false,
+      "readable_sample": 18,
+      "copy_formula_share": {
+        "witty_observation": 0.421,
+        "setup_punchline_stack": 0.316,
+        "punchy_short_tag": 0.263
+      },
+      "visual_category_share": {
+        "illustration_dominant": 0.684,
+        "pure_typography": 0.211,
+        "typo_plus_graphic": 0.105
+      },
+      "print_side_share": {
+        "front": 0.895,
+        "both": 0.105
+      },
+      "color_bucket_share": {
+        "2_3_colors": 0.474,
+        "1_color": 0.263,
+        "multicolor": 0.263
+      },
+      "top_ink_hex": [
+        "#080808",
+        "#f8f8f8",
+        "#f8d8e8",
+        "#f888a8",
+        "#e83878"
+      ],
+      "hero_colors": [
+        "Kem",
+        "Đỏ",
+        "Đen",
+        "Trắng",
+        "Navy"
+      ],
+      "word_count": {
+        "sample": 18,
+        "min": 1,
+        "p25": 2,
+        "median": 2.5,
+        "p75": 7,
+        "max": 31,
+        "mean": 5.8
+      },
+      "keywords": [
+        {
+          "term": "mom",
+          "display": "mom",
+          "df": 4,
+          "lift": 47.37,
+          "weight": 15.432
+        },
+        {
+          "term": "mama",
+          "display": "mama",
+          "df": 3,
+          "lift": 71.05,
+          "weight": 12.79
+        },
+        {
+          "term": "trong tay",
+          "display": "trong tay",
+          "df": 2,
+          "lift": 71.05,
+          "weight": 8.527
+        },
+        {
+          "term": "trong long",
+          "display": "trong long",
+          "df": 2,
+          "lift": 71.05,
+          "weight": 8.527
+        },
+        {
+          "term": "baby",
+          "display": "baby",
+          "df": 2,
+          "lift": 47.37,
+          "weight": 7.716
+        },
+        {
+          "term": "girl",
+          "display": "girl",
+          "df": 2,
+          "lift": 17.76,
+          "weight": 5.754
+        },
+        {
+          "term": "club",
+          "display": "club",
+          "df": 2,
+          "lift": 17.76,
+          "weight": 5.754
+        },
+        {
+          "term": "bung",
+          "display": "bụng",
+          "df": 2,
+          "lift": 14.21,
+          "weight": 5.308
+        },
+        {
+          "term": "tay",
+          "display": "tay",
+          "df": 2,
+          "lift": 10.15,
+          "weight": 4.635
+        },
+        {
+          "term": "trong",
+          "display": "trong",
+          "df": 2,
+          "lift": 4.74,
+          "weight": 3.111
+        }
+      ],
+      "top_phrases": [
+        "trong tay",
+        "trong long"
+      ],
+      "exemplars": [
+        {
+          "design_id": "D0922",
+          "title": "Tired Mom Club",
+          "text": "TIRED / CLUB",
+          "copy_formula": "witty_observation",
+          "print_side": "front",
+          "visual_category": "illustration_dominant"
+        },
+        {
+          "design_id": "D0916",
+          "title": "I Can't I'm Busy",
+          "text": "ICANT / HUMAN",
+          "copy_formula": "witty_observation",
+          "print_side": "front",
+          "visual_category": "illustration_dominant"
+        },
+        {
+          "design_id": "D0910",
+          "title": "Cool Mommy Club",
+          "text": "COOL / MOMMY / CLUB",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "front",
+          "visual_category": "illustration_dominant"
+        },
+        {
+          "design_id": "D0923",
+          "title": "Xin Vía Bỏ Bụng",
+          "text": "Xi gò BY",
+          "copy_formula": "witty_observation",
+          "print_side": "front",
+          "visual_category": "illustration_dominant"
+        },
+        {
+          "design_id": "D0915",
+          "title": "Hot Girl Are Hot Moms Now",
+          "text": "HOT GERLS ARE / HOT MOMS NOW / BIW",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "front",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D0909",
+          "title": "Bụng Càng Tròn",
+          "text": "BỤNG CÀNG TRÒN / CANG DAY / Lime Yeu",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "front",
+          "visual_category": "pure_typography"
+        }
+      ],
+      "avoid": [
+        "Do not reuse any exemplar text or its signature phrases (originality gate requires max_sim = 0.0).",
+        "No generic motivational slop (hay cu mo di, chinh phuc dinh cao, nang luong tich cuc...).",
+        "Phrases already saturated in this collection (do not imitate): trong tay; trong long"
+      ]
+    },
+    "Hợp Tác Xã": {
+      "design_count": 18,
+      "low_sample": false,
+      "readable_sample": 15,
+      "copy_formula_share": {
+        "setup_punchline_stack": 0.611,
+        "punchy_short_tag": 0.222,
+        "witty_observation": 0.111,
+        "city_or_heritage": 0.056
+      },
+      "visual_category_share": {
+        "illustration_dominant": 0.778,
+        "typo_plus_graphic": 0.222
+      },
+      "print_side_share": {
+        "front": 0.944,
+        "both": 0.056
+      },
+      "color_bucket_share": {
+        "multicolor": 0.556,
+        "2_3_colors": 0.444
+      },
+      "top_ink_hex": [
+        "#f8f8d8",
+        "#f8e8c8",
+        "#080808",
+        "#f8d8a8",
+        "#f8b818"
+      ],
+      "hero_colors": [
+        "Kem",
+        "Navy",
+        "Ghi",
+        "Đen",
+        "Hồng"
+      ],
+      "word_count": {
+        "sample": 15,
+        "min": 1,
+        "p25": 4,
+        "median": 28,
+        "p75": 39,
+        "max": 131,
+        "mean": 32.3
+      },
+      "keywords": [
+        {
+          "term": "van phong",
+          "display": "văn phòng",
+          "df": 2,
+          "lift": 75.0,
+          "weight": 8.635
+        },
+        {
+          "term": "dan van",
+          "display": "dân văn",
+          "df": 2,
+          "lift": 75.0,
+          "weight": 8.635
+        },
+        {
+          "term": "dan",
+          "display": "dan",
+          "df": 3,
+          "lift": 11.25,
+          "weight": 7.261
+        },
+        {
+          "term": "phong",
+          "display": "phòng",
+          "df": 2,
+          "lift": 9.38,
+          "weight": 4.476
+        },
+        {
+          "term": "van",
+          "display": "van",
+          "df": 2,
+          "lift": 7.89,
+          "weight": 4.132
+        }
+      ],
+      "top_phrases": [
+        "văn phòng",
+        "dân văn"
+      ],
+      "exemplars": [
+        {
+          "design_id": "D0645",
+          "title": "Biết Mình Là Ai",
+          "text": "ODer-. / BIẾT MÌNH",
+          "copy_formula": "witty_observation",
+          "print_side": "front",
+          "visual_category": "typo_plus_graphic"
+        }
+      ],
+      "avoid": [
+        "Do not reuse any exemplar text or its signature phrases (originality gate requires max_sim = 0.0).",
+        "No generic motivational slop (hay cu mo di, chinh phuc dinh cao, nang luong tich cuc...).",
+        "Phrases already saturated in this collection (do not imitate): văn phòng; dân văn"
+      ]
+    },
+    "Thơm Mùi Tiền": {
+      "design_count": 18,
+      "low_sample": false,
+      "readable_sample": 17,
+      "copy_formula_share": {
+        "setup_punchline_stack": 0.556,
+        "witty_observation": 0.444
+      },
+      "visual_category_share": {
+        "illustration_dominant": 0.444,
+        "typo_plus_graphic": 0.333,
+        "pure_typography": 0.222
+      },
+      "print_side_share": {
+        "front": 0.833,
+        "both": 0.167
+      },
+      "color_bucket_share": {
+        "2_3_colors": 0.444,
+        "1_color": 0.278,
+        "multicolor": 0.278
+      },
+      "top_ink_hex": [
+        "#080808",
+        "#f8f8f8",
+        "#f8c898",
+        "#f8f8e8",
+        "#c81828"
+      ],
+      "hero_colors": [
+        "Đen",
+        "Trắng",
+        "Hồng",
+        "Kem",
+        "Ghi"
+      ],
+      "word_count": {
+        "sample": 17,
+        "min": 2,
+        "p25": 4,
+        "median": 8,
+        "p75": 10,
+        "max": 17,
+        "mean": 7.9
+      },
+      "keywords": [
+        {
+          "term": "phat",
+          "display": "phat",
+          "df": 4,
+          "lift": 50.0,
+          "weight": 15.648
+        },
+        {
+          "term": "phat tai",
+          "display": "phát tài",
+          "df": 3,
+          "lift": 75.0,
+          "weight": 12.952
+        },
+        {
+          "term": "via giau",
+          "display": "vía giàu",
+          "df": 2,
+          "lift": 75.0,
+          "weight": 8.635
+        },
+        {
+          "term": "sau nam",
+          "display": "sau nam",
+          "df": 2,
+          "lift": 75.0,
+          "weight": 8.635
+        },
+        {
+          "term": "phat phi",
+          "display": "phát phì",
+          "df": 2,
+          "lift": 75.0,
+          "weight": 8.635
+        },
+        {
+          "term": "nam xin",
+          "display": "nam xin",
+          "df": 2,
+          "lift": 75.0,
+          "weight": 8.635
+        },
+        {
+          "term": "khong phat",
+          "display": "không phát",
+          "df": 2,
+          "lift": 75.0,
+          "weight": 8.635
+        },
+        {
+          "term": "tai",
+          "display": "tài",
+          "df": 3,
+          "lift": 11.25,
+          "weight": 7.261
+        },
+        {
+          "term": "xin via",
+          "display": "xin vía",
+          "df": 2,
+          "lift": 37.5,
+          "weight": 7.249
+        },
+        {
+          "term": "via",
+          "display": "vía",
+          "df": 2,
+          "lift": 30.0,
+          "weight": 6.802
+        },
+        {
+          "term": "giau sang",
+          "display": "giàu sang",
+          "df": 2,
+          "lift": 30.0,
+          "weight": 6.802
+        },
+        {
+          "term": "phi",
+          "display": "phi",
+          "df": 2,
+          "lift": 25.0,
+          "weight": 6.438
+        },
+        {
+          "term": "giau",
+          "display": "giàu",
+          "df": 2,
+          "lift": 16.67,
+          "weight": 5.627
+        },
+        {
+          "term": "sau",
+          "display": "sau",
+          "df": 2,
+          "lift": 10.71,
+          "weight": 4.743
+        },
+        {
+          "term": "xin",
+          "display": "xin",
+          "df": 2,
+          "lift": 9.38,
+          "weight": 4.476
+        },
+        {
+          "term": "van",
+          "display": "van",
+          "df": 2,
+          "lift": 7.89,
+          "weight": 4.132
+        },
+        {
+          "term": "sang",
+          "display": "sang",
+          "df": 2,
+          "lift": 7.89,
+          "weight": 4.132
+        },
+        {
+          "term": "nay",
+          "display": "nay",
+          "df": 2,
+          "lift": 5.56,
+          "weight": 3.43
+        }
+      ],
+      "top_phrases": [
+        "phát tài",
+        "vía giàu",
+        "sau nam",
+        "phát phì",
+        "nam xin",
+        "không phát",
+        "xin vía",
+        "giàu sang"
+      ],
+      "exemplars": [
+        {
+          "design_id": "D1314",
+          "title": "Vẫn Nhận Lì Xì",
+          "text": "TẾT NÀY VAN GIỐNG TẾT XƯA / VAN NHAN Li xi VAN CHUA Cố 66",
+          "copy_formula": "witty_observation",
+          "print_side": "both",
+          "visual_category": "typo_plus_graphic"
+        }
+      ],
+      "avoid": [
+        "Do not reuse any exemplar text or its signature phrases (originality gate requires max_sim = 0.0).",
+        "No generic motivational slop (hay cu mo di, chinh phuc dinh cao, nang luong tich cuc...).",
+        "Phrases already saturated in this collection (do not imitate): phát tài; vía giàu; sau nam; phát phì; nam xin; không phát; xin vía; giàu sang"
+      ]
+    },
+    "My Moods": {
+      "design_count": 14,
+      "low_sample": false,
+      "readable_sample": 14,
+      "copy_formula_share": {
+        "persona_pov_confession": 0.5,
+        "witty_observation": 0.286,
+        "setup_punchline_stack": 0.214
+      },
+      "visual_category_share": {
+        "pure_typography": 0.929,
+        "typo_plus_graphic": 0.071
+      },
+      "print_side_share": {
+        "back": 0.857,
+        "both": 0.071,
+        "front": 0.071
+      },
+      "color_bucket_share": {
+        "1_color": 0.714,
+        "2_3_colors": 0.286
+      },
+      "top_ink_hex": [
+        "#f8f8f8",
+        "#080808",
+        "#084848",
+        "#483838",
+        "#78b8e8"
+      ],
+      "hero_colors": [
+        "Kem",
+        "Trắng",
+        "Ghi",
+        "Đen",
+        "Navy"
+      ],
+      "word_count": {
+        "sample": 14,
+        "min": 3,
+        "p25": 3,
+        "median": 6.0,
+        "p75": 8,
+        "max": 15,
+        "mean": 6.7
+      },
+      "keywords": [
+        {
+          "term": "angi",
+          "display": "angi",
+          "df": 4,
+          "lift": 96.43,
+          "weight": 18.275
+        },
+        {
+          "term": "angi cung",
+          "display": "angi cung",
+          "df": 3,
+          "lift": 96.43,
+          "weight": 13.706
+        },
+        {
+          "term": "buon",
+          "display": "buon",
+          "df": 3,
+          "lift": 26.3,
+          "weight": 9.809
+        },
+        {
+          "term": "luc",
+          "display": "lúc",
+          "df": 2,
+          "lift": 14.84,
+          "weight": 5.394
+        },
+        {
+          "term": "ngu",
+          "display": "ngủ",
+          "df": 2,
+          "lift": 9.64,
+          "weight": 4.532
+        }
+      ],
+      "top_phrases": [
+        "angi cung"
+      ],
+      "exemplars": [
+        {
+          "design_id": "D1062",
+          "title": "Thèm Nhậu",
+          "text": "không có vài chầu / là buon mom",
+          "copy_formula": "persona_pov_confession",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D1061",
+          "title": "Sad Today",
+          "text": "thứ 7 đừn / sad today",
+          "copy_formula": "witty_observation",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D1059",
+          "title": "Học Mệt Thì Ngủ",
+          "text": "học an, học nói / học mệt thì ngủ",
+          "copy_formula": "witty_observation",
+          "print_side": "front",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D0537",
+          "title": "Lười",
+          "text": "tiết kiệm sức lực",
+          "copy_formula": "persona_pov_confession",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D1064",
+          "title": "Trừ Ăn Ảnh",
+          "text": "ANGI CONG DUOC / w 9 / TRU AN ANH",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D1057",
+          "title": "Buồn Ngủ",
+          "text": "1 đủ 8 tiếng trong / yong 2 tiếng",
+          "copy_formula": "witty_observation",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D1065",
+          "title": "Tôi Vô Dụng",
+          "text": "TÔI VÔ DỤNG",
+          "copy_formula": "persona_pov_confession",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D1063",
+          "title": "Thất Bại Không Đáng Sợ",
+          "text": "AN / KHONG Ũ / Bang sợ la ban van tin vao câu nay",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        }
+      ],
+      "avoid": [
+        "Do not reuse any exemplar text or its signature phrases (originality gate requires max_sim = 0.0).",
+        "No generic motivational slop (hay cu mo di, chinh phuc dinh cao, nang luong tich cuc...).",
+        "Phrases already saturated in this collection (do not imitate): angi cung"
+      ]
+    },
+    "Hôm Nay Hơi Mệt": {
+      "design_count": 8,
+      "low_sample": true,
+      "readable_sample": 8,
+      "copy_formula_share": {
+        "setup_punchline_stack": 0.625,
+        "witty_observation": 0.25,
+        "persona_pov_confession": 0.125
+      },
+      "visual_category_share": {
+        "pure_typography": 1.0
+      },
+      "print_side_share": {
+        "back": 0.875,
+        "both": 0.125
+      },
+      "color_bucket_share": {
+        "2_3_colors": 0.5,
+        "1_color": 0.5
+      },
+      "top_ink_hex": [
+        "#f8f8f8",
+        "#0858b8",
+        "#e8e8e8",
+        "#38a8e8",
+        "#a8a8a8"
+      ],
+      "hero_colors": [
+        "Đen",
+        "Kem",
+        "Ghi",
+        "Hồng",
+        "Trắng"
+      ],
+      "word_count": {
+        "sample": 8,
+        "min": 3,
+        "p25": 6,
+        "median": 6.5,
+        "p75": 7,
+        "max": 8,
+        "mean": 6.4
+      },
+      "keywords": [],
+      "top_phrases": [],
+      "exemplars": [
+        {
+          "design_id": "D0643",
+          "title": "Tích Cực Trong Tiêu Cực",
+          "text": "tích cực trong / đồng tiêu cực",
+          "copy_formula": "witty_observation",
+          "print_side": "both",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D0644",
+          "title": "Ả Lòng Fine",
+          "text": "ở lòng fine / chóng / phái lòng ai",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D0642",
+          "title": "Too More Rầu",
+          "text": "ngay mai / đưng co / too more rau",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D0638",
+          "title": "Em Toả Hương",
+          "text": "em hưởng / Làm anh / tướng Inka",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D0641",
+          "title": "Sống Basic",
+          "text": "Song Basic / cho dot 0 ban",
+          "copy_formula": "persona_pov_confession",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        }
+      ],
+      "avoid": [
+        "Do not reuse any exemplar text or its signature phrases (originality gate requires max_sim = 0.0).",
+        "No generic motivational slop (hay cu mo di, chinh phuc dinh cao, nang luong tich cuc...).",
+        "Low sample (8 designs): DNA is thin, treat statistics as hints not rules."
+      ]
+    },
+    "Bắt Hình Bẻ Chữ": {
+      "design_count": 5,
+      "low_sample": true,
+      "readable_sample": 4,
+      "copy_formula_share": {
+        "witty_observation": 0.6,
+        "persona_pov_confession": 0.2,
+        "punchy_short_tag": 0.2
+      },
+      "visual_category_share": {
+        "illustration_dominant": 0.8,
+        "typo_plus_graphic": 0.2
+      },
+      "print_side_share": {
+        "front": 0.6,
+        "both": 0.4
+      },
+      "color_bucket_share": {
+        "1_color": 0.4,
+        "2_3_colors": 0.4,
+        "multicolor": 0.2
+      },
+      "top_ink_hex": [
+        "#f8c8c8",
+        "#b88878",
+        "#88b8c8",
+        "#d87898",
+        "#c87828"
+      ],
+      "hero_colors": [
+        "Vàng",
+        "Navy",
+        "Đen",
+        "Kem"
+      ],
+      "word_count": {
+        "sample": 4,
+        "min": 2,
+        "p25": 2,
+        "median": 2.5,
+        "p75": 3,
+        "max": 3,
+        "mean": 2.5
+      },
+      "keywords": [],
+      "top_phrases": [],
+      "exemplars": [
+        {
+          "design_id": "D0003",
+          "title": "Học Hành",
+          "text": "HỌC / HÀNH",
+          "copy_formula": "persona_pov_confession",
+          "print_side": "front",
+          "visual_category": "illustration_dominant"
+        },
+        {
+          "design_id": "D0004",
+          "title": "Lang Thang",
+          "text": "TH / LANG / G",
+          "copy_formula": "witty_observation",
+          "print_side": "both",
+          "visual_category": "typo_plus_graphic"
+        },
+        {
+          "design_id": "D0005",
+          "title": "Lạc Quan",
+          "text": "LAC QUAN",
+          "copy_formula": "witty_observation",
+          "print_side": "front",
+          "visual_category": "illustration_dominant"
+        }
+      ],
+      "avoid": [
+        "Do not reuse any exemplar text or its signature phrases (originality gate requires max_sim = 0.0).",
+        "No generic motivational slop (hay cu mo di, chinh phuc dinh cao, nang luong tich cuc...).",
+        "Low sample (5 designs): DNA is thin, treat statistics as hints not rules."
+      ]
+    },
+    "Mr. Tired": {
+      "design_count": 3,
+      "low_sample": true,
+      "readable_sample": 3,
+      "copy_formula_share": {
+        "witty_observation": 0.667,
+        "setup_punchline_stack": 0.333
+      },
+      "visual_category_share": {
+        "illustration_dominant": 1.0
+      },
+      "print_side_share": {
+        "front": 0.667,
+        "back": 0.333
+      },
+      "color_bucket_share": {
+        "multicolor": 1.0
+      },
+      "top_ink_hex": [
+        "#080808",
+        "#f8c8a8",
+        "#283848",
+        "#f8c898",
+        "#d82828"
+      ],
+      "hero_colors": [
+        "Kem",
+        "Đen",
+        "Ghi"
+      ],
+      "word_count": {
+        "sample": 3,
+        "min": 2,
+        "p25": 2,
+        "median": 4,
+        "p75": 24,
+        "max": 24,
+        "mean": 10
+      },
+      "keywords": [
+        {
+          "term": "tired",
+          "display": "tired",
+          "df": 2,
+          "lift": 225.0,
+          "weight": 10.832
+        }
+      ],
+      "top_phrases": [],
+      "exemplars": [
+        {
+          "design_id": "D0926",
+          "title": "Mệt Mỏi Vì Đẹp Trai Mr Tired",
+          "text": "L / đẹp say trai",
+          "copy_formula": "witty_observation",
+          "print_side": "front",
+          "visual_category": "illustration_dominant"
+        },
+        {
+          "design_id": "D0924",
+          "title": "Hơi Mệt",
+          "text": "met / W",
+          "copy_formula": "witty_observation",
+          "print_side": "front",
+          "visual_category": "illustration_dominant"
+        },
+        {
+          "design_id": "D0925",
+          "title": "Mr. Tired",
+          "text": "4 / A SS Me / Ve 4 Lá 2d IN / Fda Pes / sZ bề L2 / Á bes / é / M k x(E D / YA VN",
+          "copy_formula": "setup_punchline_stack",
+          "print_side": "back",
+          "visual_category": "illustration_dominant"
+        }
+      ],
+      "avoid": [
+        "Do not reuse any exemplar text or its signature phrases (originality gate requires max_sim = 0.0).",
+        "No generic motivational slop (hay cu mo di, chinh phuc dinh cao, nang luong tich cuc...).",
+        "Low sample (3 designs): DNA is thin, treat statistics as hints not rules."
+      ]
+    },
+    "Life Style": {
+      "design_count": 2,
+      "low_sample": true,
+      "readable_sample": 2,
+      "copy_formula_share": {
+        "city_or_heritage": 0.5,
+        "witty_observation": 0.5
+      },
+      "visual_category_share": {
+        "pure_typography": 1.0
+      },
+      "print_side_share": {
+        "back": 1.0
+      },
+      "color_bucket_share": {
+        "1_color": 0.5,
+        "2_3_colors": 0.5
+      },
+      "top_ink_hex": [
+        "#080808",
+        "#181818"
+      ],
+      "hero_colors": [
+        "Trắng"
+      ],
+      "word_count": {
+        "sample": 2,
+        "min": 6,
+        "p25": 6,
+        "median": 9.5,
+        "p75": 13,
+        "max": 13,
+        "mean": 9.5
+      },
+      "keywords": [],
+      "top_phrases": [],
+      "exemplars": [
+        {
+          "design_id": "D0903",
+          "title": "Hơi Mệt Clothing Co",
+          "text": "Based in Hai Phong, Viet Nam Since 2026",
+          "copy_formula": "city_or_heritage",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        },
+        {
+          "design_id": "D0904",
+          "title": "Nghèo Ói Sống Thói Đại Gia",
+          "text": "NGHEO Ol / SONG THOI DAI GIA",
+          "copy_formula": "witty_observation",
+          "print_side": "back",
+          "visual_category": "pure_typography"
+        }
+      ],
+      "avoid": [
+        "Do not reuse any exemplar text or its signature phrases (originality gate requires max_sim = 0.0).",
+        "No generic motivational slop (hay cu mo di, chinh phuc dinh cao, nang luong tich cuc...).",
+        "Low sample (2 designs): DNA is thin, treat statistics as hints not rules."
+      ]
+    },
+    "The Essentials": {
+      "design_count": 1,
+      "low_sample": true,
+      "readable_sample": 0,
+      "copy_formula_share": {
+        "graphic_only": 1.0
+      },
+      "visual_category_share": {},
+      "print_side_share": {
+        "front": 1.0
+      },
+      "color_bucket_share": {},
+      "top_ink_hex": [],
+      "hero_colors": [
+        "Đen"
+      ],
+      "word_count": {
+        "sample": 0
+      },
+      "keywords": [],
+      "top_phrases": [],
+      "exemplars": [],
+      "avoid": [
+        "Do not reuse any exemplar text or its signature phrases (originality gate requires max_sim = 0.0).",
+        "No generic motivational slop (hay cu mo di, chinh phuc dinh cao, nang luong tich cuc...).",
+        "Low sample (1 designs): DNA is thin, treat statistics as hints not rules."
+      ]
+    }
+  }
+}

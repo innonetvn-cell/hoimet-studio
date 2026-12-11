@@ -55,6 +55,21 @@ YÊU CẦU BẮT BUỘC:
 
 ---
 
+## 3b. Prompt theo từng Collection (DNA riêng)
+
+Prompt ở mục 3 là khung chung. Để viết concept sát một collection cụ thể, dùng:
+
+```bash
+python3 pipeline/collection_prompt.py --collection "Chuyen Cong So" -n 6
+```
+
+Script lấy khung prompt mục 3, điền tên collection và gắn khối DNA của collection đó từ `data/collection_dna.json`
+(công thức copy hay dùng, độ dài chữ in điển hình, kiểu hình/chữ, mặt in, từ khoá đặc trưng, mẫu tham chiếu, điều cần tránh).
+JSON do LLM trả về vẫn phải qua `01_ideation_spec.py` (originality `max_sim = 0.0`, Brand Leak Guard, cảnh báo hợp collection).
+DNA dựng lại bằng `python3 scripts/05_build_collection_dna.py`.
+
+---
+
 ## 4. Art Direction Prompts for Clean Illustration Assets (`generate_image` / Google Flow `nano2`)
 > **Quy tắc vàng:** KHÔNG BAO GIỜ nhờ AI vẽ chữ tiếng Việt có dấu trực tiếp lên áo. Luôn prompt **`no text, no letters, no typography, pure solid #FFFFFF white background`** để tách nền sạch tuyệt đối rồi ghép font tiếng Việt chuẩn 300 DPI bằng `02_render_print.py`.
 
