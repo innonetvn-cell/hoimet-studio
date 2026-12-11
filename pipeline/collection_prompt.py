@@ -121,7 +121,10 @@ def main():
     prompt = re.sub(r'"\[TÊN COLLECTION[^\]]*\]"', f'"{hit}"', prompt)
     prompt += (
         f"\n\nTrường `collection` trong JSON phải đúng \"{hit}\". Mỗi concept cần đủ field: concept_id, title, collection, "
-        "copy_formula, layout_archetype, print_side, lines, ink_colors, shirt_colors (xem pipeline/batch_01/concepts.json làm ví dụ cấu trúc).\n\n"
+        "copy_formula, layout_archetype, print_side, lines, ink_colors, shirt_colors (xem pipeline/batch_01/concepts.json làm ví dụ cấu trúc).\n"
+        f"BẮT BUỘC (gate 01 sẽ FAIL nếu thiếu): trong {args.n} concept phải có ÍT NHẤT {-(-args.n // 3)} concept dùng layout_archetype nhóm chữ vẽ tay "
+        "(hand_marker_stack | hand_script_swash | hand_bubble_wobble | hand_notebook_doodle | hand_mix_ransom | hand_sans_duo); "
+        "với hand_sans_duo thêm `duo_recipe`/`accent_word`.\n\n"
         + dna_block(hit, dna[hit])
     )
     if args.output:

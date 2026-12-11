@@ -143,6 +143,8 @@ def main():
     ap.add_argument("--init-templates", action="store_true")
     ap.add_argument("--collection", action="append",
                     help="Only render concepts of this collection (accent-insensitive; repeat or comma-separate for several)")
+    ap.add_argument("--pairs", type=int, default=0, help="stage 4: plan N concepts in a two-person scene")
+    ap.add_argument("--no-hand-quota", action="store_true", help="skip the 1/3 hand_* archetype rule (legacy batches / single-collection tests)")
     ap.add_argument("--list-collections", action="store_true", help="List collections in --spec and exit")
     args = ap.parse_args()
 
@@ -183,7 +185,8 @@ def main():
     out_dir.mkdir(parents=True, exist_ok=True)
 
     print("=== STAGE 1: Concept Validation & Originality Gate ===")
-    subprocess.run([sys.executable, str(PIPELINE / "01_ideation_spec.py"), spec_path], check=True)
+    subprocess.run([sys.executable, str(PIPELINE / "01_ideation_spec.py"), spec_path]
+                   + (["--no-hand-quota"] if args.no_hand_quota or args.collection else []), check=True)
 
     print("\n=== STAGE 2: 300 DPI Vietnamese Artwork Rendering ===")
     subprocess.run([sys.executable, str(PIPELINE / "02_render_print.py"), spec_path, "--out-dir", str(out_dir)], check=True)
@@ -195,7 +198,10 @@ def main():
     subprocess.run(cmd3, check=True)
 
     print("\n=== STAGE 4: Model-mockup plan (scene / casting / shirt colour / prompts / print reference) ===")
-    subprocess.run([sys.executable, str(PIPELINE / "04_model_mockup.py"), spec_path, "--out-dir", str(out_dir)], check=True)
+    subprocess.run([sys.executable, str(PIPELINE / "04_model_mockup.py"), spec_path, "--out-dir", str(out_dir),
+                    "--pairs", str(args.pairs)], check=True)
+    print("   next: generate the photos with the image model, then QA/retry:  python3 pipeline/05_generate_model_photos.py "
+          f"{spec_path} --dir {out_dir}/model_mockups --backend gemini|flow|none")
 
     build_6_concept_showcase(specs, out_dir, showcase_name, title_arg, cfg)
 

@@ -90,7 +90,21 @@ python3 scripts/06_crawl_all_images.py     # data/image_inventory.json.gz
 - `pipeline/prompts/model_mockup_system_prompt.md`: system prompt (look bible, yêu cầu cứng, negative prompt).
 - Mỗi mẫu trong batch **khác** bối cảnh/casting/kiểu máy; ánh sáng máy không mâu thuẫn bối cảnh; màu áo không lặp quá nhiều trong batch.
 - Quy trình 2 lượt với model ảnh: (1) người mẫu mặc áo trơn đúng màu → (2) "in" bản thiết kế thật lên áo bằng model (`{id}_print_ref.png` + `{id}_print_prompt.txt`) để có nếp vải, mực in, ánh sáng thật. Bản dập bằng code (`--photo CID=ảnh_áo_trơn`, tách áo bằng u2net_cloth_seg) giữ làm bản **đúng chữ 100%** để đối chiếu (`*_model_code_*.png`).
-- Giới hạn đã kiểm: dòng chữ to được in đúng; dòng nhỏ (sub, chữ ký `livay.studio`) đôi khi sai chữ → phải soát bằng mắt.
+- Giới hạn đã kiểm: dòng chữ to thường đúng; dòng nhỏ (sub, chữ ký `livay.studio`) đôi khi sai chữ. Đã có cổng kiểm tự động (mục 3b).
+- **Cặp đôi** (`--pairs N`): 2 cảnh 2 người (`pair_kerb_back`, `pair_walk_front`), cả hai mặc cùng áo + cùng bản in; prompt tự chuyển sang "BOTH people's t-shirts". Mặc định tắt (`--pairs 0`) để re-plan batch cũ không đổi cảnh. Bản dập code không hỗ trợ cảnh 2 người (bỏ qua, bắt buộc dùng lượt in bằng model).
+- Tách áo: u2net_cloth_seg + `drop_foreign()` loại dây đeo / tay / tóc / túi nằm trong hình áo (blob lệch màu so với màu áo) để mực không đè lên chúng.
+
+### 3b. Kiểm chữ OCR + sinh ảnh tự động
+```bash
+python3 pipeline/model_verify.py concepts.json CID=anh.jpg ...        # OCR (Tesseract vie+eng) vùng áo, đối chiếu từng dòng chữ của spec
+python3 pipeline/05_generate_model_photos.py concepts.json --dir <out>/model_mockups --backend gemini|flow|none
+```
+- `model_verify.py` so từng đơn vị chữ (to / nhỏ) với điểm đọc được trên **bản in phẳng** `{id}_print_ref.png` (font vẽ tay khó đọc với Tesseract, nên ngưỡng = min(82, điểm_bản_phẳng − 10); dòng mà chính bản phẳng cũng không đọc được (<55) được ghi `??` = *không tự kiểm được, phải xem mắt*).
+- `05_generate_model_photos.py`: lượt 1 ảnh áo trơn → lượt 2 in bản thiết kế → OCR → thử lại tối đa N lần → nếu vẫn sai: `--fallback code` (bản dập code đúng chữ) hoặc `--fallback best` (giữ ảnh AI tốt nhất, gắn `needs_review`). Ghi `model_qa_report.json`.
+  - `gemini`: REST, cần `GEMINI_API_KEY` (mặc định `gemini-3-pro-image-preview`, đổi bằng `--gemini-model`). **Chưa chạy thật vì chưa có key.**
+  - `flow`: MCP Flow của anh (`GFLOW_BEARER_TOKEN`). Flow đọc `reference_images` từ ổ đĩa của máy chủ Flow nên VM này không đưa được ảnh tham chiếu → chỉ làm được lượt 1 (text→ảnh). Flow không có Nano Banana 3 (chỉ nano2 / nano2-lite / nano-pro).
+  - `none`: chỉ chấm các ảnh đã có.
+
 
 ### 4. Chữ vẽ tay tiếng Việt + phối với sans hiện đại
 ```bash
@@ -101,3 +115,9 @@ python3 scripts/08_font_specimen.py        # bảng mẫu chữ
 - 6 archetype mới trong `pipeline/hand_lettering.py`: `hand_marker_stack`, `hand_script_swash`, `hand_bubble_wobble`, `hand_notebook_doodle`, `hand_mix_ransom`, `hand_sans_duo` (3 công thức `overlay` / `keyword` / `frame`). Nét lắc từng chữ, vòng/mũi tên/sao vẽ tay, viền mực lem.
 - Quy tắc phối chữ: `pipeline/prompts/hand_sans_pairing_rules.md`, rút từ skill `typeface-pairing` + `web-typography` (`pipeline/prompts/typography_skills/`, giấy phép MIT, nguồn trong README ở đó).
 - Mẫu thử: `pipeline/hand_demo_concepts.json` → `pipeline/hand_demo_outputs/`.
+- **Tối thiểu 1/3 mỗi batch (≥3 mẫu) phải dùng archetype `hand_*`**: cổng `01_ideation_spec.py` báo `hand-quota FAIL` (exit 1) nếu thiếu; `--no-hand-quota` để bỏ qua (batch_01 và demo cũ là bản trước quy tắc). `collection_prompt.py` đã đưa yêu cầu này vào prompt LLM.
+- Viền bubble tự sáng lên + dày hơn khi mực viền quá tối trên áo tối; vòng khoanh notebook ôm sát chữ (không còn kéo giãn).
+
+### 5. Dung lượng repo
+`colorways/`, `*_model_code_*.png`, `*_print_300dpi.png` không còn được theo dõi (`.gitignore`) — chạy lại `03_mockup_studio.py` / `04_model_mockup.py` để tái tạo. Lịch sử cũ vẫn chứa các file này (`.git` ≈ 1.2 GB); thu nhỏ thật sự cần viết lại lịch sử (`git filter-repo`) + force-push, chưa làm vì cần anh đồng ý.
+

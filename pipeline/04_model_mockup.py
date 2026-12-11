@@ -126,24 +126,40 @@ def make_print_ref(cid: str, color: str, st, out_dir: Path, dst: Path) -> bool:
 def print_prompt(plan: dict) -> str:
     side = "BACK" if plan["print_side"] == "back" else "FRONT"
     spot = "upper back" if plan["print_side"] == "back" else "chest"
+    pair = plan.get("people", 1) == 2
     return (
-        "Edit image 1 (keep the exact same person, pose, setting, lighting, camera and framing, change nothing else). "
-        f"Print the graphic from image 2 onto the {side} of the {COLOR_EN.get(plan['shirt_color'], plan['shirt_color'])} t-shirt, "
+        f"Edit image 1 (keep the exact same {'two people' if pair else 'person'}, pose, setting, lighting, camera and framing, change nothing else). "
+        f"Print the graphic from image 2 onto the {side} of {'BOTH people' + chr(39) + 's' if pair else 'the'} {COLOR_EN.get(plan['shirt_color'], plan['shirt_color'])} t-shirt{'s' if pair else ''}, "
         f"centered on the {spot}, about 55% of the shirt width, keeping the pose's natural angle. "
         "Reproduce the graphic from image 2 EXACTLY: same Vietnamese words, letters and diacritics, same layout, same colors "
         "- do not rewrite or invent any text. It must look like real screen-printed ink on cotton: it follows the fabric "
         "folds and shading, slightly soft edges, fabric weave faintly visible through the ink, lit by the scene's own light. "
+        "Copy every small line (sub-lines, handle, signature) character by character; if a small line cannot be reproduced "
+        "exactly, keep it at the same size but sharp and legible - never approximate or blur it into pseudo-letters. "
         "No other text anywhere."
     )
 
 
-def plan_batch(specs: list[dict], seed: int, index: dict, st) -> list[dict]:
+def pick_pair_ids(specs: list[dict], seed: int, n: int) -> set:
+    """The n concepts that best fit a two-person scene (theme hits, then a seeded draw) - only when --pairs N > 0."""
+    if n <= 0:
+        return set()
+    themes = ["dong nghiep", "ban than", "nhom", "team", "cung nhau", "hai ", "tui minh", "hoi ban", "ban be", "di lam"]
+    sc = []
+    for sp in specs:
+        hay = spec_haystack(sp)
+        sc.append((sum(1 for t in themes if t in hay) + seeded(seed, "pair" + sp["concept_id"]).random(), sp["concept_id"]))
+    return {c for _, c in sorted(sc, reverse=True)[:n]}
+
+
+def plan_batch(specs: list[dict], seed: int, index: dict, st, pairs: int = 0) -> list[dict]:
     lib = json.loads(SCENES_PATH.read_text(encoding="utf-8"))
     scenes, casting, cams = lib["scenes"], lib["casting"], lib["camera_looks"]
     weights = lib["shirt_color_weights"]
     used_scene, used_cast, used_cam = set(), set(), set()
     used_colors: dict[str, int] = {}
     plans = []
+    pair_ids = pick_pair_ids(specs, seed, pairs)
 
     def take(pool, used, rng, key="id"):
         free = [x for x in pool if x[key] not in used]
@@ -165,7 +181,10 @@ def plan_batch(specs: list[dict], seed: int, index: dict, st) -> list[dict]:
         cands = [s for s in scenes if s["view"] == side]
         if not cands:
             cands = list(scenes)
-        free = [s for s in cands if s["id"] not in used_scene] or cands
+        # two-person scenes are opt-in (--pairs N): excluded otherwise, so re-planning an existing batch stays reproducible
+        want_pair = cid in pair_ids
+        pool = [s for s in cands if (s.get("people", 1) == 2) == want_pair] or cands
+        free = [s for s in pool if s["id"] not in used_scene] or pool
         scored = []
         for s in free:
             hits = sum(1 for t in s["themes"] if f" {t}" in hay or f" {t} " in hay)
@@ -191,9 +210,17 @@ def plan_batch(specs: list[dict], seed: int, index: dict, st) -> list[dict]:
         mood = (f"carrying the attitude of the joke \"{spec.get('title', cid)}\" ({spec.get('collection', '')}); "
                 f"deadpan, relatable, a little irreverent")
         color_en = COLOR_EN.get(color, color)
+        n_people = scene.get("people", 1)
+        if n_people == 2:
+            cast2 = take([c for c in casting if c["id"] != cast["id"]], used_cast, rng)
+            nb = lambda st_: st_.replace(", tote bag", "").replace(", backpack", "")   # no straps across the print zones
+            who = (f"Two friends: (1) a {cast['who']}, {nb(cast['style'])}; (2) a {cast2['who']}, {nb(cast2['style'])}; "
+                   f"BOTH wearing the identical plain blank {color_en} {garment_en} (no print, no text, no logo, no label text). ")
+        else:
+            who = (f"A {cast['who']}, wearing {cast['style']}, wearing a plain blank {color_en} {garment_en} "
+                   f"(no print, no text, no logo, no label text). ")
         prompt = (
-            f"{cam['look']}. A {cast['who']}, wearing {cast['style']}, wearing a plain blank {color_en} {garment_en} "
-            f"(no print, no text, no logo, no label text). "
+            f"{cam['look']}. {who}"
             f"Setting: {scene['setting']}. Pose: {scene['pose']}. Framing: {scene['framing']}. Props: {scene['props']}. "
             f"The {side_vn} of the shirt faces the camera and the print zone is clear and unobstructed (no hair, straps, arms or props across it). "
             f"Mood: {mood}. Real street fashion photography, not stock, no retouching, natural skin texture, vertical 4:5. "
@@ -203,7 +230,7 @@ def plan_batch(specs: list[dict], seed: int, index: dict, st) -> list[dict]:
             "concept_id": cid, "title": spec.get("title"), "collection": spec.get("collection"),
             "garment": garment, "print_side": side,
             "shirt_color": color, "shirt_fabric_rgb": tinfo.get("fabric_rgb") if tinfo else None,
-            "scene_id": scene["id"], "casting_id": cast["id"], "camera_id": cam["id"],
+            "scene_id": scene["id"], "casting_id": cast["id"], "camera_id": cam["id"], "people": n_people,
             "prompt": prompt, "template": tinfo["path"] if tinfo else None,
             "available_colors": avail,
         })
@@ -241,7 +268,30 @@ def cloth_mask(photo: np.ndarray) -> np.ndarray | None:
     cnts, _ = cv2.findContours(m, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
     filled = np.zeros_like(m)
     cv2.drawContours(filled, cnts, -1, 1, -1)
-    return filled
+    return drop_foreign(photo, filled)
+
+
+def drop_foreign(photo: np.ndarray, m: np.ndarray) -> np.ndarray:
+    """Straps, arms, hair and bags that cross the shirt sit INSIDE the filled silhouette. Remove every sizeable blob whose
+    colour is far from the shirt's own (median Lab of the eroded core) so the print goes behind/around them, not over them."""
+    k = max(9, int(0.012 * max(m.shape)))
+    core = cv2.erode(m, np.ones((k, k), np.uint8))
+    if core.sum() < 500:
+        return m
+    lab = cv2.cvtColor(photo, cv2.COLOR_RGB2LAB).astype(np.float32)
+    med = np.median(lab[core > 0], axis=0)
+    d = lab - med
+    dist = np.sqrt(0.5 * d[..., 0] ** 2 + d[..., 1] ** 2 + d[..., 2] ** 2)
+    thr = max(34.0, 1.5 * float(np.percentile(dist[core > 0], 97)))
+    foreign = ((dist > thr) & (m > 0)).astype(np.uint8)
+    foreign = cv2.morphologyEx(foreign, cv2.MORPH_OPEN, np.ones((5, 5), np.uint8))
+    n, lab_cc, stats, _ = cv2.connectedComponentsWithStats(foreign)
+    out = m.copy()
+    min_area = 0.0025 * float(m.sum())
+    for i in range(1, n):
+        if stats[i, cv2.CC_STAT_AREA] >= min_area:
+            out[lab_cc == i] = 0
+    return out if out.sum() > 0.6 * m.sum() else m
 
 
 def find_shirt_mask(photo: np.ndarray, seed_xy=(0.5, 0.45), debug_path: Path | None = None):
@@ -344,6 +394,7 @@ def main():
     ap.add_argument("--collection", action="append", help="only these collections")
     ap.add_argument("--photo", action="append", default=[], help="CID=path to a generated blank-shirt photo (compose mode)")
     ap.add_argument("--seed-xy", default="0.5,0.45", help="fractional x,y of a point on the shirt for mask seeding")
+    ap.add_argument("--pairs", type=int, default=0, help="plan N concepts of the batch in a two-person scene (both wear the print)")
     ap.add_argument("--debug", action="store_true")
     args = ap.parse_args()
 
@@ -358,7 +409,7 @@ def main():
     mm = out_dir / "model_mockups"
     mm.mkdir(parents=True, exist_ok=True)
 
-    plans = plan_batch(specs, args.seed, index, st)
+    plans = plan_batch(specs, args.seed, index, st, args.pairs)
     by_id = {p["concept_id"]: p for p in plans}
     plan_path = mm / "model_plan.json"
     if args.photo:
@@ -387,13 +438,16 @@ def main():
             print(f"[WARN] --photo needs CID=path with a known concept id: {item}")
             continue
         p = by_id[cid]
+        if p.get("people", 1) == 2:
+            print(f"[compose] {cid}: two-person scene - the code composite handles one shirt only, skipped (AI print pass required)")
+            continue
         tinfo = st.pick_template(index, p["garment"], p["print_side"], p["shirt_color"])
         art_path, adapted = st.artwork_for_color(spec, p["shirt_color"], tinfo, out_dir, {})
         photo = np.asarray(Image.open(path).convert("RGB"))
         dbg = (mm / f"{cid}_mask_debug.png") if args.debug else None
         mask = find_shirt_mask(photo, sxy, dbg)
         comp = place_print(photo, mask, art_path, p["print_side"])
-        out = mm / f"{cid}_model_{st.slug_color(p['shirt_color'])}.png"
+        out = mm / f"{cid}_model_code_{st.slug_color(p['shirt_color'])}.png"
         Image.fromarray(comp).save(out)
         print(f"[compose] {cid} -> {out.name} (ink re-tuned: {adapted})")
 

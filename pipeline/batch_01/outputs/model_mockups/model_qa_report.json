@@ -1,0 +1,101 @@
+[
+  {
+    "concept_id": "B01_thoat_vi",
+    "color": "Đen",
+    "tries": [
+      {
+        "try": 1,
+        "pass": false,
+        "mean_score": 71.0,
+        "bad_small": [
+          "lương chưa thấy tăng, cột sống tăng độ cong.",
+          "livay.studio",
+          "@livay.studio"
+        ],
+        "big_ok": true,
+        "file": "B01_thoat_vi_model_ai_den.jpg"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "concept_id": "B02_tat_may",
+    "color": "Trắng",
+    "tries": [
+      {
+        "try": 1,
+        "pass": false,
+        "mean_score": 90.7,
+        "bad_small": [
+          "(nhưng sợ đói nên vẫn nghe)"
+        ],
+        "big_ok": true,
+        "file": "B02_tat_may_model_ai_trang.jpg"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "concept_id": "B03_chong_mat",
+    "color": "Đen",
+    "tries": [
+      {
+        "try": 1,
+        "pass": false,
+        "mean_score": 62.4,
+        "bad_small": [],
+        "big_ok": false,
+        "file": "B03_chong_mat_model_ai_den.jpg"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "concept_id": "B04_huong_noi_parttime",
+    "color": "Navy",
+    "tries": [
+      {
+        "try": 1,
+        "pass": true,
+        "mean_score": 93.7,
+        "bad_small": [],
+        "big_ok": true,
+        "file": "B04_huong_noi_parttime_model_ai_navy.jpg"
+      }
+    ],
+    "status": "ai_verified"
+  },
+  {
+    "concept_id": "B05_ca_phe",
+    "color": "Ghi",
+    "tries": [
+      {
+        "try": 1,
+        "pass": false,
+        "mean_score": 71.5,
+        "bad_small": [
+          "CAFFEINE THERAPY",
+          "LIVAY.STUDIO"
+        ],
+        "big_ok": false,
+        "file": "B05_ca_phe_model_ai_ghi.jpg"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "concept_id": "B06_cao_om",
+    "color": "Trắng",
+    "tries": [
+      {
+        "try": 1,
+        "pass": true,
+        "mean_score": 100.0,
+        "bad_small": [],
+        "big_ok": true,
+        "file": "B06_cao_om_model_ai_trang.jpg"
+      }
+    ],
+    "status": "ai_verified"
+  }
+]

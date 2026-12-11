@@ -1,0 +1,31 @@
+[
+  {
+    "concept_id": "B05_ca_phe",
+    "title": "Không Phải Nghiện Cà Phê",
+    "collection": "Giải Khát",
+    "garment": "ao_thun_ngan_tay",
+    "print_side": "back",
+    "shirt_color": "Kem",
+    "shirt_fabric_rgb": [
+      244,
+      241,
+      234
+    ],
+    "scene_id": "pair_kerb_back",
+    "casting_id": "c04",
+    "camera_id": "flash_street",
+    "people": 2,
+    "prompt": "35mm point-and-shoot on-camera flash, slightly overexposed highlights, grain, red-eye avoided, candid. Two friends: (1) a Vietnamese man, late 20s, curly medium hair, round glasses, calm tired expression, straight selvedge jeans, leather loafers; (2) a Vietnamese woman, early 20s, short bob with a claw clip, small silver hoops, relaxed shoulders, white socks and chunky sneakers, wide-leg jeans; BOTH wearing the identical plain blank cream off-white short-sleeve t-shirt (no print, no text, no logo, no label text). Setting: quiet Hanoi side-street kerb at dusk, rolled-down shutters, orange sodium light, a parked Wave motorbike. Pose: two friends sitting side by side on the kerb facing away from the camera, shoulders touching, one has an arm lazily around the other, both with the SAME shirt back fully visible. Framing: straight-on medium-wide shot from behind at seated eye level, both backs unobstructed and equally in focus, print areas centered. Props: two iced-tea cups on the kerb, one helmet. The back of the shirt faces the camera and the print zone is clear and unobstructed (no hair, straps, arms or props across it). Mood: carrying the attitude of the joke \"Không Phải Nghiện Cà Phê\" (Giải Khát); deadpan, relatable, a little irreverent. Real street fashion photography, not stock, no retouching, natural skin texture, vertical 4:5. Do not add any text, logos, watermarks or captions.",
+    "template": "pipeline/templates_blank/ao_thun_ngan_tay__back__kem.png",
+    "available_colors": [
+      "Đen",
+      "Trắng",
+      "Kem",
+      "Navy",
+      "Ghi",
+      "Đỏ",
+      "Hồng",
+      "Vàng"
+    ]
+  }
+]

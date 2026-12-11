@@ -356,6 +356,8 @@ def validate_spec(spec: dict, refs: list[dict], brand_cfg: dict | None = None, d
 def main():
     ap = argparse.ArgumentParser(description="Validate livay.studio print concept specs, brand identity & originality gate.")
     ap.add_argument("spec_json", help="Path to JSON file containing a concept dict or list of concept dicts")
+    ap.add_argument("--no-hand-quota", action="store_true",
+                    help="skip the batch rule: at least 1/3 of a batch (>=3 concepts) must use a hand_* archetype")
     args = ap.parse_args()
 
     raw = json.loads(Path(args.spec_json).read_text(encoding="utf-8"))
@@ -380,6 +382,15 @@ def main():
         for e in rep["errors"]:
             print(f"     ERR:  {e}")
         if not rep["valid"]:
+            all_ok = False
+
+    # Batch-level typography quota: hand-lettered archetypes (hand_*) must be at least 1/3 of every batch of 3+ concepts.
+    if len(specs) >= 3 and not args.no_hand_quota:
+        n_hand = sum(1 for s in specs if str(s.get("layout_archetype", "")).startswith("hand_"))
+        need = -(-len(specs) // 3)  # ceil
+        status = "OK" if n_hand >= need else "FAIL"
+        print(f"  [hand-quota {status}] {n_hand}/{len(specs)} concepts use hand_* archetypes (need >= {need}; --no-hand-quota to skip)")
+        if n_hand < need:
             all_ok = False
 
     if not all_ok:

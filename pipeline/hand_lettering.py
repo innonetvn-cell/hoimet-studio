@@ -183,6 +183,17 @@ def svg_squiggle(rng, w=1500, h=90, color="#111", sw=18) -> str:
             f'<path d="{d2}" stroke="{color}" stroke-width="{sw * 0.7:.0f}" stroke-linecap="round" opacity="0.9"/></svg>')
 
 
+def _lum(hexc: str) -> float:
+    h = hexc.lstrip("#")[:6]
+    r, g, b = (int(h[i:i + 2], 16) / 255 for i in (0, 2, 4))
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b
+
+
+def _mix(hexc: str, other: str, t: float) -> str:
+    a, b = hexc.lstrip("#")[:6], other.lstrip("#")[:6]
+    return "#" + "".join(f"{round(int(a[i:i+2],16)*(1-t)+int(b[i:i+2],16)*t):02x}" for i in (0, 2, 4))
+
+
 def svg_scribble_circle(rng, w=1800, h=620, color="#111", sw=16) -> str:
     """Loose hand-drawn ellipse that overshoots its start (like circling a word with a pen)."""
     cx, cy = w / 2, h / 2
@@ -197,8 +208,8 @@ def svg_scribble_circle(rng, w=1800, h=620, color="#111", sw=16) -> str:
         y = cy + ry * grow * math.sin(a) + _j(rng, 5)
         pts.append((x, y))
     d = "M" + " L".join(f"{x:.1f},{y:.1f}" for x, y in pts)
-    return (f'<svg class="doodle" width="{w}" height="{h}" viewBox="0 0 {w} {h}" fill="none">'
-            f'<path d="{d}" stroke="{color}" stroke-width="{sw}" stroke-linecap="round" stroke-linejoin="round"/></svg>')
+    return (f'<svg class="doodle" width="{w}" height="{h}" viewBox="0 0 {w} {h}" preserveAspectRatio="none" fill="none">'
+            f'<path d="{d}" stroke="{color}" stroke-width="{sw}" vector-effect="non-scaling-stroke" stroke-linecap="round" stroke-linejoin="round"/></svg>')
 
 
 def svg_star(rng, size=150, color="#111", sw=12) -> str:
@@ -352,8 +363,15 @@ def build_bubble_wobble(spec, ink0, ink1, signoff, reg):
         parts.append(f'<div class="subl" style="transform:rotate({rng.uniform(-2.2, 2.2):.2f}deg)">{html.escape(apply_case(" ".join(sub), ac))}</div>')
     if signoff:
         parts.append(f'<div class="sig">{html.escape(signoff)}</div>')
-    outline = "" if same else f"-webkit-text-stroke:22px {ink1}; paint-order:stroke fill; "
-    shadow = f"text-shadow:16px 18px 0 {ink1};" if not same else f"text-shadow:14px 16px 0 {ink0}55;"
+    # Dark shirt = light ink0. A dark accent outline would vanish into the shirt, so lift it and thicken the stroke.
+    on_dark = _lum(ink0) > 0.55
+    edge = ink1
+    sw = 22
+    if on_dark and _lum(ink1) < 0.32:
+        edge = _mix(ink1, "#ffffff", 0.6)
+        sw = 30
+    outline = "" if same else f"-webkit-text-stroke:{sw}px {edge}; paint-order:stroke fill; "
+    shadow = f"text-shadow:16px 18px 0 {edge};" if not same else f"text-shadow:14px 16px 0 {ink0}55;"
     css = f"""
     .stage {{ display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; width:2520px; gap:44px; }}
     .setup {{ {font_css(ac, 700)} font-size:{fs(96, ac)}px; color:{ink0}; max-width:2300px; text-wrap:balance; }}
@@ -374,7 +392,7 @@ def build_notebook_doodle(spec, ink0, ink1, signoff, reg):
         parts.append(f'<div class="setup" style="transform:rotate({rng.uniform(-2.5, -0.5):.2f}deg)">{html.escape(apply_case(" ".join(setup), ac))}</div>')
     ptxt = apply_case(" ".join(punch), hl)
     parts.append(
-        f'<div class="pwrap"><div class="circ">{svg_scribble_circle(rng, 2380, 760, ink1, 17)}</div>'
+        f'<div class="pwrap"><div class="circ">{svg_scribble_circle(rng, 2380, 600, ink1, 17)}</div>'
         f'<div class="punch">{wobble_html(ptxt, rng, 0.5, rot=1.8, dy=0.02, scale=0.03)}</div>'
         f'<div class="ar">{svg_arrow(rng, 430, 210, ink1)}</div></div>'
     )
@@ -386,7 +404,7 @@ def build_notebook_doodle(spec, ink0, ink1, signoff, reg):
     css = f"""
     .stage {{ display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; width:2520px; gap:40px; }}
     .setup {{ {font_css(ac, 600)} font-size:{fs(108, ac)}px; color:{ink0}; max-width:2300px; text-wrap:balance; }}
-    .pwrap {{ position:relative; display:flex; align-items:center; justify-content:center; padding:130px 140px; max-width:2500px; }}
+    .pwrap {{ position:relative; display:flex; align-items:center; justify-content:center; padding:84px 110px; max-width:2400px; }}
     .circ {{ position:absolute; inset:0; display:flex; align-items:center; justify-content:center; }}
     .circ svg {{ width:100%; height:100%; }}
     .ar {{ position:absolute; right:-60px; bottom:-150px; transform:rotate(14deg); }}
